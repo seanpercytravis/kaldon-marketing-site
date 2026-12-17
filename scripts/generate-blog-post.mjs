@@ -141,7 +141,7 @@ async function generateTrendingTopic(existingSlugs) {
   const existingList = existingSlugs.map((s) => `- ${s}`).join('\n');
 
   const response = await client.messages.create({
-    model: 'claude-sonnet-4-5-20250929',
+    model: 'claude-sonnet-5-5',
     max_tokens: 2000,
     messages: [{
       role: 'user',
@@ -415,7 +415,7 @@ Generate the JSON response per the format and rules in the system prompt. The "s
 
   console.log(`Generating article: "${post.title}" (${isPillar ? 'pillar' : `cluster week ${post.publishWeek}`})`);
   const response = await client.messages.create({
-    model: 'claude-sonnet-4-5-20250929',
+    model: 'claude-sonnet-5-5',
     // 2026-05-21: bumped non-pillar from 8000 -> 16000. The "DIY eCommerce
     // tool stack" article hit the 8000-token cap mid-JSON ("Unterminated
     // string in JSON at position 28830") and crashed the generator. Sonnet

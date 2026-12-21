@@ -25,3 +25,9 @@
 
 /llms.txt
   Cache-Control: public, max-age=86400
+
+/t
+  Cache-Control: no-store
+
+/t/
+  Cache-Control: no-store

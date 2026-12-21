@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import ScaleLockInEntry from '../components/ui/ScaleLockInEntry.astro';
 import Hero from '../components/home/Hero.astro';
 import WhoItsForBeginner from '../components/home/WhoItsForBeginner.astro';
 import ConnectedPlatforms from '../components/home/ConnectedPlatforms.astro';
@@ -53,6 +54,7 @@ const structuredData = [
   description="Kaldon finds winning products across Amazon, Walmart, and DTC, then builds your brand, creates your content, launches your store, and grows your business. One platform. One click at a time."
   structuredData={structuredData}
 >
+  <ScaleLockInEntry placement="home" />
   <Hero />
   <WhoItsForBeginner />
   <ConnectedPlatforms />

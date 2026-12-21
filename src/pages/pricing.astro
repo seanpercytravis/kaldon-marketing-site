@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import ScaleLockInEntry from '../components/ui/ScaleLockInEntry.astro';
 import PageHero from '../components/ui/PageHero.astro';
 import Button from '../components/ui/Button.astro';
 import LinkArrow from '../components/ui/LinkArrow.astro';
@@ -18,9 +19,9 @@ const tiers = [
     cta: 'Start Free',
     href: appUrl('/signup', 'pricing_tier_free', { extra: { plan: 'free' } }),
     features: [
-      '2 product scans total',
-      'Standard analysis depth',
-      'Action plans + AI product mockups',
+      '2 discovery scans / month',
+      'Full reports available for purchase',
+      'Read a complete example report',
       'Command Palette (⌘K)',
     ],
   },
@@ -99,7 +100,7 @@ const featureGroups = [
   {
     label: 'Discover',
     rows: [
-      { name: 'AI Product Analyses', free: '2 total', growth: '5 / mo', pro: '15 / mo', scale: '100 / mo', enterprise: '300 / mo' },
+      { name: 'AI Product Analyses', free: 'None included', growth: '5 / mo', pro: '15 / mo', scale: '100 / mo', enterprise: '300 / mo' },
       { name: 'Analysis Depth',      free: 'Standard', growth: 'Standard', pro: 'Deep', scale: 'Deep', enterprise: 'Custom' },
       { name: 'Marketplace Coverage', free: 'Amazon US', growth: 'Amazon US + DTC', pro: 'Amazon US + Walmart + DTC', scale: 'Amazon US + Walmart + DTC', enterprise: '+ Custom' },
       { name: 'AI Product Mockups',  free: '2 / analysis', growth: '4 / analysis', pro: '8 / analysis', scale: '12 / analysis', enterprise: 'Unlimited' },
@@ -172,11 +173,11 @@ const faqs = [
   },
   {
     q: 'Do I need a credit card for the free plan?',
-    a: 'No. The Free plan includes 2 product scans with no credit card required. A scan finds real product opportunities with demand data behind each one. Full analyses are paid, and you can read a complete example report before you buy.',
+    a: 'No. The Free plan includes 2 discovery scans per month with no credit card required. A scan finds real product opportunities with demand data behind each one. Full analyses are paid, and you can read a complete example report before you buy.',
   },
   {
-    q: 'What happens when I use all my free analyses?',
-    a: 'You can purchase a single analysis for $39.99 or upgrade to a Growth plan starting at $119/mo (annual) for 5 analyses per month plus Brand Vault, Content Calendar, and more.',
+    q: 'What happens when I use both free discovery scans?',
+    a: 'Your discovery scan allowance resets each month. You can buy a full analysis for $39.99, or choose Growth for unlimited discovery scans and 5 full analyses per month, starting at $119/mo with annual billing.',
   },
   {
     q: 'Can I cancel anytime?',
@@ -231,9 +232,10 @@ function renderCell(val: string | boolean): string {
 
 <BaseLayout
   title="Kaldon Pricing. Plans for Every Stage of Your eCommerce Journey"
-  description="Simple, transparent pricing. Start free with 2 product scans. Growth $149/mo. Pro $299/mo. Scale $499/mo. Enterprise $1,499/mo. Save 20% with annual billing."
+  description="Simple, transparent pricing. Start free with 2 discovery scans per month. Growth $149/mo. Pro $299/mo. Scale $499/mo. Enterprise $1,499/mo. Save 20% with annual billing."
   structuredData={structuredData}
 >
+  <ScaleLockInEntry placement="pricing" />
   <PageHero
     kicker="Pricing"
     headline="Premium intelligence. Accessible pricing."
@@ -241,11 +243,11 @@ function renderCell(val: string | boolean): string {
     stats={[
       { label: 'Plans to pick from', numeral: 5, sub: 'Free · Growth · Pro · Scale · Enterprise' },
       { label: 'Tools it replaces', prefix: '$', numeral: '18k+', sub: 'per year in research, brand, content, store', accent: 'gold' },
-      { label: 'Free analyses', numeral: 2, sub: 'No credit card required', accent: 'signal' },
+      { label: 'Free scans / month', numeral: 2, sub: 'No credit card required', accent: 'signal' },
     ]}
   >
     <p class="mt-3 text-small" style="color: var(--ghost);">
-      All plans include 2 free analyses. No credit card required to start.
+      Start with 2 discovery scans per month. Full analyses are paid. No credit card required to explore.
     </p>
   </PageHero>
 
@@ -516,11 +518,11 @@ function renderCell(val: string | boolean): string {
         Ready to replace your entire tool stack?
       </h2>
       <p class="mt-5 text-body-lg" style="color: var(--ghost);">
-        Start free. 2 product scans. No credit card. See for yourself.
+        Start free. 2 discovery scans per month. No credit card. See for yourself.
       </p>
       <div class="mt-8">
         <Button variant="primary" size="large" href={appUrl('/signup', 'pricing_final_cta')} data-event="pricing_final_cta">
-          Start Free, 2 Product Scans Included
+          Start Free, 2 Discovery Scans / Month
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
           </svg>

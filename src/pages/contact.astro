@@ -2,6 +2,10 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/ui/PageHero.astro';
 import Button from '../components/ui/Button.astro';
+import { appUrl } from '../lib/urls';
+
+const contactAddress = 'team@datadenmedia.com';
+const draftUrl = (subject: string) => `mailto:${contactAddress}?subject=${encodeURIComponent(subject)}`;
 ---
 
 <BaseLayout
@@ -11,52 +15,26 @@ import Button from '../components/ui/Button.astro';
   <PageHero
     kicker="Contact"
     headline="Get in touch."
-    subhead="Questions, feedback, partnership inquiries, or just want to say hello. We read every message."
+    subhead="Questions about Kaldon, feedback, partnerships, or help with your account."
   />
 
   <section class="section-spacing" style="background: var(--void);">
     <div class="container-custom max-w-5xl">
       <div class="grid md:grid-cols-2 gap-6">
-        <!-- Form -->
-        <div class="rounded-card p-8" style="background: var(--deep-space); border: 1px solid var(--hairline);">
-          <span class="kicker">Send us a message</span>
-          <h2 class="font-display font-semibold mt-2 mb-6" style="font-weight: 600; font-size: 22px; color: var(--chalk); letter-spacing: -0.015em;">We respond within 24 hours</h2>
-          <form id="contact-form" class="space-y-4">
-            <div>
-              <label for="name" class="form-label">Name</label>
-              <input type="text" id="name" name="name" required class="form-input" placeholder="Your name" />
-            </div>
-            <div>
-              <label for="email" class="form-label">Email</label>
-              <input type="email" id="email" name="email" required class="form-input" placeholder="you@example.com" />
-            </div>
-            <div>
-              <label for="subject" class="form-label">Subject</label>
-              <select id="subject" name="subject" class="form-input">
-                <option value="general">General Inquiry</option>
-                <option value="support">Technical Support</option>
-                <option value="billing">Billing Question</option>
-                <option value="partnership">Partnership Opportunity</option>
-                <option value="press">Press / Media</option>
-                <option value="feedback">Product Feedback</option>
-              </select>
-            </div>
-            <div>
-              <label for="message" class="form-label">Message</label>
-              <textarea id="message" name="message" rows="5" required class="form-input" placeholder="How can we help?" style="resize: none;"></textarea>
-            </div>
-            <div class="pt-2">
-              <Button type="submit" variant="primary" class="w-full justify-center">
-                Send message
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
-                </svg>
-              </Button>
-            </div>
-          </form>
-          <div id="form-success" class="hidden mt-4 p-4 rounded-btn" style="background: rgba(255, 184, 0, 0.08); border: 1px solid rgba(255, 184, 0, 0.25);">
-            <p class="text-body-sm" style="color: var(--gold); font-weight: 500;">Message sent. We'll get back to you within 24 hours.</p>
-          </div>
+        <!-- Email draft: delivery is controlled by the visitor's email app. -->
+        <div class="rounded-card p-6 sm:p-8" style="background: var(--deep-space); border: 1px solid var(--hairline);">
+          <span class="kicker">Email Kaldon</span>
+          <h2 class="font-display font-semibold mt-2 mb-4" style="font-weight: 600; font-size: 22px; color: var(--chalk); letter-spacing: -0.015em;">Talk to our team</h2>
+          <p class="text-body-sm text-ghost">For general questions, sales, billing or feedback, open a draft in your email app. Kaldon is operated by DataDen Media, which handles email inquiries at the address below.</p>
+          <Button href={draftUrl('Kaldon inquiry')} variant="primary" class="w-full justify-center mt-6" data-event="contact_email_draft_click">
+            Open email draft
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7-7 7M3 12h18"/>
+            </svg>
+          </Button>
+          <p class="text-body-sm text-ghost mt-4">Send your message from your email app. If a draft doesn't open, copy the address below into your email service.</p>
+          <p class="mt-3 font-mono text-body-sm text-chalk break-all select-all">{contactAddress}</p>
+          <p class="text-small text-ghost mt-5">Please leave out passwords and payment card details. See our <a class="underline hover:text-chalk" href="/privacy">Privacy Policy</a>.</p>
         </div>
 
         <!-- Other contact methods -->
@@ -65,15 +43,9 @@ import Button from '../components/ui/Button.astro';
             <span class="kicker">Other ways</span>
             <h2 class="font-display font-semibold mt-2 mb-5" style="font-weight: 600; font-size: 18px; color: var(--chalk); letter-spacing: -0.01em;">Direct channels</h2>
             <div class="space-y-5">
-              <div class="contact-item">
-                <span class="contact-label">Support</span>
-                <a href="mailto:support@kaldon.io" class="contact-email">support@kaldon.io</a>
-                <p class="contact-note">Within 24 hours</p>
-              </div>
-              <div class="contact-item">
-                <span class="contact-label">In-app chat</span>
-                <p class="contact-value">Available inside the Kaldon dashboard</p>
-                <p class="contact-note">Fastest for account questions</p>
+              <div>
+                <p class="text-body-sm text-ghost">Already have a Kaldon account? Sign in, then open Help and select Support Chat in your dashboard.</p>
+                <Button href={appUrl('/login', 'contact_support')} variant="secondary" class="w-full mt-4" data-event="contact_support_login_click">Sign in for support</Button>
               </div>
             </div>
           </div>
@@ -82,8 +54,8 @@ import Button from '../components/ui/Button.astro';
             <span class="kicker" style="color: var(--gold);">Enterprise & Agencies</span>
             <h3 class="font-display font-semibold mt-2" style="font-weight: 600; font-size: 16px; color: var(--chalk); letter-spacing: -0.01em;">Custom plans with dedicated support</h3>
             <p class="mt-2 text-body-sm" style="color: var(--ghost); line-height: 1.55;">Running an agency or managing multiple brands? Enterprise includes dedicated account management, custom onboarding, and volume pricing.</p>
-            <a href="mailto:partnerships@kaldon.io" class="link-arrow mt-4" style="font-size: 14px;">
-              partnerships@kaldon.io
+            <a href={draftUrl('Kaldon partnership inquiry')} data-event="contact_partnership_draft_click" class="link-arrow mt-4" style="font-size: 14px;">
+              Open partnership email draft
               <span class="arrow" aria-hidden="true">→</span>
             </a>
           </div>
@@ -91,8 +63,8 @@ import Button from '../components/ui/Button.astro';
           <div class="rounded-card p-8" style="background: var(--deep-space); border: 1px solid var(--hairline);">
             <span class="kicker">Press & media</span>
             <p class="mt-3 text-body-sm" style="color: var(--ghost); line-height: 1.55;">For press inquiries, interviews, or media assets, contact our communications team.</p>
-            <a href="mailto:press@kaldon.io" class="link-arrow mt-4" style="font-size: 14px;">
-              press@kaldon.io
+            <a href={draftUrl('Kaldon press inquiry')} data-event="contact_press_draft_click" class="link-arrow mt-4" style="font-size: 14px;">
+              Open press email draft
               <span class="arrow" aria-hidden="true">→</span>
             </a>
           </div>
@@ -101,27 +73,4 @@ import Button from '../components/ui/Button.astro';
     </div>
   </section>
 
-  <script is:inline>
-    document.getElementById('contact-form')?.addEventListener('submit', function(e) {
-      e.preventDefault();
-      this.style.display = 'none';
-      document.getElementById('form-success')?.classList.remove('hidden');
-    });
-  </script>
 </BaseLayout>
-
-<style>
-  .form-label { display: block; font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ghost); font-weight: 500; margin-bottom: 6px; }
-  .form-input { width: 100%; padding: 10px 14px; background: var(--void); border: 1px solid var(--hairline); border-radius: 8px; color: var(--chalk); font-family: var(--font-sans); font-size: 14px; letter-spacing: -0.005em; transition: border-color 160ms var(--ease-out-quad); }
-  .form-input:focus { outline: none; border-color: var(--signal); box-shadow: 0 0 0 3px rgba(0, 212, 255, 0.12); }
-  .form-input::placeholder { color: var(--text-quaternary); }
-  select.form-input { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%238B8BA3'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; background-size: 16px; padding-right: 40px; }
-
-  .contact-item { padding-bottom: 18px; border-bottom: 1px solid var(--hairline); }
-  .contact-item:last-child { padding-bottom: 0; border-bottom: none; }
-  .contact-label { display: block; font-family: var(--font-mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ghost); font-weight: 500; margin-bottom: 6px; }
-  .contact-email { font-family: var(--font-mono); font-size: 14px; color: var(--signal); letter-spacing: -0.005em; display: inline-block; }
-  .contact-email:hover { text-decoration: underline; text-underline-offset: 3px; }
-  .contact-value { font-size: 14px; color: var(--chalk); letter-spacing: -0.005em; }
-  .contact-note { margin-top: 4px; font-size: 12px; color: var(--ghost); }
-</style>

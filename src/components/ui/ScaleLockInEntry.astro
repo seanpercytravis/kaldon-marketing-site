@@ -9,7 +9,7 @@ const { placement } = Astro.props;
 const campaign = `${placement}_scale_lock_in`;
 ---
 
-<section hidden data-lock-in-entry aria-label="Scale LOCK IN offer" class="container-custom pt-4">
+<section id="scale-lock-in" hidden data-lock-in-entry aria-label="Scale LOCK IN offer" class="container-custom pt-4">
   <div class="offer-card">
     <div class="offer-copy">
       <p class="offer-heading font-display">Scale LOCK IN <span class="offer-price">$97 <span>USD / month</span></span></p>
@@ -24,6 +24,7 @@ const campaign = `${placement}_scale_lock_in`;
 </section>
 
 <style>
+  [data-lock-in-entry] { scroll-margin-top: 100px; }
   .offer-card {
     display: flex;
     flex-direction: column;
@@ -65,6 +66,8 @@ const campaign = `${placement}_scale_lock_in`;
       if (!allowance) continue;
       allowance.textContent = `${analyses} full ${analyses === 1 ? 'analysis' : 'analyses'}`;
       entry.hidden = false;
+      const jump = document.querySelector<HTMLElement>('[data-lock-in-jump-wrap]');
+      if (jump) jump.hidden = false;
     }
   }
   void showActiveOffer();

@@ -152,6 +152,7 @@ const phases = [
   .pipeline-stage {
     position: relative;
     padding-bottom: 128px;
+    overflow: clip;
   }
   .pipeline-track {
     display: grid;
@@ -326,7 +327,7 @@ const phases = [
     }
     .phase-panel:last-child { border-bottom: none; }
     .phase-grid {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 32px;
     }
     .phase-progress { display: none; }

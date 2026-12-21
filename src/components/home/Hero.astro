@@ -15,9 +15,9 @@ import { appUrl } from '../../lib/urls';
   <!-- Grain overlay. chroma-neutral material depth -->
   <div class="grain-overlay" aria-hidden="true" style="opacity: 0.35;"></div>
 
-  <div class="container-custom relative z-10 pt-20 md:pt-28 pb-20 md:pb-32">
-    <div class="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-14 lg:gap-20 items-center">
-      <div class="max-w-hero-copy">
+  <div class="container-custom relative z-10 pt-10 md:pt-28 pb-12 md:pb-20">
+    <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-10 lg:gap-20 items-center">
+      <div class="max-w-hero-copy min-w-0">
         <span class="kicker">Product Research for Amazon, Walmart &amp; DTC Sellers</span>
         <h1
           class="font-display hero-h1"
@@ -30,32 +30,36 @@ import { appUrl } from '../../lib/urls';
           Kaldon is product research for <span style="color: var(--chalk); font-weight: 500;">Amazon, Walmart, and DTC sellers</span>. It finds real unmet demand, then builds your brand, content, store, and ads. <span style="color: var(--gold); font-weight: 500;">Research to revenue.</span> One platform, no copy-paste between tools.
         </p>
 
-        <div class="hero-cta-row mt-8 flex flex-col sm:flex-row gap-3 sm:items-center">
+        <div class="hero-cta-row mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3 sm:items-center">
           <Button
             variant="primary"
             size="large"
+            class="hero-primary"
             href={appUrl('/signup', 'home_hero')}
             data-event="hero_cta_click"
           >
-            Start Free, 2 Product Scans Included
+            Start Free, 2 Scans / Month
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
             </svg>
           </Button>
-          <LinkArrow href="#pipeline" data-event="hero_see_how_click" class="sm:ml-4">
+          <LinkArrow href="#pipeline" data-event="hero_see_how_click" class="sm:ml-1">
             See how it works
           </LinkArrow>
-          <LinkArrow href={appUrl('/discover/example-report', 'home_hero_example')} data-event="hero_example_report_click" class="sm:ml-4">
+          <LinkArrow href={appUrl('/discover/example-report', 'home_hero_example')} data-event="hero_example_report_click" class="sm:ml-1">
             Read a real report
           </LinkArrow>
         </div>
 
         <p class="hero-trust mt-6 text-small" style="color: var(--ghost);">
-          No credit card. Free plan available. Cancel anytime.
+          2 discovery scans per month. Full analyses are paid. No credit card to start.
+        </p>
+        <p class="mt-4 text-small" hidden data-lock-in-jump-wrap>
+          <a href="#scale-lock-in" data-lock-in-jump class="text-chalk underline underline-offset-4">Scale LOCK IN: $97/month. See offer terms.</a>
         </p>
       </div>
 
-      <div class="hero-visual-col">
+      <div class="hero-visual-col min-w-0">
         <div class="signals-chip mb-5">
           <span class="pulse-dot"></span>
           <span>LIVE INTELLIGENCE · ALL MARKETPLACES</span>
@@ -70,11 +74,19 @@ import { appUrl } from '../../lib/urls';
   .hero {
     background: var(--void);
   }
+  .hero-cta-row :global(.hero-primary) {
+    white-space: normal;
+    text-align: center;
+    height: auto;
+    min-height: 52px;
+    padding: 10px 16px;
+  }
+  .hero-cta-row :global(.hero-primary svg) { flex-shrink: 0; }
   .hero-visual-col {
     position: relative;
   }
   @media (max-width: 1023px) {
-    .hero-visual-col { margin-top: 32px; }
+    .hero-visual-col { margin-top: 0; }
   }
 
   /* Bigger display scale with weight contrast within the headline */

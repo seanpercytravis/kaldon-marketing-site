@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import ScaleLockInEntry from '../components/ui/ScaleLockInEntry.astro';
 import Hero from '../components/home/Hero.astro';
 import WhoItsForBeginner from '../components/home/WhoItsForBeginner.astro';
 import ConnectedPlatforms from '../components/home/ConnectedPlatforms.astro';
@@ -54,6 +55,7 @@ const structuredData = [
   structuredData={structuredData}
 >
   <Hero />
+  <ScaleLockInEntry placement="home" />
   <WhoItsForBeginner />
   <ConnectedPlatforms />
   <PipelineScroll />

@@ -20,3 +20,7 @@
 # EFH TikTok bio: free discovery scans via the existing organic signup funnel.
 /t https://app.kaldon.io/heroes?utm_source=organic-tiktok&utm_medium=social&utm_campaign=kaldon-launch 302
 /t/ https://app.kaldon.io/heroes?utm_source=organic-tiktok&utm_medium=social&utm_campaign=kaldon-launch 302
+
+# Lunch bag demo. The same short link appears on multiple channels.
+/bag https://app.kaldon.io/heroes?utm_source=organic-lunchbag&utm_medium=social&utm_campaign=kaldon-launch&utm_content=liner-test 302
+/bag/ https://app.kaldon.io/heroes?utm_source=organic-lunchbag&utm_medium=social&utm_campaign=kaldon-launch&utm_content=liner-test 302

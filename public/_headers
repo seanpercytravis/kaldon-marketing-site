@@ -31,3 +31,9 @@
 
 /t/
   Cache-Control: no-store
+
+/bag
+  Cache-Control: no-store
+
+/bag/
+  Cache-Control: no-store

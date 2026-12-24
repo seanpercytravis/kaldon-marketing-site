@@ -12,6 +12,7 @@
     "prebuild": "node scripts/generate-favicons.mjs && node scripts/generate-og.mjs",
     "build": "astro build",
     "test": "node --test scripts/lock-in-offer.test.mjs",
+    "test:ux": "node --test scripts/marketing-ux.test.mjs",
     "preview": "pnpm run build && wrangler dev",
     "astro": "astro",
     "generate-types": "wrangler types",

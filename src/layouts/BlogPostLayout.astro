@@ -46,7 +46,7 @@ const allPosts = [
   { slug: 'true-cost-ecommerce-product-launch-2026', title: 'The true cost of launching an eCommerce product in 2026', excerpt: 'Six subscriptions. $205+/mo. 200+ hours of manual work.', category: 'Product Research', date: 'Mar 18, 2026', readTime: '8 min', image: '/images/screenshots/01-analysis-hero.webp' },
   { slug: 'how-to-find-winning-product-sell-online-2026', title: 'How to find a winning product to sell online (2026)', excerpt: 'Step-by-step: niche selection to validation, with frameworks.', category: 'Product Research', date: 'Mar 18, 2026', readTime: '12 min', image: '/images/screenshots/16-opportunity-feed.webp' },
   { slug: 'amazon-to-dtc-build-brand-beyond-marketplace', title: 'Amazon to DTC: build a brand beyond the marketplace', excerpt: 'Reduce marketplace dependency. Build a brand customers seek.', category: 'Brand Building', date: 'Mar 18, 2026', readTime: '10 min', image: '/images/screenshots/07-brand-detail.webp' },
-  { slug: 'helium-10-vs-jungle-scout-vs-kaldon', title: 'Helium 10 vs Jungle Scout vs Kaldon: which to use?', excerpt: 'Fair three-way comparison. Features, pricing, what happens after research.', category: 'Marketplace Tips', date: 'Mar 18, 2026', readTime: '10 min', image: '/images/screenshots/17-pricing.webp' },
+  { slug: 'helium-10-vs-jungle-scout-vs-kaldon', title: 'Helium 10 vs Jungle Scout vs Kaldon: which to use?', excerpt: 'Fair three-way comparison. Features, pricing, what happens after research.', category: 'Marketplace Tips', date: 'Mar 18, 2026', readTime: '10 min', image: '/images/screenshots/01-analysis-hero.webp' },
   { slug: 'what-ai-product-research-actually-looks-like', title: 'What AI product research actually looks like', excerpt: 'Real AI-powered analysis report with commentary on every section.', category: 'Product Research', date: 'Mar 18, 2026', readTime: '9 min', image: '/images/screenshots/03-analysis-action-plan.webp' },
 ];
 
@@ -131,10 +131,10 @@ const relatedPosts = [...sameCategory, ...otherPosts].slice(0, 2);
       <div class="mt-16 rounded-card p-8 text-center" style="background: var(--deep-space); border: 1px solid var(--hairline);">
         <span class="kicker">Try Kaldon</span>
         <h3 class="font-display font-semibold mt-2" style="font-weight: 600; font-size: 22px; color: var(--chalk); letter-spacing: -0.015em;">See the pipeline for yourself.</h3>
-        <p class="mt-3 text-body-sm" style="color: var(--ghost);">Start with 2 free analyses. No credit card required.</p>
+        <p class="mt-3 text-body-sm" style="color: var(--ghost);">See a complete example report, then review the current Scale offer.</p>
         <div class="mt-6">
-          <Button variant="primary" href={appUrl('/signup', blogCampaign)} data-event="blog_post_cta">
-            Start Free
+          <Button variant="primary" href="/pricing" data-offer-href={appUrl('/pricing', blogCampaign, { extra: { coupon: 'LOCK IN' } })} data-event="blog_post_cta">
+            See Scale offer
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
             </svg>

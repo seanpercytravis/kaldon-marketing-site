@@ -230,6 +230,36 @@ const breadcrumbList = segments.length > 0
 
   <Footer />
 
+  <script>
+    import { campaignDisplayActive, fetchLockInTerms } from '../lib/lock-in-offer.mjs';
+
+    async function showVerifiedOffer() {
+      const status = document.getElementById('offer-status');
+      if (!campaignDisplayActive()) {
+        if (status) status.textContent = 'This offer is no longer available.';
+        return;
+      }
+      const terms = await fetchLockInTerms();
+      if (!terms || terms.monthlyAnalyses !== 2 || !campaignDisplayActive()) {
+        if (status) status.textContent = 'Current offer availability could not be confirmed.';
+        return;
+      }
+
+      for (const element of document.querySelectorAll<HTMLElement>('[data-offer-verified], [data-lock-in-entry], [data-lock-in-jump-wrap]')) element.hidden = false;
+      for (const element of document.querySelectorAll<HTMLElement>('[data-offer-fallback]')) element.hidden = true;
+      for (const element of document.querySelectorAll<HTMLElement>('[data-lock-in-analyses]')) element.textContent = `${terms.monthlyAnalyses} full analyses with photos`;
+      for (const element of document.querySelectorAll<HTMLElement>('[data-offer-overage]')) element.textContent = terms.overageDescription;
+      for (const element of document.querySelectorAll<HTMLElement>('[data-offer-credits]')) element.textContent = terms.postAnalysisDescription;
+      for (const link of document.querySelectorAll<HTMLAnchorElement>('[data-offer-href]')) {
+        link.href = link.dataset.offerHref ?? link.href;
+        if (link.id === 'nav-signup' && link.dataset.offerLabel) link.setAttribute('aria-label', link.dataset.offerLabel);
+        const label = link.querySelector('[data-offer-link-label]');
+        if (label && link.dataset.offerLabel) label.textContent = link.dataset.offerLabel;
+      }
+    }
+    void showVerifiedOffer();
+  </script>
+
   <!-- Cookie Consent (legal requirement. minimal, no blocking modal) -->
   <div id="cookie-consent" class="hidden fixed bottom-6 left-6 right-6 sm:left-auto sm:right-6 sm:max-w-sm rounded-card p-5 z-40 border border-hairline" style="background: #12121A;">
     <p class="text-small text-ghost mb-4">

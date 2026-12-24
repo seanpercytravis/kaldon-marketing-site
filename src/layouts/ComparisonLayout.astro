@@ -12,9 +12,6 @@ interface Props {
   tagline: string;
   kaldonTagline: string;
   features: Array<{ name: string; competitor: string; kaldon: string }>;
-  competitorPrice: string;
-  kaldonPrice: string;
-  priceSummary: string;
   kaldonAdvantages: Array<{ title: string; description: string }>;
   competitorAdvantages: Array<{ title: string; description: string }>;
   chooseCompetitor: Array<string>;
@@ -34,9 +31,6 @@ const {
   tagline,
   kaldonTagline,
   features,
-  competitorPrice,
-  kaldonPrice,
-  priceSummary,
   kaldonAdvantages,
   competitorAdvantages,
   chooseCompetitor,
@@ -148,19 +142,21 @@ function renderStatus(val: string): string {
       <header class="text-center mb-10">
         <span class="kicker">Pricing</span>
         <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          What you pay
+          What to include in your budget
         </h2>
       </header>
       <div class="grid md:grid-cols-2 gap-4">
         <div class="rounded-card p-8 text-center" style="background: var(--deep-space); border: 1px solid var(--hairline);">
           <h3 class="font-display" style="font-weight: 500; font-size: 15px; color: var(--ghost); letter-spacing: -0.005em;">{competitor}</h3>
-          <p class="font-display mt-3" style="font-weight: 500; font-size: 32px; color: var(--chalk); letter-spacing: -0.025em; line-height: 1;">{competitorPrice}</p>
-          <p class="mt-2 text-body-sm" style="color: var(--ghost);">For equivalent functionality</p>
+          <p class="mt-3 text-body-sm" style="color: var(--ghost);">Check your current plan, user limits and paid add-ons. Count only the tools you will actually replace.</p>
         </div>
         <div class="compare-pricing-kaldon rounded-card p-8 text-center relative">
           <h3 class="font-display" style="font-weight: 500; font-size: 15px; color: var(--gold); letter-spacing: -0.005em;">Kaldon</h3>
-          <p class="font-display mt-3" style="font-weight: 500; font-size: 32px; color: var(--chalk); letter-spacing: -0.025em; line-height: 1;">{kaldonPrice}</p>
-          <p class="mt-2 text-body-sm" style="color: var(--ghost);">{priceSummary}</p>
+          <div data-offer-verified hidden>
+            <p class="font-display mt-3 text-3xl text-chalk">Scale LOCK IN · $97/month</p>
+            <p class="mt-2 text-body-sm text-ghost">New paid subscriptions get 2 full analyses and 2 scan attempts per paid month. Extra reports are $39.99 each. No credits included. Packs start at $19.</p>
+          </div>
+          <a href="/pricing" class="inline-flex items-center min-h-11 underline text-chalk">Check pricing and renewal terms</a>
         </div>
       </div>
     </div>
@@ -305,11 +301,11 @@ function renderStatus(val: string): string {
         {kaldonTagline}
       </h2>
       <p class="mt-5 text-body-lg" style="color: var(--ghost);">
-        Start free. 2 product scans. No credit card. See for yourself.
+        Review the monthly limits and optional costs before you choose.
       </p>
       <div class="mt-8">
-        <Button variant="primary" size="large" href={appUrl('/signup', compareCampaign)} data-event="compare_cta">
-          Start Free, 2 Product Scans Included
+        <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', compareCampaign, { extra: { coupon: 'LOCK IN' } })} data-event="compare_cta">
+          See Scale offer
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
           </svg>

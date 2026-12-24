@@ -30,15 +30,17 @@ import { appUrl } from '../../lib/urls';
           Kaldon is product research for <span style="color: var(--chalk); font-weight: 500;">Amazon, Walmart, and DTC sellers</span>. It finds real unmet demand, then builds your brand, content, store, and ads. <span style="color: var(--gold); font-weight: 500;">Research to revenue.</span> One platform, no copy-paste between tools.
         </p>
 
-        <div class="hero-cta-row mt-8 flex flex-col sm:flex-row sm:flex-wrap gap-3 sm:items-center">
+        <div class="hero-cta-row mt-8 flex flex-col sm:flex-row gap-3 sm:items-center">
           <Button
             variant="primary"
             size="large"
             class="hero-primary"
-            href={appUrl('/signup', 'home_hero')}
+            href="/pricing"
+            data-offer-href={appUrl('/pricing', 'home_hero', { extra: { coupon: 'LOCK IN' } })}
+            data-offer-label="Get Scale LOCK IN · $97/month"
             data-event="hero_cta_click"
           >
-            Start Free, 2 Scans / Month
+            <span data-offer-link-label>See current offer</span>
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
             </svg>
@@ -46,16 +48,17 @@ import { appUrl } from '../../lib/urls';
           <LinkArrow href="#pipeline" data-event="hero_see_how_click" class="sm:ml-1">
             See how it works
           </LinkArrow>
-          <LinkArrow href={appUrl('/discover/example-report', 'home_hero_example')} data-event="hero_example_report_click" class="sm:ml-1">
-            Read a real report
-          </LinkArrow>
         </div>
 
-        <p class="hero-trust mt-6 text-small" style="color: var(--ghost);">
-          2 discovery scans per month. Full analyses are paid. No credit card to start.
+        <p class="hero-trust mt-5 text-small" style="color: var(--ghost);" data-offer-fallback>
+          Current subscription availability is checked live.
+          <a href={appUrl('/discover/example-report', 'home_hero_example')} data-event="hero_example_report_click" class="hero-proof-link">Read a real report</a>
+          <a href="/demo" data-event="hero_demo_click" class="hero-proof-link">View demo</a>
         </p>
-        <p class="mt-4 text-small" hidden data-lock-in-jump-wrap>
-          <a href="#scale-lock-in" data-lock-in-jump class="text-chalk underline underline-offset-4">Scale LOCK IN: $97/month. See offer terms.</a>
+        <p class="hero-trust mt-5 text-small" style="color: var(--ghost);" data-offer-verified hidden>
+          New paid subscriptions only. 2 full analyses and 2 discovery scan attempts each paid month. 0 content credits included.
+          <a href={appUrl('/discover/example-report', 'home_hero_example')} data-event="hero_example_report_click" class="hero-proof-link">Read a real report</a>
+          <a href="/demo" data-event="hero_demo_click" class="hero-proof-link">View demo</a>
         </p>
       </div>
 
@@ -82,6 +85,7 @@ import { appUrl } from '../../lib/urls';
     padding: 10px 16px;
   }
   .hero-cta-row :global(.hero-primary svg) { flex-shrink: 0; }
+  .hero-proof-link { color: var(--chalk); text-decoration: underline; text-underline-offset: 3px; margin-left: 0.25rem; }
   .hero-visual-col {
     position: relative;
   }

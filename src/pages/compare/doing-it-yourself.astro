@@ -67,7 +67,7 @@ const structuredData = [
 ];
 
 const faqs = [
-  { q: 'What is the "$10,000 Problem"?', a: 'Most eCommerce sellers spend $5,000–15,000 before making their first sale. Product research subscriptions, a freelance designer for branding, a Shopify store plus $200 / mo in apps, a content writer, a social media manager, an email marketing tool, an ad agency or consultant. We call it the "$10,000 Problem" because that\'s approximately what it costs to assemble the services and tools needed to launch a product brand. Kaldon collapses this into one subscription at $149 / mo.' },
+  { q: 'What is the "$10,000 Problem"?', a: 'Most eCommerce sellers spend $5,000–15,000 before making their first sale. Product research subscriptions, a freelance designer for branding, a Shopify store plus $200 / mo in apps, a content writer, a social media manager, an email marketing tool, an ad agency or consultant. We call it the "$10,000 Problem" because that\'s approximately what it costs to assemble the services and tools needed to launch a product brand. Kaldon offers one Scale LOCK IN subscription for eligible new paid customers.' },
   { q: 'Is DIY quality better than AI-generated content?', a: 'It depends on the provider. A top-tier agency will produce exceptional brand work, but most new sellers can\'t afford top-tier agencies. They end up with mediocre freelancers on Fiverr or templates they customize themselves. Kaldon\'s AI generates professional-quality brand identities, content, and store designs that are better than what most sellers produce on their own and comparable to mid-range agency work.' },
   { q: 'Can I hire freelancers for less than agency prices?', a: 'Yes, and many sellers do. A freelance designer might charge $500 for a logo, a writer $200 for blog posts. But you still need to find them, manage them, provide direction, wait for revisions, and coordinate across multiple freelancers. The total cost in money and time is significant. Kaldon eliminates the coordination overhead entirely.' },
   { q: 'What if I want a custom brand identity, not AI-generated?', a: 'You can use Kaldon\'s AI-generated brand as a starting point and hire a designer to refine it. Many sellers find the AI output strong enough to launch with, then invest in custom design work once revenue is flowing. This eliminates the upfront risk.' },
@@ -205,11 +205,11 @@ const faqs = [
         Stop stitching tools together. Start shipping.
       </h2>
       <p class="mt-5 text-body-lg" style="color: var(--ghost);">
-        Start free. 2 product scans. No credit card required.
+        Scale LOCK IN includes 2 full analyses and 2 separate discovery scan attempts each paid month.
       </p>
       <div class="mt-8">
-        <Button variant="primary" size="large" href={appUrl('/signup', 'compare_doing_it_yourself')} data-event="compare_diy_cta">
-          Start Free, 2 Product Scans Included
+        <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'compare_doing_it_yourself', { extra: { coupon: 'LOCK IN' } })} data-event="compare_diy_cta">
+          See Scale offer
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
           </svg>

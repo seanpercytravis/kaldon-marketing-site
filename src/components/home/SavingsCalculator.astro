@@ -54,8 +54,8 @@ import { appUrl } from '../../lib/urls';
       </div>
 
       <div class="mt-8 flex justify-center">
-        <a href={appUrl('/signup', 'home_savings_calculator')} class="btn-primary" data-event="calculator_cta_click">
-          Start Saving, 2 Free Scans / Month
+        <a href="/pricing" data-offer-href={appUrl('/pricing', 'home_savings_calculator', { extra: { coupon: 'LOCK IN' } })} class="btn-primary" data-event="calculator_cta_click">
+          See Scale offer
         </a>
       </div>
     </div>

@@ -4,6 +4,8 @@
 
 Acquisition + activation surface for the Kaldon SaaS. Drives qualified traffic via SEO + ads, converts to dashboard signups via CRO + brand + copy. The pipeline (`product-discovery-dashboard`) owns the product; this repo owns getting people to it.
 
+Check the [customer experience review](https://github.com/seanpercytravis/product-discovery-dashboard/blob/main/docs/customer-ux-review.md) for visitor-facing changes. Show one verified subscription for new buyers. Put monthly limits, renewal terms and optional costs near the action. Never compare prices as a discount when allowances differ. Check touch, keyboard and unavailable states.
+
 ## Tech Stack
 
 - Astro 6 (`output: 'static'`)

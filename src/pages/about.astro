@@ -113,11 +113,11 @@ const values = [
         Join the pipeline.
       </h2>
       <p class="mt-5 text-body-lg" style="color: var(--ghost);">
-        2 free analyses. No credit card. See what connected intelligence looks like.
+        See a complete example report and current subscription terms.
       </p>
       <div class="mt-8">
-        <Button variant="primary" size="large" href={appUrl('/signup', 'about_final_cta')} data-event="about_final_cta">
-          Start Free, 2 Product Scans Included
+        <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'about_final_cta', { extra: { coupon: 'LOCK IN' } })} data-event="about_final_cta">
+          See Scale offer
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
           </svg>

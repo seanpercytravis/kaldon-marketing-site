@@ -3,7 +3,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/ui/PageHero.astro';
 import Button from '../../components/ui/Button.astro';
 import { appUrl } from '../../lib/urls';
-import ProblemSection from '../../components/home/ProblemSection.astro';
 
 // Prices reflect the PREMIUM / equivalent-capability tier. not the
 // starter entry fee. Kaldon is a premium platform; comparing to entry
@@ -46,7 +45,7 @@ const faqs = [
   { q: 'Do I need to pay for a research tool AND Kaldon?', a: 'Most sellers find Kaldon covers their research needs entirely. Many sellers start using both, then consolidate into Kaldon once they see the full pipeline in action.' },
   { q: 'What research capabilities does Kaldon include?', a: 'Kaldon runs 10 parallel data sources synthesized by Claude: product research, market intelligence, competitor analysis, sales estimation, AI-powered viability scoring, product mockup generation, and step-by-step action plans. The key difference is that these insights feed directly into brand building and content creation.' },
   { q: 'Are research tools enough to launch a successful eCommerce business?', a: 'Research is the first step, not the last. After finding a product, you need a brand identity, content strategy, online store, marketing materials, and ad campaigns. Traditional research tools require you to purchase 5–8 additional tools and services to cover these steps. Kaldon includes them all.' },
-  { q: 'How much do sellers typically spend on the full tool stack?', a: 'A typical Amazon seller spends $50–150 / mo on research tools, $39–105 / mo on Shopify, $50–100 / mo on email marketing, $30–100 / mo on SEO and content tools, and $50–200 / mo on design tools. That is $219–655 / mo in subscriptions before any freelancer costs. Kaldon replaces most of this stack at $149 / mo.' },
+  { q: 'How much do sellers typically spend on the full tool stack?', a: 'A typical Amazon seller spends $50–150 / mo on research tools, $39–105 / mo on Shopify, $50–100 / mo on email marketing, $30–100 / mo on SEO and content tools, and $50–200 / mo on design tools. That is $219–655 / mo in subscriptions before any freelancer costs. See the current Scale LOCK IN offer for included usage and optional costs.' },
 ];
 
 function renderCell(val: string): string {
@@ -112,7 +111,6 @@ const structuredData = [
     ]}
   />
 
-  <ProblemSection />
 
   <!-- Gap callout -->
   <section class="pb-12 md:pb-16" style="background: var(--void);">
@@ -301,11 +299,11 @@ const structuredData = [
         Stop researching. Start launching.
       </h2>
       <p class="mt-5 text-body-lg" style="color: var(--ghost);">
-        Start free. 2 product scans. No credit card required.
+        Scale LOCK IN includes 2 full analyses and 2 separate discovery scan attempts each paid month.
       </p>
       <div class="mt-8">
-        <Button variant="primary" size="large" href={appUrl('/signup', 'compare_research_tools')} data-event="compare_research_cta">
-          Start Free, 2 Product Scans Included
+        <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'compare_research_tools', { extra: { coupon: 'LOCK IN' } })} data-event="compare_research_cta">
+          See Scale offer
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
           </svg>

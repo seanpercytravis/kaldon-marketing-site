@@ -43,7 +43,7 @@ const faqs = [
   { q: 'Do eCommerce platforms include product research?', a: 'No. eCommerce platforms provide the store, but they don\'t tell you what to sell, how to brand it, or what content to create. Sellers typically spend $100–300 / mo on separate research, content, and marketing tools. Kaldon includes all of this natively.' },
   { q: 'What about BigCommerce, Wix, or Squarespace?', a: 'These platforms share the same fundamental limitation as Shopify: they give you a store but no intelligence. You still need to figure out what to sell, build a brand, create content, and drive traffic on your own. Kaldon handles the full pipeline from research to live, marketed store.' },
   { q: 'How does Kaldon compare to ClickFunnels?', a: 'ClickFunnels is focused on sales funnels and conversion optimization. It does not include product research, brand creation, or content generation. Kaldon includes landing page and funnel capabilities as part of a broader platform that starts with market intelligence.' },
-  { q: 'What is the true cost of running an eCommerce platform?', a: 'The platform subscription is just the start. Most sellers add $100–300 / mo in apps and tools for email marketing, SEO, content, reviews, analytics, and design. Add freelancers for branding and content, and the true cost reaches $300–800 / mo. Kaldon replaces most of this stack at $149 / mo.' },
+  { q: 'What is the true cost of running an eCommerce platform?', a: 'The platform subscription is just the start. Most sellers add $100–300 / mo in apps and tools for email marketing, SEO, content, reviews, analytics, and design. Add freelancers for branding and content, and the true cost reaches $300–800 / mo. See the current Scale LOCK IN offer for included usage and optional costs.' },
 ];
 
 function renderCell(val: string): string {
@@ -226,11 +226,11 @@ const structuredData = [
         Your platform is the storefront. Kaldon is the business.
       </h2>
       <p class="mt-5 text-body-lg" style="color: var(--ghost);">
-        Start free. 2 product scans. No credit card required.
+        Scale LOCK IN includes 2 full analyses and 2 separate discovery scan attempts each paid month.
       </p>
       <div class="mt-8">
-        <Button variant="primary" size="large" href={appUrl('/signup', 'compare_ecommerce_platforms')} data-event="compare_platforms_cta">
-          Start Free, 2 Product Scans Included
+        <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'compare_ecommerce_platforms', { extra: { coupon: 'LOCK IN' } })} data-event="compare_platforms_cta">
+          See Scale offer
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
           </svg>

@@ -393,7 +393,7 @@ Respond ONLY with the JSON. No markdown wrapping.`;
 
   // ─── Dynamic user message (NOT cached) ──────────────────────────────────
   // Everything that varies per article: title, keyword, trend block, link
-  // list, signup UTM, pillar-vs-cluster branch.
+  // list, pricing UTM, pillar-vs-cluster branch.
   const userMessage = `ARTICLE TO WRITE:
 Title: ${post.title}
 Slug: ${post.slug}
@@ -408,8 +408,8 @@ ${isPillar
 EXISTING BLOG POSTS TO LINK TO (use /blog/[slug]):
 ${linkedSlugs.map((s) => `- /blog/${s}`).join('\n')}
 
-KALDON SIGNUP (app domain, use this exact URL whenever linking to signup or starting a free trial):
-  https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_${post.slug.replace(/-/g, '_')}
+KALDON OFFER (use this URL for current terms. Do not promise a trial or quote an evergreen price):
+  https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_${post.slug.replace(/-/g, '_')}
 ${trendBlock ? `\n${trendBlock}\n` : ''}
 Generate the JSON response per the format and rules in the system prompt. The "slug" field in your output must be exactly: ${post.slug}`;
 

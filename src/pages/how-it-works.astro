@@ -172,10 +172,10 @@ const phases = [
         Ready to start?
       </h2>
       <p class="mt-5 text-body-lg" style="color: var(--ghost);">
-        Your first 2 product scans are free. No credit card required.
+        Scale LOCK IN includes 2 full analyses and 2 separate discovery scan attempts each paid month.
       </p>
       <div class="mt-8">
-        <Button variant="primary" size="large" href={appUrl('/signup', 'how_it_works_cta')} data-event="how_it_works_cta">
+        <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'how_it_works_cta', { extra: { coupon: 'LOCK IN' } })} data-event="how_it_works_cta">
           Start Your First Analysis
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>

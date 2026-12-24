@@ -81,11 +81,11 @@ const featureScreens = [
       <div class="coming-soon-card">
         <span class="kicker">Coming soon</span>
         <p class="coming-soon-copy">
-          Live click-through demo and 90-second video walkthrough are in production. Expected later this quarter. Want to be notified the moment they go live?
+          Live click-through demo and video walkthrough are in production. Browse the annotated screenshots below, or review the current subscription offer.
         </p>
         <div class="mt-5">
-          <Button variant="secondary" href={appUrl('/signup', 'demo_notify_cta')} data-event="demo_notify_cta">
-            Get notified
+          <Button variant="secondary" href="/pricing" data-offer-href={appUrl('/pricing', 'demo_notify_cta', { extra: { coupon: 'LOCK IN' } })} data-event="demo_notify_cta">
+            See current offer
           </Button>
         </div>
       </div>
@@ -167,11 +167,11 @@ const featureScreens = [
         Ready to try it yourself?
       </h2>
       <p class="mt-5 text-body-lg" style="color: var(--ghost);">
-        Your first 2 product scans are free. No credit card required.
+        Scale LOCK IN includes 2 full analyses and 2 separate discovery scan attempts each paid month.
       </p>
       <div class="mt-8">
-        <Button variant="primary" size="large" href={appUrl('/signup', 'demo_final_cta')} data-event="demo_final_cta">
-          Start Free
+        <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'demo_final_cta', { extra: { coupon: 'LOCK IN' } })} data-event="demo_final_cta">
+          See Scale offer
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
           </svg>

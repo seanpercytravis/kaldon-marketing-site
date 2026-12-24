@@ -11,30 +11,36 @@ const campaign = `${placement}_scale_lock_in`;
 
 <section id="scale-lock-in" hidden data-lock-in-entry aria-label="Scale LOCK IN offer" class="container-custom pt-4">
   <div class="offer-card">
-    <div class="offer-copy">
-      <p class="offer-heading font-display">Scale LOCK IN <span class="offer-price">$97 <span>USD / month</span></span></p>
-      <p>New paid subscriptions only. Keep this rate while your monthly Scale plan stays active. Canceling or switching plans ends the rate.</p>
-      <p><strong data-lock-in-analyses></strong> and 2 discovery scans per paid month. Standard Scale includes 100 analyses per month. Extra analyses and tool credits are purchased separately.</p>
+    <div class="offer-top">
+      <div>
+        <p class="offer-heading font-display">Scale LOCK IN <span class="offer-price">$97 <span>USD / month</span></span></p>
+        <p class="offer-summary"><strong data-lock-in-analyses></strong> · 2 discovery scan attempts · 0 included content credits each paid month.</p>
+      </div>
+      <Button href={appUrl('/pricing', campaign, { extra: { coupon: 'LOCK IN' } })} class="offer-cta" size="large" data-event={`${campaign}_cta_click`}>
+        Get Scale LOCK IN
+        <span aria-hidden="true">→</span>
+      </Button>
     </div>
-    <Button href={appUrl('/pricing', campaign, { extra: { coupon: 'LOCK IN' } })} class="offer-cta" size="large" data-event={`${campaign}_cta_click`}>
-      View LOCK IN offer
-      <span aria-hidden="true">→</span>
-    </Button>
+    <div class="offer-copy">
+      <p>New paid subscriptions only. Keep this rate while your monthly Scale plan stays active. Canceling or switching plans ends the rate.</p>
+      <p>Discovery scan attempts use a separate allowance. Manual edits and downloads are included.</p>
+      <p><span data-offer-overage></span> <span data-offer-credits></span></p>
+    </div>
   </div>
 </section>
 
 <style>
   [data-lock-in-entry] { scroll-margin-top: 100px; }
   .offer-card {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
     padding: 20px;
     border: 1px solid var(--hairline);
     border-radius: 12px;
     background: var(--deep-space);
   }
-  .offer-copy { min-width: 0; }
+  .offer-top { display: flex; flex-direction: column; gap: 16px; }
+  .offer-summary { color: var(--text-secondary); font-size: 15px; line-height: 1.45; }
+  .offer-summary strong { color: var(--chalk); }
+  .offer-copy { min-width: 0; margin-top: 16px; }
   .offer-heading {
     color: var(--chalk);
     font-size: clamp(22px, 3vw, 30px);
@@ -49,26 +55,8 @@ const campaign = `${placement}_scale_lock_in`;
   .offer-copy strong { color: var(--chalk); font-weight: 600; }
   .offer-cta { width: 100%; justify-content: center; flex-shrink: 0; }
   @media (min-width: 768px) {
-    .offer-card { flex-direction: row; align-items: center; justify-content: space-between; padding: 24px; }
+    .offer-card { padding: 24px; }
+    .offer-top { flex-direction: row; align-items: center; justify-content: space-between; }
     .offer-cta { width: auto; }
   }
 </style>
-
-<script>
-  import { campaignDisplayActive, fetchLockInAnalyses } from '../../lib/lock-in-offer.mjs';
-
-  async function showActiveOffer() {
-    if (!campaignDisplayActive()) return;
-    const analyses = await fetchLockInAnalyses();
-    if (analyses === null || !campaignDisplayActive()) return;
-    for (const entry of document.querySelectorAll<HTMLElement>('[data-lock-in-entry]')) {
-      const allowance = entry.querySelector('[data-lock-in-analyses]');
-      if (!allowance) continue;
-      allowance.textContent = `${analyses} full ${analyses === 1 ? 'analysis' : 'analyses'}`;
-      entry.hidden = false;
-      const jump = document.querySelector<HTMLElement>('[data-lock-in-jump-wrap]');
-      if (jump) jump.hidden = false;
-    }
-  }
-  void showActiveOffer();
-</script>

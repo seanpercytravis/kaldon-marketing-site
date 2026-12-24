@@ -1,142 +1,26 @@
 ---
-// PricingTeaser.astro. 5-tier teaser (Free / Growth / Pro / Scale / Enterprise)
-// Matches V3 spec prices: 0 / 149 / 299 / 499 / 1,499.
-// Pro gets the gradient-border treatment. Gold CTA on Pro, secondary elsewhere.
 import { appUrl } from '../../lib/urls';
-
-const tiers = [
-  { name: 'Free',       slug: 'free',       price: '$0',     period: 'forever', sub: '2 discovery scans / month',            cta: 'Start Free' },
-  { name: 'Growth',     slug: 'growth',     price: '$149',   period: '/ mo',    sub: '5 analyses / mo',        cta: 'Start Growth' },
-  { name: 'Pro',        slug: 'pro',        price: '$299',   period: '/ mo',    sub: '15 analyses / mo',       cta: 'Start Pro',     highlight: true },
-  { name: 'Scale',      slug: 'scale',      price: '$499',   period: '/ mo',    sub: '100 analyses + store',   cta: 'Start Scale' },
-  { name: 'Enterprise', slug: 'enterprise', price: '$1,499', period: '/ mo',    sub: '300 analyses + agency',  cta: 'Talk to Sales' },
-];
 ---
 
-<section class="section-spacing" style="background: var(--void);">
-  <div class="container-custom">
-    <header class="max-w-prose mx-auto text-center mb-12 md:mb-16">
-      <span class="kicker">Pricing</span>
-      <h2 class="font-display font-semibold text-chalk" style="font-weight: 600; font-size: clamp(32px, 4.5vw, 48px); line-height: 1.1; letter-spacing: -0.02em;">
-        One platform. The cost of one tool in the stack it replaces.
-      </h2>
-      <p class="mt-4 text-body-lg" style="color: var(--ghost);">
-        Every plan includes full intelligence across Amazon, Walmart, and DTC. Start free. Scale when the revenue catches up.
-      </p>
-    </header>
-
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 max-w-6xl mx-auto">
-      {tiers.map((t) => (
-        <div class={`tier ${t.highlight ? 'tier-highlight' : ''}`}>
-          {t.highlight && <span class="tier-badge">Most Popular</span>}
-          <p class="tier-name">{t.name}</p>
-          <p class="tier-price">
-            <span class="tier-amount">{t.price}</span>
-            {t.period && <span class="tier-period">{t.period}</span>}
-          </p>
-          <p class="tier-sub">{t.sub}</p>
-          <a
-            href={t.name === 'Enterprise'
-              ? 'mailto:beta@kaldon.io?subject=Enterprise%20plan%20inquiry'
-              : appUrl('/signup', 'home_pricing_teaser', { extra: { plan: t.slug } })}
-            class={t.highlight ? 'btn-primary w-full justify-center' : 'btn-secondary w-full justify-center'}
-            style="margin-top: 20px; height: 40px; font-size: 14px;"
-          >
-            {t.cta}
-          </a>
-        </div>
-      ))}
+<section class="section-spacing" style="background: var(--void);" data-offer-verified hidden>
+  <div class="container-custom max-w-4xl">
+    <span class="kicker">One subscription</span>
+    <h2 class="font-display text-chalk mt-2" style="font-size: clamp(32px, 4.5vw, 48px); line-height: 1.1;">Know what $97 a month includes.</h2>
+    <div class="grid md:grid-cols-3 gap-4 mt-8">
+      <div class="offer-point"><strong>2 full analyses</strong><span>Detailed product reports with photos each paid month.</span></div>
+      <div class="offer-point"><strong>2 discovery scan attempts</strong><span>Find product ideas with a separate monthly allowance.</span></div>
+      <div class="offer-point"><strong>0 content credits</strong><span>Optional AI tools use purchased credits. Manual edits and downloads are included.</span></div>
     </div>
-
-    <div class="mt-10 md:mt-12 text-center">
-      <a href="/pricing" class="link-arrow">
-        See all plans and features
-        <span class="arrow" aria-hidden="true">→</span>
-      </a>
+    <p class="mt-6 text-body-sm" style="color: var(--ghost);"><span data-offer-overage></span> <span data-offer-credits></span> New paid subscriptions only. The $97 USD monthly rate lasts while your Scale subscription stays active; canceling or switching ends it.</p>
+    <div class="mt-8 flex flex-col sm:flex-row sm:items-center gap-4">
+      <a href={appUrl('/pricing', 'home_pricing_teaser', { extra: { coupon: 'LOCK IN' } })} class="btn-primary btn-large max-w-full whitespace-normal text-center !h-auto min-h-[52px] py-2" data-event="home_pricing_cta">Get Scale LOCK IN · $97/month <span aria-hidden="true">→</span></a>
+      <a href="/pricing" class="link-arrow">Read all offer terms <span class="arrow" aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
 
 <style>
-  .tier {
-    background: var(--deep-space);
-    border: 1px solid var(--hairline);
-    border-radius: 12px;
-    padding: 24px 20px;
-    display: flex;
-    flex-direction: column;
-    position: relative;
-  }
-  .tier-highlight {
-    background: var(--deep-space);
-    position: relative;
-    border-color: transparent;
-    box-shadow: var(--shadow-lift);
-    transform: translateY(-4px);
-  }
-  .tier-highlight::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    padding: 1px;
-    border-radius: inherit;
-    background: linear-gradient(135deg, rgba(255, 184, 0, 0.55), rgba(0, 212, 255, 0.28) 55%, rgba(255, 255, 255, 0.05));
-    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-    -webkit-mask-composite: xor;
-            mask-composite: exclude;
-    pointer-events: none;
-  }
-
-  .tier-badge {
-    position: absolute;
-    top: 16px;
-    right: 16px;
-    background: var(--gold);
-    color: var(--void);
-    font-family: var(--font-mono);
-    font-size: 9px;
-    font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    padding: 4px 8px;
-    border-radius: 999px;
-  }
-
-  .tier-name {
-    font-family: var(--font-display);
-    font-weight: 600;
-    font-size: 16px;
-    color: var(--chalk);
-    letter-spacing: -0.01em;
-  }
-  .tier-price {
-    margin-top: 8px;
-    display: flex;
-    align-items: baseline;
-    gap: 4px;
-  }
-  .tier-amount {
-    font-family: var(--font-display);
-    font-weight: 500;
-    font-size: 32px;
-    color: var(--chalk);
-    letter-spacing: -0.025em;
-    line-height: 1;
-  }
-  .tier-period {
-    font-family: var(--font-mono);
-    font-size: 12px;
-    color: var(--ghost);
-  }
-  .tier-sub {
-    margin-top: 6px;
-    font-size: 13px;
-    color: var(--ghost);
-    flex: 1;
-  }
+  .offer-point { padding: 24px; border: 1px solid var(--hairline); border-radius: 12px; background: var(--deep-space); display: flex; flex-direction: column; gap: 8px; }
+  .offer-point strong { color: var(--chalk); font-family: var(--font-display); font-size: 18px; }
+  .offer-point span { color: var(--ghost); font-size: 14px; line-height: 1.5; }
 </style>
-
-<script>
-  import { revealCards } from '../../scripts/motion';
-  revealCards('.tier', { stagger: 0.08, distance: 16, start: 'top 90%' });
-</script>

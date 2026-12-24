@@ -14,17 +14,10 @@ const painPoints = [
 const howItHelps = [
   { title: 'Professional output for every client', desc: "Kaldon generates agency-quality deliverables for every client: brand identities, content calendars, landing pages, and stores. Your Friday client gets the same quality as your Monday client." },
   { title: 'Minutes instead of hours', desc: 'Product analysis takes minutes, not days. Brand generation takes minutes, not weeks. Content creation takes minutes, not hours. You reclaim 30+ hours per client launch.' },
-  { title: 'Scale without hiring', desc: 'The Scale plan supports 10 brands from one dashboard. Enterprise supports agencies and teams. Go from 2 launches per month to 10 without adding headcount. Margins improve as you scale.' },
+  { title: 'Repeat work from one dashboard', desc: 'Use the Scale workspace to organize product research and launch assets. Check the current monthly analysis allowance before planning client volume.' },
   { title: 'Repeatable process', desc: 'Every client goes through the same 5-phase pipeline. Discover, Build, Create, Launch, Grow. Consistent process means consistent results and predictable timelines.' },
   { title: 'Impress at every touchpoint', desc: 'Share AI analysis reports, brand boards, and content previews with clients at each milestone. They see professional deliverables and feel confident in your process.' },
-  { title: 'Dedicated support at Enterprise', desc: 'Enterprise includes a dedicated account manager and custom onboarding. Agencies running 10+ clients get white-glove attention when they need it.' },
-];
-
-const economics = [
-  { label: 'Your Kaldon cost', value: '$1,499 / mo', sub: 'Enterprise. 10+ clients' },
-  { label: 'Client launch fee', value: '$3,000–5,000', sub: 'Per client, your pricing' },
-  { label: 'Launches per month', value: '8–10', sub: 'With the Kaldon pipeline' },
-  { label: 'Your time per launch', value: '4–6 hrs', sub: 'Down from 40+ hours' },
+  { title: 'Clear usage before you commit', desc: 'Scale LOCK IN includes 2 full analyses and 2 discovery scan attempts per paid month. Extra analyses and optional tool credits are separate purchases.' },
 ];
 
 const structuredData = [
@@ -49,13 +42,6 @@ const structuredData = [
       audienceType: 'eCommerce agencies and consultants',
       name: 'Agencies and teams running multiple client brands',
     },
-    offers: {
-      '@type': 'Offer',
-      price: '1499',
-      priceCurrency: 'USD',
-      description: 'Enterprise plan at $1,499/mo for agencies running 10+ client brands.',
-      availability: 'https://schema.org/InStock',
-    },
   },
 ];
 ---
@@ -76,8 +62,8 @@ const structuredData = [
     ]}
   >
     <div class="mt-8 flex justify-center">
-      <Button variant="primary" size="large" href={appUrl('/signup', 'use_cases_agencies_hero')} data-event="agencies_hero_cta">
-        Start Free, 2 Product Scans Included
+      <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'use_cases_agencies_hero', { extra: { coupon: 'LOCK IN' } })} data-event="agencies_hero_cta">
+        See Scale offer
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
         </svg>
@@ -124,26 +110,6 @@ const structuredData = [
     </div>
   </section>
 
-  <section class="section-spacing" style="background: var(--void);">
-    <div class="container-custom max-w-4xl">
-      <header class="text-center mb-10">
-        <span class="kicker">The economics</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          Simple math for scaling agencies.
-        </h2>
-      </header>
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
-        {economics.map((e) => (
-          <div class="econ-card">
-            <span class="econ-label">{e.label}</span>
-            <p class="econ-value">{e.value}</p>
-            <span class="econ-sub">{e.sub}</span>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
   <UseCaseCrossLinks current="agencies" />
 
   <section class="section-spacing-lg relative overflow-hidden" style="background: var(--void);">
@@ -157,11 +123,11 @@ const structuredData = [
         More clients. Less work. Better margins.
       </h2>
       <p class="mt-5 text-body-lg" style="color: var(--ghost);">
-        Start free. See what agency-grade output at AI speed feels like.
+        See the Scale LOCK IN offer and its monthly allowance before you decide.
       </p>
       <div class="mt-8">
-        <Button variant="primary" size="large" href={appUrl('/signup', 'use_cases_agencies_final')} data-event="agencies_final_cta">
-          Start Free, 2 Product Scans Included
+        <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'use_cases_agencies_final', { extra: { coupon: 'LOCK IN' } })} data-event="agencies_final_cta">
+          See Scale offer
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
           </svg>

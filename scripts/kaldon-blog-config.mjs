@@ -18,7 +18,7 @@ export const KALDON_BRAND = {
   colorPrimary: '#00D4FF',
   colorSecondary: '#FFB800',
   colorAccent: '#F5F5F7',
-  marketContext: `Kaldon is a unified 5-phase SaaS platform that replaces the 6+ premium subscriptions and 3+ freelance services most eCommerce sellers stack to launch a product: research (Jungle Scout Brand Owner + Helium 10 Diamond), content (ChatGPT Pro, Jasper Business, Copy.ai Team), visuals (Canva Teams + Adobe CC + Midjourney), social (Later Agency + Hootsuite Business), store (Shopify Advanced + premium apps), and per-launch services (pro photography, listing agencies, brand studios). A premium DIY stack runs $18,000 to $50,000+ per year. Kaldon Growth is $149/mo and covers the whole pipeline. Core differentiator: discovers UNMET DEMAND the market is paying for but nobody is shipping yet, vs research tools that help you clone existing bestsellers. The 5 phases are Discover, Build, Create, Launch, Grow. ICP: new sellers looking for first product, existing Amazon brands expanding to DTC/Walmart, agencies running client launches. 150+ brands have been launched using the 5-phase process that Kaldon now productizes.`,
+  marketContext: `Kaldon helps ecommerce sellers find unmet needs, check competing products, and decide what to test before buying inventory. The five phases are Discover, Build, Create, Launch and Grow. Write for first-time sellers, brands expanding to new channels and agencies running client launches. Use one real buyer problem and explain the test that would change the decision. Link to https://kaldon.io/pricing for current terms. Never hard-code Kaldon prices, special offers, free allowances or savings claims in articles. Extra analyses and paid content tools cost more. Do not imply guaranteed demand or sales.`,
 };
 
 /**
@@ -37,7 +37,7 @@ export const PILLAR = {
     'How to validate a UVP before you spend',
     'Supplier verification and why capability beats quotes',
     'Brand, content, store, and ad setup as one connected workflow',
-    'The full economics: $18K-$50K DIY stack vs $149/mo consolidated platform',
+    'Compare actual tool bills, optional usage and launch costs for one product',
     'When to launch, when to wait, when to kill the idea',
   ],
   faqQuestions: [
@@ -224,7 +224,7 @@ export const CLUSTER_POSTS = [
     targetKeyword: 'ecommerce agency vs ai platform',
     searchIntent: 'commercial',
     wordCountTarget: 1600,
-    angle: 'When a $10K/mo agency retainer is worth it, and when an AI platform at $149/mo wins on speed, cost, and output quality. Ideal for agencies considering how to differentiate.',
+    angle: 'Compare a managed launch with running one in-house. Count staff time and paid tool usage alongside the agency fee.',
     contentType: 'comparison',
     publishWeek: 16,
   },

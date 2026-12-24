@@ -6,7 +6,7 @@ export function campaignDisplayActive(now = Date.now()) {
 
 // The app owns offer availability and the analysis allowance. No account or
 // billing data is needed for this public query.
-export async function fetchLockInAnalyses(fetchOffer = fetch) {
+export async function fetchLockInTerms(fetchOffer = fetch) {
   try {
     const response = await fetchOffer('https://app.kaldon.io/api/trpc/billing.scaleLockInOffer', {
       credentials: 'omit',
@@ -20,7 +20,11 @@ export async function fetchLockInAnalyses(fetchOffer = fetch) {
     if (!Number.isSafeInteger(terms?.monthlyAnalyses) || terms.monthlyAnalyses <= 0 ||
         typeof terms.overageDescription !== 'string' || !terms.overageDescription.trim() ||
         typeof terms.postAnalysisDescription !== 'string' || !terms.postAnalysisDescription.trim()) return null;
-    return terms.monthlyAnalyses;
+    return {
+      monthlyAnalyses: terms.monthlyAnalyses,
+      overageDescription: terms.overageDescription,
+      postAnalysisDescription: terms.postAnalysisDescription,
+    };
   } catch {
     return null;
   }

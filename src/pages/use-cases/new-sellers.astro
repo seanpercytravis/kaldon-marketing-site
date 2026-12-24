@@ -15,7 +15,7 @@ const howItHelps = [
   { title: 'Guided pipeline', desc: 'Kaldon walks you through 5 phases in order: Discover, Build, Create, Launch, Grow. Each step feeds the next. No guesswork about what comes next.' },
   { title: 'AI does the heavy lifting', desc: 'Product analysis, brand identity, content creation, store deployment, and ad optimization are all handled by AI. You make decisions. Kaldon does the work.' },
   { title: 'Professional output from day one', desc: 'Your brand, content, and store look like you spent thousands. Competitors and customers will never know you did it yourself in an afternoon.' },
-  { title: '2 free analyses to start', desc: 'No credit card required. Run two full product analyses before you spend a dollar. See exactly what Kaldon delivers before you commit.' },
+  { title: 'Clear monthly allowance', desc: 'Scale LOCK IN includes 2 full analyses and 2 separate discovery scan attempts each paid month. Read an example report before you decide.' },
 ];
 
 const timeline = [
@@ -47,13 +47,6 @@ const structuredData = [
       audienceType: 'New eCommerce sellers',
       name: 'First-time and beginner online sellers',
     },
-    offers: {
-      '@type': 'Offer',
-      price: '0',
-      priceCurrency: 'USD',
-      description: 'Free tier with 2 product analyses included; paid plans start at $119/mo (annual).',
-      availability: 'https://schema.org/InStock',
-    },
   },
 ];
 ---
@@ -68,14 +61,14 @@ const structuredData = [
     headline="From market gap to your first product."
     subhead="Don't guess what to sell. Build what the market is already asking for. Kaldon replaces the 12 tools, the $15,000 agency, and months of trial and error with one guided pipeline that takes you from demand signal to shipped product."
     stats={[
-      { label: 'Free analyses', numeral: 2, sub: 'No credit card required', accent: 'gold' },
+      { label: 'Included analyses', numeral: 2, sub: 'Each paid month', accent: 'gold' },
       { label: 'Minutes to first report', numeral: 15, sub: 'From signup to brief' },
       { label: 'Days to launch', numeral: '1–2', sub: 'Concept to live business', accent: 'signal' },
     ]}
   >
     <div class="mt-8 flex justify-center">
-      <Button variant="primary" size="large" href={appUrl('/signup', 'use_cases_new_sellers_hero')} data-event="new_sellers_hero_cta">
-        Start Free, 2 Product Scans Included
+      <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'use_cases_new_sellers_hero', { extra: { coupon: 'LOCK IN' } })} data-event="new_sellers_hero_cta">
+        See Scale offer
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
         </svg>
@@ -163,11 +156,11 @@ const structuredData = [
         Stop researching. Start building.
       </h2>
       <p class="mt-5 text-body-lg" style="color: var(--ghost);">
-        Your first 2 product scans are free. No credit card. No experience needed.
+        Scale LOCK IN includes 2 full analyses and 2 separate discovery scan attempts each paid month.
       </p>
       <div class="mt-8">
-        <Button variant="primary" size="large" href={appUrl('/signup', 'use_cases_new_sellers_final')} data-event="new_sellers_final_cta">
-          Start Free, 2 Product Scans Included
+        <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'use_cases_new_sellers_final', { extra: { coupon: 'LOCK IN' } })} data-event="new_sellers_final_cta">
+          See Scale offer
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
           </svg>

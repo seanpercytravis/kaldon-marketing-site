@@ -137,7 +137,7 @@ Kaldon helps you identify products with unmet demand before you approach supplie
 
 This changes the supplier conversation. Instead of asking to resell a saturated ASIN, you can approach suppliers with data showing a demand gap and ask whether they have inventory or private-label capacity to fill it. Suppliers respond better to sellers who bring market intelligence, not just an order form.
 
-Kaldon also generates the content and creative assets needed for a professional business website, Amazon listings, and social media. [Start your free trial at Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_supplier_credibility_new_amazon_seller_approval_workflow_2026) and build the credibility stack and product pipeline at the same time.
+Kaldon also generates the content and creative assets needed for a professional business website, Amazon listings, and social media. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_supplier_credibility_new_amazon_seller_approval_workflow_2026) for monthly allowances and optional costs before you decide.
 
 ## Supplier Lead Time and Compliance Matter More Than Price
 

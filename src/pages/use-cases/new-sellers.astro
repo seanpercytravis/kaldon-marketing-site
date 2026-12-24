@@ -1,185 +1,71 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../../components/ui/PageHero.astro';
-import Button from '../../components/ui/Button.astro';
 import UseCaseCrossLinks from '../../components/ui/UseCaseCrossLinks.astro';
 import { appUrl } from '../../lib/urls';
-
-const painPoints = [
-  { title: 'Overwhelmed by tools', desc: 'You have subscriptions to Jungle Scout, Helium 10, Canva, Jasper, Shopify, and a dozen others. None of them talk to each other. You spend more time switching tabs than making progress.' },
-  { title: "Don't know where to start", desc: 'Every YouTube video tells you something different. Validate your niche. Find a supplier. Build a brand. Run ads. The order changes depending on who you listen to. You are stuck in research mode.' },
-  { title: "Can't afford an agency", desc: 'Professional product research, branding, and store setup cost $10,000–25,000 through an agency. You do not have that budget. But doing it yourself produces amateur results.' },
+const problems = [
+  [
+    "A trend is not a buyer",
+    "Search interest and social views can point to a topic. They do not prove someone will buy your version."
+  ],
+  [
+    "A margin can hide costs",
+    "Shipping, fees, returns, samples and ads can erase an attractive headline margin."
+  ],
+  [
+    "The order matters",
+    "A listing or brand asset is useful only after you know what product you can source and what claim you can support."
+  ]
 ];
-
-const howItHelps = [
-  { title: 'Guided pipeline', desc: 'Kaldon walks you through 5 phases in order: Discover, Build, Create, Launch, Grow. Each step feeds the next. No guesswork about what comes next.' },
-  { title: 'AI does the heavy lifting', desc: 'Product analysis, brand identity, content creation, store deployment, and ad optimization are all handled by AI. You make decisions. Kaldon does the work.' },
-  { title: 'Professional output from day one', desc: 'Your brand, content, and store look like you spent thousands. Competitors and customers will never know you did it yourself in an afternoon.' },
-  { title: 'Clear monthly allowance', desc: 'Scale LOCK IN includes 2 full analyses and 2 separate discovery scan attempts each paid month. Read an example report before you decide.' },
+const steps = [
+  [
+    "Choose one narrow candidate",
+    "Name the buyer, the problem and a product idea. Keep the scope small enough to test."
+  ],
+  [
+    "Inspect a full report",
+    "Look for sources, estimates, tradeoffs and the next action. Treat any score as a prompt to inspect evidence."
+  ],
+  [
+    "Check the physical and financial facts",
+    "Request a quote and sample. Calculate landed cost, fees and a downside case."
+  ],
+  [
+    "Run a small real-world test",
+    "Get direct buyer feedback and track the result. Decide whether to revise, continue or stop."
+  ]
 ];
-
-const timeline = [
-  { time: 'Hour 1', action: 'Run your first product analysis. Get a viability score, competitive breakdown, AI product mockups, and a step-by-step action plan.' },
-  { time: 'Hour 2', action: 'Generate your brand identity: logo, colors, typography, voice guidelines. Everything stored in your Brand Vault.' },
-  { time: 'Hour 3', action: 'Create a month of social content across 5 platforms. Generate AI videos and a conversion-optimized landing page.' },
-  { time: 'Hour 4', action: 'Deploy your store with checkout, automated emails, and chatbot. Auto-scheduled SEO blog content starts running.' },
+const evidence = [
+  "A buyer problem in plain language",
+  "At least one independent demand check",
+  "A supplier quote and inspected sample",
+  "A cost model including fees and returns"
 ];
-
-const structuredData = [
-  {
-    '@context': 'https://schema.org',
-    '@type': 'Service',
-    name: 'Kaldon for New eCommerce Sellers',
-    serviceType: 'eCommerce Intelligence Platform',
-    description:
-      "Kaldon's AI-powered 5-phase pipeline takes new eCommerce sellers from product idea to first sale, replacing 12+ separate tools and the typical $15,000 launch agency.",
-    url: 'https://kaldon.io/use-cases/new-sellers',
-    provider: {
-      '@type': 'Organization',
-      '@id': 'https://kaldon.io/#org',
-      name: 'Kaldon',
-      url: 'https://kaldon.io',
-      logo: 'https://kaldon.io/images/logos/kaldon-logo-dark.svg',
-    },
-    areaServed: 'Worldwide',
-    audience: {
-      '@type': 'Audience',
-      audienceType: 'New eCommerce sellers',
-      name: 'First-time and beginner online sellers',
-    },
-  },
+const faqs = [
+  [
+    "Does a report guarantee the product will sell?",
+    "No. It helps you choose what to test. Demand, sourcing and sales still need real-world proof."
+  ],
+  [
+    "Do I need an account to read the example?",
+    "No. The public example report is free to read."
+  ],
+  [
+    "What does the subscription include?",
+    "The verified Scale LOCK IN offer includes 2 full analyses and 2 separate discovery scan attempts each paid month. There are no included content credits. Check current terms before subscribing."
+  ]
 ];
+const exampleUrl = appUrl('/discover/example-report', 'use_cases_new_sellers_example');
+const offerUrl = appUrl('/pricing', 'use_cases_new_sellers', { extra: { coupon: 'LOCK IN' } });
+const structuredData = [{ '@context': 'https://schema.org', '@type': 'Service', name: "Kaldon for New Sellers: Test a Product Idea", description: "See a product report before committing to inventory. Learn how to check demand, costs, suppliers and the next step as a new seller.", provider: { '@type': 'Organization', '@id': 'https://kaldon.io/#org' }, url: 'https://kaldon.io/use-cases/new-sellers' }, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
-
-<BaseLayout
-  title="Kaldon for New Sellers. From Product Idea to First Sale"
-  description="You have a product idea but don't know where to start. Kaldon's AI-powered pipeline takes you from research to revenue with zero experience required."
-  structuredData={structuredData}
->
-  <PageHero
-    kicker="For New Sellers"
-    headline="From market gap to your first product."
-    subhead="Don't guess what to sell. Build what the market is already asking for. Kaldon replaces the 12 tools, the $15,000 agency, and months of trial and error with one guided pipeline that takes you from demand signal to shipped product."
-    stats={[
-      { label: 'Included analyses', numeral: 2, sub: 'Each paid month', accent: 'gold' },
-      { label: 'Minutes to first report', numeral: 15, sub: 'From signup to brief' },
-      { label: 'Days to launch', numeral: '1–2', sub: 'Concept to live business', accent: 'signal' },
-    ]}
-  >
-    <div class="mt-8 flex justify-center">
-      <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'use_cases_new_sellers_hero', { extra: { coupon: 'LOCK IN' } })} data-event="new_sellers_hero_cta">
-        See Scale offer
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
-        </svg>
-      </Button>
-    </div>
-  </PageHero>
-
-  <section class="section-spacing" style="background: var(--void);">
-    <div class="container-custom max-w-5xl">
-      <header class="max-w-prose mx-auto text-center mb-12">
-        <span class="kicker">Sound familiar?</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          Every new seller hits the same walls.
-        </h2>
-        <p class="mt-4 text-body-lg" style="color: var(--ghost);">
-          You're not behind. You just don't have the right system yet.
-        </p>
-      </header>
-      <div class="grid md:grid-cols-3 gap-4">
-        {painPoints.map((p, i) => (
-          <div class="use-card">
-            <span class="use-num">{String(i + 1).padStart(2, '0')}</span>
-            <h3 class="use-title">{p.title}</h3>
-            <p class="use-body">{p.desc}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <section class="section-spacing" style="background: var(--void);">
-    <div class="container-custom max-w-5xl">
-      <header class="max-w-prose mx-auto text-center mb-12">
-        <span class="kicker">How Kaldon gets you there</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          One platform. One pipeline. Everything connected.
-        </h2>
-      </header>
-      <div class="grid sm:grid-cols-2 gap-4">
-        {howItHelps.map((item) => (
-          <div class="use-card">
-            <h3 class="use-title">{item.title}</h3>
-            <p class="use-body">{item.desc}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <section class="section-spacing" style="background: var(--void);">
-    <div class="container-custom max-w-3xl">
-      <header class="text-center mb-10">
-        <span class="kicker">Your first afternoon</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          What one session looks like.
-        </h2>
-        <p class="mt-4 text-body-lg" style="color: var(--ghost);">
-          Stop guessing. Start building.
-        </p>
-      </header>
-      <ol class="timeline">
-        {timeline.map((s, i) => (
-          <li>
-            <span class="timeline-num">{String(i + 1).padStart(2, '0')}</span>
-            <div>
-              <span class="timeline-time">{s.time}</span>
-              <p class="timeline-text">{s.action}</p>
-            </div>
-          </li>
-        ))}
-      </ol>
-    </div>
-  </section>
-
+<BaseLayout title={"Kaldon for New Sellers: Test a Product Idea"} description={"See a product report before committing to inventory. Learn how to check demand, costs, suppliers and the next step as a new seller."} structuredData={structuredData}>
+  <section class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-5xl"><p class="kicker">For new sellers</p><h1 class="font-display text-chalk mt-3" style="font-size: clamp(40px, 5.5vw, 60px); line-height: 1.08; letter-spacing: -0.022em;">What should you sell first?</h1><p class="text-body-lg text-ghost mt-5 max-w-3xl">Find a problem buyers keep having. Check what it costs to fix and test one sample before you place a large order.</p><div class="mt-8 flex flex-wrap gap-3"><a class="btn-primary min-h-11" href={exampleUrl} data-event="new_sellers_example_click">Read an example report <span aria-hidden="true">→</span></a><a class="secondary-link" href="#workflow">See the process</a></div><p class="text-sm text-ghost mt-3">No account needed. The example shows a candidate analysis, not verified sales.</p></div></section>
+  <section class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-5xl"><p class="kicker">The decision</p><h2 class="font-display text-chalk mt-2 text-3xl sm:text-4xl">What first-time sellers often miss</h2><div class="mt-7 grid md:grid-cols-3 gap-4">{problems.map(([title, body]) => <article class="border border-hairline rounded-card p-5 sm:p-6" style="background: var(--deep-space);"><h3 class="font-display text-xl text-chalk">{title}</h3><p class="text-ghost mt-3 leading-relaxed">{body}</p></article>)}</div></div></section>
+  <section id="workflow" class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-4xl"><p class="kicker">The workflow</p><h2 class="font-display text-chalk mt-2 text-3xl sm:text-4xl">A first product path you can finish</h2><ol class="mt-7 space-y-3">{steps.map(([title, body], i) => <li class="flex gap-4 border border-hairline rounded-card p-5 sm:p-6" style="background: var(--deep-space);"><span class="font-mono text-chalk" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><div><h3 class="font-display text-xl text-chalk">{title}</h3><p class="text-ghost mt-2 leading-relaxed">{body}</p></div></li>)}</ol></div></section>
+  <section class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-4xl grid md:grid-cols-2 gap-8"><div><p class="kicker">Evidence to keep</p><h2 class="font-display text-chalk mt-2 text-3xl">Before you place an order, have</h2><ul class="mt-5 space-y-3">{evidence.map((item) => <li class="border-t border-hairline pt-3 text-ghost">{item}</li>)}</ul></div><div><p class="kicker">Fit check</p><h2 class="font-display text-chalk mt-2 text-3xl">When this helps</h2><p class="text-ghost mt-5 leading-relaxed">Best when you need structure for an early product decision. If your main need is only a storefront for a product already proven, compare commerce platforms too.</p><a class="secondary-link mt-4 !px-0" href={exampleUrl} data-event="new_sellers_example_click">Inspect the example report <span aria-hidden="true">↗</span></a></div></div></section>
+  <section class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-4xl"><p class="kicker">Monthly use</p><h2 class="font-display text-chalk mt-2 text-3xl sm:text-4xl">Know the allowance before you plan</h2><p class="text-ghost mt-4 leading-relaxed">Kaldon offers one subscription to new buyers. Check eligibility, total charge, renewal terms and optional costs on the pricing page.</p><div data-offer-verified hidden class="mt-5 border border-hairline rounded-card p-5" style="background: var(--deep-space);"><p class="text-chalk font-medium">Scale LOCK IN: $97 USD per paid month</p><p class="text-ghost mt-2">For eligible new paid subscriptions: 2 full analyses and 2 separate discovery scan attempts each paid month. No content credits are included. Extra analyses are $39.99 each; optional credits start at $19 for 100. The rate lasts while the monthly Scale subscription stays active. Canceling or switching ends it.</p></div><a class="secondary-link mt-4 !px-0" href="/pricing">Read current pricing and terms</a></div></section>
+  <section class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-3xl"><p class="kicker">Questions</p><h2 class="font-display text-chalk mt-2 text-3xl sm:text-4xl">Before you start</h2><div class="mt-6 space-y-3">{faqs.map(([q, a]) => <details class="border border-hairline rounded-card" style="background: var(--deep-space);"><summary class="cursor-pointer min-h-[52px] p-5 text-chalk font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold rounded-card">{q}</summary><p class="text-ghost px-5 pb-5 leading-relaxed">{a}</p></details>)}</div></div></section>
   <UseCaseCrossLinks current="new-sellers" />
-
-  <section class="section-spacing-lg relative overflow-hidden" style="background: var(--void);">
-    <div
-      class="absolute inset-0 pointer-events-none"
-      style="background-image: radial-gradient(circle, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 24px 24px; -webkit-mask-image: radial-gradient(ellipse at center, black 0%, transparent 75%); mask-image: radial-gradient(ellipse at center, black 0%, transparent 75%);"
-      aria-hidden="true"
-    ></div>
-    <div class="container-custom relative z-10 text-center max-w-prose mx-auto">
-      <h2 class="font-display" style="font-weight: 500; font-size: clamp(32px, 4.5vw, 48px); line-height: 1.08; letter-spacing: -0.022em; color: var(--chalk);">
-        Stop researching. Start building.
-      </h2>
-      <p class="mt-5 text-body-lg" style="color: var(--ghost);">
-        Scale LOCK IN includes 2 full analyses and 2 separate discovery scan attempts each paid month.
-      </p>
-      <div class="mt-8">
-        <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'use_cases_new_sellers_final', { extra: { coupon: 'LOCK IN' } })} data-event="new_sellers_final_cta">
-          See Scale offer
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
-          </svg>
-        </Button>
-      </div>
-    </div>
-  </section>
+  <section class="section-spacing-lg" style="background: var(--void);"><div class="container-custom max-w-3xl"><h2 class="font-display text-chalk text-3xl sm:text-4xl">Read an example before you spend on a product.</h2><p class="text-ghost mt-4">Inspect the report first. If the workflow fits, review the current offer and limits before subscribing.</p><p data-offer-verified hidden class="text-ghost mt-4 text-sm">Eligible new paid subscriptions: $97 USD monthly, 2 full analyses, 2 separate scan attempts, 0 content credits. Extra analyses and credits cost more. The rate ends if you cancel or switch.</p><div class="mt-6 flex flex-wrap gap-3"><a class="btn-primary min-h-11" href="/pricing" data-offer-href={offerUrl} data-event="new_sellers_final_cta">See Scale offer <span aria-hidden="true">→</span></a><a class="secondary-link" href={exampleUrl} data-event="new_sellers_example_click">Read example report</a></div></div></section>
 </BaseLayout>
-
-<style>
-  .use-card { padding: 26px 24px; background: var(--deep-space); border: 1px solid var(--hairline); border-radius: 12px; transition: border-color 160ms var(--ease-out-quad); }
-  .use-card:hover { border-color: var(--hairline-active); }
-  .use-num { display: block; font-family: var(--font-mono); font-size: 13px; font-weight: 500; color: var(--gold); letter-spacing: -0.01em; margin-bottom: 10px; }
-  .use-title { font-family: var(--font-display); font-weight: 600; font-size: 17px; color: var(--chalk); letter-spacing: -0.01em; margin-bottom: 8px; }
-  .use-body { font-size: 14px; line-height: 1.55; color: var(--ghost); letter-spacing: -0.005em; }
-
-  .timeline { display: flex; flex-direction: column; gap: 12px; }
-  .timeline li { display: flex; gap: 18px; padding: 22px; background: var(--deep-space); border: 1px solid var(--hairline); border-radius: 12px; }
-  .timeline-num { font-family: var(--font-mono); font-size: 14px; font-weight: 500; color: var(--gold); letter-spacing: -0.01em; flex-shrink: 0; min-width: 24px; padding-top: 2px; }
-  .timeline-time { display: inline-block; font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ghost); font-weight: 500; margin-bottom: 6px; }
-  .timeline-text { font-size: 14px; line-height: 1.55; color: var(--chalk); letter-spacing: -0.005em; }
-</style>
+<style>.secondary-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; color: var(--chalk); text-decoration: underline; text-underline-offset: 4px; border-radius: 4px; } .secondary-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }</style>

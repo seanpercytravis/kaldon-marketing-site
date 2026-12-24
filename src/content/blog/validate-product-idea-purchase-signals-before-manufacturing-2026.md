@@ -262,7 +262,7 @@ Kaldon compresses this workflow from 5 weeks to 5 days by automating product res
 
 ## How Kaldon validates purchase signals before you commit to inventory
 
-Kaldon replaces the 6+ premium subscriptions and 3+ freelance services most eCommerce sellers stack to validate a product idea: research tools (Jungle Scout, Helium 10), content tools (ChatGPT Pro, Jasper, Copy.ai), visual tools (Canva, Adobe, Midjourney), social tools (Later, Hootsuite), store tools (Shopify + apps), and per-launch services (photography, listing agencies, brand studios). A premium DIY stack runs $18,000 to $50,000+ per year. Kaldon Growth is $149/month and covers the whole pipeline.
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
 The platform discovers **unmet demand** the market is paying for but nobody is shipping yet, versus research tools that help you clone existing bestsellers. The 5 phases are Discover, Build, Create, Launch, Grow.
 
@@ -278,7 +278,7 @@ The platform discovers **unmet demand** the market is paying for but nobody is s
 
 Kaldon's [validation framework](/blog/validate-product-uvp-before-buying-inventory) maps evidence to decision confidence and prevents chasing false confidence. The platform surfaces Tier 4 and Tier 5 signals and flags when a product hypothesis is supported only by Tier 1-2 evidence.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_validate_product_idea_purchase_signals_before_manufacturing_2026) and validate your next product idea with real purchase signals in 5 days, not 5 weeks.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_validate_product_idea_purchase_signals_before_manufacturing_2026) for monthly allowances and optional costs before you decide.
 
 ## Common validation mistakes and how to avoid them
 
@@ -324,7 +324,7 @@ The goal of validation is to fail fast and cheap, not to convince yourself to ma
 
 Kaldon prevents expensive failures by testing the riskiest assumption first and quantifying uncertainty at each stage. The platform flags when a product hypothesis is weak and recommends the next cheapest test. You still decide whether to manufacture. But the system removes the blind spots that cause expensive mistakes.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_validate_product_idea_purchase_signals_before_manufacturing_2026) and validate your next product idea with Kaldon's 5-phase framework in 5 days, not 5 weeks.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_validate_product_idea_purchase_signals_before_manufacturing_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

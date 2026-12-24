@@ -200,7 +200,7 @@ On TikTok Shop, the same product requires a creator to demonstrate why it is bet
 - You run **TikTok Shop for demand generation** and **Amazon for search-intent replenishment**.
 - You model **contribution margin separately per channel** and optimize SKU mix accordingly.
 
-This is the strategy [150+ brands have used in Kaldon's 5-phase process](https://kaldon.io/pricing): Discover unmet demand, Build the product to margin requirements, Create channel-specific content, Launch on the right platform first, Grow by layering channels as unit economics prove out.
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## TikTok Shop vs Amazon FBA: Real Operator Questions (FAQ)
 
@@ -247,9 +247,9 @@ Kaldon identifies unmet demand by layering:
 - **Listing saturation** (how many strong competitors already serve the demand)
 - **Margin requirements per channel** (which platform leaves enough contribution margin to serve the demand profitably)
 
-This is how 150+ brands have launched products that did not exist six months ago and now generate 25–40% contribution margin per order. Not by cloning bestsellers. By discovering what the market is paying for but nobody is shipping yet, then building to the margin structure the right channel requires.
+Not by cloning bestsellers. By discovering what the market is paying for but nobody is shipping yet, then building to the margin structure the right channel requires.
 
-[Start your free trial on Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_vs_amazon_fba_profit_calculator_2026) and run the 5-phase playbook on your first product. Discover surfaces unmet demand with margin analysis built in. Build walks you through landing cost and channel-specific P&L. Create generates listing content and creator hooks optimized for TikTok or Amazon. Launch automates the checklist. Grow tracks contribution margin per SKU per channel so you know where to scale.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_vs_amazon_fba_profit_calculator_2026) for monthly allowances and optional costs before you decide.
 
 The profit calculator is not a spreadsheet you fill in once. It is a decision framework you run on every SKU, every month, as fee structures and creator costs shift. That is how you stay profitable while competitors chase traffic without modeling margin.
 

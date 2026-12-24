@@ -20,7 +20,7 @@ Agent-ready product data is structured, machine-parsable catalog information tha
 
 Your product catalog is not just for human shoppers anymore. ChatGPT Ads, Meta Muse, Shopify Sidekick, and Google Gemini are now browsing, comparing, and recommending products on behalf of shoppers. They need data that is complete, consistent, trustworthy, and exposed via APIs or structured feeds. If your catalog is messy, stale, or HTML-only, agents will skip you and recommend competitors with cleaner data.
 
-This is [unmet demand discovery in reverse](/blog/find-winning-ecommerce-product-data-unmet-demand-playbook): instead of finding what shoppers want, you're making sure agents can find what you're shipping. The same way you optimize for Google's search crawlers, you now optimize for ChatGPT's shopping agents.
+This is [unmet demand discovery in reverse](/blog/find-winning-ecommerce-product-unmet-demand-playbook): instead of finding what shoppers want, you're making sure agents can find what you're shipping. The same way you optimize for Google's search crawlers, you now optimize for ChatGPT's shopping agents.
 
 On September 15, 2026, AWS and Salesforce announced expanded integrations that put CRM data, context, and skills inside Amazon Quick for AI agents, with no custom integration. On September 10, Shopify emphasized that Sidekick is becoming a more important part of the merchant experience, reinforcing that AI agents are now a default surface for product discovery across all plans. As of September 9, 2026, amazon.com's robots.txt blocked every major AI crawler and shopping agent, including GPTBot, ClaudeBot, PerplexityBot, Google-Extended, GoogleAgent-Shopping, and meta-externalagent. This means Amazon product data can't be scraped by agents directly, and DTC/Shopify merchants who allow agent access have a structural visibility advantage.
 
@@ -371,7 +371,7 @@ Agent-ready product data is not just a compliance checklist. It's a competitive 
 
 This is unmet demand discovery in reverse: instead of finding what shoppers want, you're making sure agents can find what you're shipping. The same way you optimize for Google's search crawlers, you now optimize for ChatGPT's shopping agents.
 
-The 5-phase Kaldon platform automates agent-ready data hygiene across Discover, Build, Create, Launch, and Grow. Instead of manually auditing GTINs, attribute fill, JSON-LD schema, and inventory lag, Kaldon surfaces gaps and recommends fixes in real-time. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_agent_ready_product_data_chatgpt_ads_meta_muse_shopify_agentic_commerce_2026) to see how agent-ready your catalog is today.
+The 5-phase Kaldon platform automates agent-ready data hygiene across Discover, Build, Create, Launch, and Grow. Instead of manually auditing GTINs, attribute fill, JSON-LD schema, and inventory lag, Kaldon surfaces gaps and recommends fixes in real-time. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_agent_ready_product_data_chatgpt_ads_meta_muse_shopify_agentic_commerce_2026) for monthly allowances and optional costs before you decide.
 
 ## Common Agent-Ready Data Mistakes
 
@@ -393,15 +393,15 @@ Here are the most common mistakes that break agent workflows:
 
 ## Agent-Ready Data and Unmet Demand Discovery
 
-Agent-ready product data is the flip side of [unmet demand discovery](/blog/find-winning-ecommerce-product-data-unmet-demand-playbook). Instead of finding what shoppers want, you're making sure agents can find what you're shipping.
+Agent-ready product data is the flip side of [unmet demand discovery](/blog/find-winning-ecommerce-product-unmet-demand-playbook). Instead of finding what shoppers want, you're making sure agents can find what you're shipping.
 
 If agents can't parse your catalog, they'll recommend competitors instead. This is unmet demand at the agent layer: shoppers want your product, but agents can't surface it, so the demand goes unmet.
 
 The solution is the same as unmet demand discovery: data hygiene, structured fields, and policy documentation. The difference is that agents are more literal than humans. They don't guess, they don't infer, and they don't scrape. They read structured data or they skip you.
 
-Kaldon's 5-phase platform treats agent-ready data as a core launch requirement, not an afterthought. In the Discover phase, Kaldon surfaces GTIN coverage, attribute fill, and schema completeness for your niche. In the Build phase, Kaldon recommends GTINs, attributes, and FAQ content for your product. In the Create phase, Kaldon generates JSON-LD schema and agent-ready descriptions. In the Launch phase, Kaldon audits your feed, API, and storefront for agent-readiness. In the Grow phase, Kaldon monitors price lag, inventory lag, and schema drift in real-time.
+Export the current fees, orders and refunds from the system of record, then calculate contribution margin for this SKU.
 
-[See how Kaldon optimizes your catalog for agent-readiness](https://kaldon.io/features) or [start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_agent_ready_product_data_chatgpt_ads_meta_muse_shopify_agentic_commerce_2026) to audit your catalog today.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_agent_ready_product_data_chatgpt_ads_meta_muse_shopify_agentic_commerce_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

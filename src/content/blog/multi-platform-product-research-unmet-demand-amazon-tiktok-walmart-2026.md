@@ -253,11 +253,11 @@ Pro photography ($800 per product) + listing optimization agency ($1,500 per pro
 
 Total: $18,000 to $50,000+ per year for a stack that still requires you to manually integrate data across tools, track demand transfer in spreadsheets, and synchronize launch timing with calendar reminders.
 
-**Kaldon Growth ($149/month, $1,788/year) replaces the entire stack.** One platform covers Discover (unmet demand across Amazon, TikTok, Walmart), Build (cross-platform P&L modeling), Create (listing content and creative for all three platforms), Launch (inventory sync and timing), and Grow (demand transfer tracking and channel optimization).
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 The difference is not just price. The difference is that Kaldon is built around the multi-platform unmet-demand framework from day one. You do not bolt together six tools and hope the data lines up. You get one system that discovers unmet demand, validates it across platforms, models capital requirements, synchronizes launch timing, and tracks demand transfer automatically.
 
-[Start your free Kaldon trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_multi_platform_product_research_unmet_demand_amazon_tiktok_walmart_2026) or [see pricing](https://kaldon.io/pricing).
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_multi_platform_product_research_unmet_demand_amazon_tiktok_walmart_2026) for monthly allowances and optional costs before you decide.
 
 ## What Changes in 2027 (And Why This Framework Still Works)
 
@@ -291,7 +291,7 @@ The winning approach starts with unmet demand and validates it across all platfo
 
 This is the first framework that integrates inventory pre-positioning requirements into unmet-demand discovery. It works because it solves the capital efficiency problem that kills most multi-platform launches: locking money into fulfillment networks before you know if the product works.
 
-[Try the 5-phase Kaldon workflow free for 14 days](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_multi_platform_product_research_unmet_demand_amazon_tiktok_walmart_2026) or read the [complete unmet demand playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook).
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_multi_platform_product_research_unmet_demand_amazon_tiktok_walmart_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

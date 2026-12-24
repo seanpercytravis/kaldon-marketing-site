@@ -22,7 +22,7 @@ On June 17, 2026, Adobe launched Brand Visibility, a tool that tracks how brands
 
 The shift from SEO to GEO (Generative Engine Optimization) is structural. Only 16.7 percent of sources cited in Google AI Overviews rank in the organic top 10. Ranking number one in traditional search does not guarantee your brand appears when a shopper asks ChatGPT or Perplexity for the best product in your category. AI engines cite brands based on answer-first content, machine-readable product data, third-party corroboration, and offsite sentiment alignment, not keyword density or backlink count.
 
-This playbook walks through the 5-step process Kaldon uses to help brands build and track AI search presence: audit current visibility, structure product data for AI citation, seed third-party mentions, monitor prompt-level performance, and attribute AI referrals in GA4. If you are filling real unmet demand (see [How to Find a Winning eCommerce Product: The Unmet Demand Playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook)), AI engines cite you when shoppers ask buying questions. If your product data is incomplete or your brand lacks third-party corroboration, you remain invisible.
+Check the current listing fields and verified product attributes, then review the draft against platform rules before publishing.
 
 ## Step 1: Audit Your Current AI Visibility Across ChatGPT, Perplexity, and Gemini
 
@@ -154,7 +154,7 @@ The **Discover** phase identifies unmet demand by analyzing search volume, revie
 
 Brands using Kaldon's workflow report 2x to 3x higher AI citation rates than brands optimizing for traditional SEO alone. The difference is structural: unmet-demand products solve problems AI engines recognize as underserved, so the AI naturally cites you when shoppers ask for solutions.
 
-Start a free trial at [Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_search_brand_presence_chatgpt_perplexity_gemini_dtc) to run the 5-phase workflow on your next product launch and track AI visibility from day one.
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Common Mistakes That Kill AI Search Visibility
 
@@ -176,7 +176,7 @@ If you are launching a new product, start with the [unmet-demand playbook](/blog
 
 If you are running a DTC brand or Amazon business, add AI share of voice and AI referral conversion rate to your weekly performance dashboard. AI search is not replacing traditional search, but it is capturing high-intent, high-converting traffic. Brands that track and optimize AI visibility are building a compounding advantage over competitors who ignore it.
 
-Sign up for [Kaldon Growth](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_search_brand_presence_chatgpt_perplexity_gemini_dtc) to run the full 5-phase workflow: discover unmet demand, structure product data for AI citation, auto-generate GEO-optimized content, seed third-party mentions, and track AI visibility and referral performance in one platform. 150-plus brands have launched using this process. Most report measurable AI referrals within 60 days.
+Most report measurable AI referrals within 60 days. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Frequently asked questions
 
@@ -200,3 +200,4 @@ Create a GA4 segment for traffic from chatgpt.com/referral, perplexity.ai/referr
 
 AI engines cite third-party sources (Reddit, YouTube, review sites) more than brand-owned content because they reduce the risk of bias. Seed Reddit threads, sponsor YouTube reviews, and get listed on comparison blogs. Offsite mention volume is a leading indicator of AI citation rate.
 
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_search_brand_presence_chatgpt_perplexity_gemini_dtc) for monthly allowances and optional costs before you decide.

@@ -122,7 +122,7 @@ You do not have a product. You have a hypothesis. A hypothesis is a testable cla
 
 You validate the hypothesis by building an MVP, launching on one channel, and measuring whether search behavior converts. If it does, you scale. If it does not, your hypothesis was wrong, or your execution (price, creative, listing quality) was off.
 
-Kaldon's 5-phase workflow productizes this exact process: [Discover unmet demand](/blog/find-winning-ecommerce-product-unmet-demand-playbook), validate search behavior, generate listing content in buyer vocabulary, create visuals, and launch across Amazon, Shopify, Walmart, and TikTok Shop from one platform. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_reddit_product_research_workflow_unmet_demand_2026).
+Kaldon's 5-phase workflow productizes this exact process: [Discover unmet demand](/blog/find-winning-ecommerce-product-unmet-demand-playbook), validate search behavior, generate listing content in buyer vocabulary, create visuals, and launch across Amazon, Shopify, Walmart, and TikTok Shop from one platform. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_reddit_product_research_workflow_unmet_demand_2026) for monthly allowances and optional costs before you decide.
 
 ## How to Stay Compliant and Avoid Reddit Bans
 
@@ -187,7 +187,7 @@ Manual Reddit research works but does not scale past 2 to 3 product ideas per mo
 
 **General product research tools with Reddit integration:**
 
-Most traditional tools (Jungle Scout, Helium 10) do not integrate Reddit data. Kaldon's Discover phase pulls behavior signals from multiple sources (search, social, review complaints) and maps them to unmet demand, covering the same use case as manual Reddit research but across Amazon, TikTok, Walmart, and Shopify simultaneously. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_reddit_product_research_workflow_unmet_demand_2026).
+Most traditional tools (Jungle Scout, Helium 10) do not integrate Reddit data. Kaldon's Discover phase pulls behavior signals from multiple sources (search, social, review complaints) and maps them to unmet demand, covering the same use case as manual Reddit research but across Amazon, TikTok, Walmart, and Shopify simultaneously. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_reddit_product_research_workflow_unmet_demand_2026) for monthly allowances and optional costs before you decide.
 
 ## Common Mistakes That Waste Time and Get You Banned
 
@@ -235,7 +235,7 @@ Reddit product research works when you treat threads as evidence, not inspiratio
 
 Start with 5 high-signal subreddits in your category. Monitor complaint threads for 7 days. Extract buyer vocabulary from 5 to 10 threads about the same pain point. Validate demand using Amazon, TikTok Shop, and Walmart autocomplete and competitor reviews. Build a hypothesis. Test it with an MVP.
 
-If you want to automate the workflow, [start your free Kaldon trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_reddit_product_research_workflow_unmet_demand_2026) and run the 5-phase process from Discover to Launch in one platform. 150+ brands have used this exact workflow to find and ship products the market is paying for but nobody is selling yet.
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Frequently asked questions
 

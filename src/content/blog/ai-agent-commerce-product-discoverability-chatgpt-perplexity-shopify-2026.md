@@ -63,7 +63,7 @@ On **Shopify**, audit your product metafields. AI agents read metafields for str
 
 On **Walmart**, audit your Item Setup and Specifications. Walmart Sparky (the internal AI shopping assistant) reads the same structured data as Walmart search.
 
-**Kaldon automates this audit across all your SKUs.** The Discover phase identifies missing attributes, contradictory data, and catalog gaps that block AI agent discoverability. [Start auditing your catalog in Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_agent_commerce_product_discoverability_chatgpt_perplexity_shopify_2026).
+**Kaldon automates this audit across all your SKUs.** The Discover phase identifies missing attributes, contradictory data, and catalog gaps that block AI agent discoverability. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_agent_commerce_product_discoverability_chatgpt_perplexity_shopify_2026) for monthly allowances and optional costs before you decide.
 
 ### Step 2: Write Citation-Ready Product Descriptions
 
@@ -81,7 +81,7 @@ Avoid:
 - Marketing fluff ("revolutionary," "incredible," "game-changing").
 - Contradictory claims (e.g., "lightweight" in one sentence, "heavy-duty" in another).
 
-**Kaldon's Build phase generates citation-ready product descriptions** using the same product intelligence that powers the Discover phase. The AI writes descriptions that agents can extract and summarize without hallucination. [Generate agent-ready descriptions in Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_agent_commerce_product_discoverability_chatgpt_perplexity_shopify_2026).
+**Kaldon's Build phase generates citation-ready product descriptions** using the same product intelligence that powers the Discover phase. The AI writes descriptions that agents can extract and summarize without hallucination. [Generate agent-ready descriptions in Kaldon](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_agent_commerce_product_discoverability_chatgpt_perplexity_shopify_2026).
 
 ### Step 3: Publish an `/agents.md` File (Shopify) or Equivalent Structured FAQ (Amazon, Walmart)
 
@@ -139,7 +139,7 @@ You cannot optimize what you do not measure. Start tracking where AI agents ment
 
 Tools to track AI agent visibility:
 
-- **Kaldon**: Tracks product mentions across ChatGPT, Perplexity, and other AI surfaces. Part of the Grow phase. [Start tracking AI agent visibility in Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_agent_commerce_product_discoverability_chatgpt_perplexity_shopify_2026).
+- **Kaldon**: Tracks product mentions across ChatGPT, Perplexity, and other AI surfaces. Part of the Grow phase. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_agent_commerce_product_discoverability_chatgpt_perplexity_shopify_2026) for monthly allowances and optional costs before you decide.
 - **Microsoft Clarity AI Visibility**: Tracks where Copilot cites and recommends your brand (announced August 21, 2026).
 - **Similarweb + NIQ Agentic Commerce Measurement** (Q4 2026 launch): Will track agentic shelf visibility, AI-driven traffic, and AI-driven conversion across ChatGPT, Gemini, Google AI Mode, Perplexity, and Claude.
 
@@ -188,23 +188,23 @@ Three mistakes account for most agent discoverability failures:
 
 AI agents penalize incomplete data more aggressively than traditional search. If your product is missing a category, specifications, or availability status, the agent skips it. If your product data contradicts itself (e.g., "lightweight" in the title, "heavy-duty" in the description), the agent hallucinates or cites a competitor.
 
-**Fix**: Audit product data for completeness and consistency. Use [Kaldon's Discover phase](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_agent_commerce_product_discoverability_chatgpt_perplexity_shopify_2026) to identify missing attributes and contradictions across all SKUs.
+**Fix**: Audit product data for completeness and consistency. Use [Kaldon's Discover phase](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_agent_commerce_product_discoverability_chatgpt_perplexity_shopify_2026) to identify missing attributes and contradictions across all SKUs.
 
 ### Pitfall 2: Marketing-Heavy, Citation-Weak Content
 
 AI agents extract and summarize content. If your content is vague or fluffy, the agent cannot extract a clear answer. If your content uses jargon or hype, the agent misinterprets it or hallucinates.
 
-**Fix**: Rewrite product descriptions to be citation-ready. Lead with the answer, use specific claims, and structure with bullets. Use [Kaldon's Build phase](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_agent_commerce_product_discoverability_chatgpt_perplexity_shopify_2026) to generate agent-ready descriptions.
+**Fix**: Rewrite product descriptions to be citation-ready. Lead with the answer, use specific claims, and structure with bullets. Use [Kaldon's Build phase](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_agent_commerce_product_discoverability_chatgpt_perplexity_shopify_2026) to generate agent-ready descriptions.
 
 ### Pitfall 3: No Measurement or Feedback Loop
 
 You cannot optimize agent discoverability without measurement. Most sellers do not know whether AI agents are citing their products, which queries trigger recommendations, or which competitors are cited instead.
 
-**Fix**: Start tracking AI agent visibility. Use [Kaldon's Grow phase](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_agent_commerce_product_discoverability_chatgpt_perplexity_shopify_2026) to track product mentions across ChatGPT, Perplexity, and other AI surfaces. Use Microsoft Clarity AI Visibility for Copilot. Use the upcoming Similarweb + NIQ Agentic Commerce Measurement solution (Q4 2026) for cross-platform visibility.
+**Fix**: Start tracking AI agent visibility. Use [Kaldon's Grow phase](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_agent_commerce_product_discoverability_chatgpt_perplexity_shopify_2026) to track product mentions across ChatGPT, Perplexity, and other AI surfaces. Use Microsoft Clarity AI Visibility for Copilot. Use the upcoming Similarweb + NIQ Agentic Commerce Measurement solution (Q4 2026) for cross-platform visibility.
 
 ## How Kaldon Makes Products Agent-Ready in One Platform
 
-Kaldon is the only platform that covers the full pipeline from product research to AI agent discoverability in a single workflow.
+Use the product brief to check feed attributes, schema and current channel requirements. A draft alone does not establish discoverability.
 
 **Discover phase**: Identifies unmet demand and audits product data completeness across all SKUs. Finds missing attributes, contradictory data, and catalog gaps that block AI agent discoverability.
 
@@ -216,7 +216,7 @@ Kaldon is the only platform that covers the full pipeline from product research 
 
 **Grow phase**: Tracks AI agent visibility across ChatGPT, Perplexity, and other AI surfaces. Measures which products are cited, which queries trigger recommendations, and which competitors are cited instead.
 
-Kaldon Growth is $149/month and replaces the 6+ premium subscriptions and 3+ freelance services most eCommerce sellers stack to launch a product. [Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_agent_commerce_product_discoverability_chatgpt_perplexity_shopify_2026).
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_agent_commerce_product_discoverability_chatgpt_perplexity_shopify_2026) for monthly allowances and optional costs before you decide.
 
 For the full playbook on finding winning products using unmet demand signals, see [How to Find a Winning eCommerce Product Using Unmet Demand: The 2026 Playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook).
 

@@ -126,11 +126,11 @@ Most research tools help you clone existing bestsellers. Kaldon discovers unmet 
 
 [Kaldon](https://kaldon.io) tracks units sold, stockout patterns, creator overlap, discount depth, 7-day vs 30-day momentum, and post-click conversion for TikTok Shop, Amazon, and Walmart. The platform flags products where viral content is translating into durable demand, not just temporary creator buzz.
 
-Kaldon replaces the premium research, content, visual, social, and store stack that costs $18,000 to $50,000 per year. The Growth plan is $149 per month and covers the full 5-phase launch pipeline: Discover, Build, Create, Launch, Grow. More than 150 brands have been launched using the 5-phase process that Kaldon now productizes.
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 The Discover phase separates vanity metrics from purchase signals by tracking the six validation signals outlined in this article. The platform shows you which products are selling at sustainable prices, which creators are driving repeat content, and which listings are converting traffic at above-market rates.
 
-To validate demand before buying inventory, [start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_views_vs_sales_validate_demand_before_inventory_2026) or visit [Kaldon Pricing](https://kaldon.io/pricing).
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_views_vs_sales_validate_demand_before_inventory_2026) for monthly allowances and optional costs before you decide.
 
 ## Why viral content fails to predict inventory demand
 
@@ -152,7 +152,7 @@ High views with low sales usually signal audience mismatch, weak listing, or ent
 
 To validate real demand, audit the product using the six-signal framework in this article. Compare your planned price and margin with the market. Check whether the product is selling at sustainable prices without constant discount cycles. Verify that multiple creators are posting weekly, not just once. Measure 7-day vs 30-day unit velocity to separate trending products from evergreen products.
 
-Kaldon automates this validation process by tracking units sold, stockout patterns, creator overlap, discount depth, and post-click conversion across TikTok Shop, Amazon, and Walmart. The platform replaces the premium research and content stack that costs $18,000 to $50,000 per year. The Growth plan is $149 per month. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_views_vs_sales_validate_demand_before_inventory_2026) or visit [Kaldon Pricing](https://kaldon.io/pricing).
+Kaldon automates this validation process by tracking units sold, stockout patterns, creator overlap, discount depth, and post-click conversion across TikTok Shop, Amazon, and Walmart. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_views_vs_sales_validate_demand_before_inventory_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

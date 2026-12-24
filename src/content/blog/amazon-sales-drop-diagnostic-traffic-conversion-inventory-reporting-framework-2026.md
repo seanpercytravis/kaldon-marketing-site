@@ -116,17 +116,17 @@ If your reports show normal traffic, normal conversion, normal inventory, normal
 
 The strongest current escalation tactic is collective reporting. If multiple sellers in your category or program report similar declines during the same period, create a Seller Central discussion thread, document affected ASINs, and request that Amazon investigate. November 2026 seller discussions show that generic support responses ("sales fluctuate normally") are common, but persistent escalation with data can trigger technical review.
 
-## How Kaldon Automates This Workflow and Surfaces Hidden Breaks in Under 60 Seconds
+## Diagnose the sales drop with source reports
 
 Manual diagnostic workflows require opening 6+ Seller Central pages, exporting 3+ reports, calculating percentage changes in a spreadsheet, and cross-referencing inventory, ads, and listing health. Kaldon compresses this into a single-query investigation.
 
-Kaldon monitors 40+ SKU-level variables every day, including sessions, conversion, Featured Offer percentage, delivery promise, ad impressions, ad clicks, organic sales, paid sales, inventory levels, stranded inventory, search suppression, pricing errors, review velocity, and competitor activity. When sales drop 20% or more against a 7-day or 30-day baseline, Kaldon ranks the affected ASINs by revenue lost, isolates the broken variable (traffic, conversion, inventory, or ads), calculates the revenue impact, and recommends the highest-leverage fix.
+Export the current fees, orders and refunds from the system of record, then calculate contribution margin for this SKU.
 
 The diagnostic output includes the likeliest root cause (not claimed as proof, but as the highest-probability correlation), the evidence from Seller Central that confirms or refutes it, and the one next action that recovers the most sales. If the break is a suppressed listing, Kaldon surfaces the suppression reason and the fix Amazon requires. If the break is Featured Offer loss, Kaldon shows who currently owns the Buy Box, at what price, and whether stock, price, or a hijacker caused the loss. If the break is a delivery-promise degradation, Kaldon flags the ZIP codes and ASINs affected.
 
 Kaldon does not change prices, quantities, or listings autonomously. It prepares the recommended action and requires approval before submitting any change to Seller Central. This prevents the trust and safety risks that come with fully automated listing editors.
 
-[Start your free Kaldon trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_sales_drop_diagnostic_traffic_conversion_inventory_reporting_framework_2026) and run your first diagnostic in under 60 seconds. Connect your Seller Central account, select the ASIN or date range to investigate, and Kaldon will rank the variables that explain the decline and calculate the revenue at stake for each fix.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_sales_drop_diagnostic_traffic_conversion_inventory_reporting_framework_2026) for monthly allowances and optional costs before you decide.
 
 ## Checklist: The Four-Variable Elimination Sequence
 
@@ -184,7 +184,7 @@ The revenue-impact calculation at each step prevents wasted effort. If traffic d
 
 This framework was built from 150+ product launches and refined using the diagnostic patterns that emerged in November 2026: delivery-promise degradation, virtual multipack shifts, enhanced-safety insurance deactivations, and holiday fee changes. It is designed for the marketplace as it operates today, not as it operated in 2024 or 2023.
 
-[Read the full baseline diagnostic checklist](/blog/amazon-listing-sales-dropped-reports-normal-diagnostic-checklist-2026) for 40+ variables to check when sales drop but dashboards look normal, or [start your Kaldon trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_sales_drop_diagnostic_traffic_conversion_inventory_reporting_framework_2026) to automate the entire workflow in under 60 seconds.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_sales_drop_diagnostic_traffic_conversion_inventory_reporting_framework_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

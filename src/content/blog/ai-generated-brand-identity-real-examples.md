@@ -180,9 +180,9 @@ Here is the real cost of each path, including hidden costs.
 
 Kaldon's Create phase integrates AI-powered brand identity generation with human-in-the-loop refinement and strategic alignment to demand data from the Discover phase. Instead of generating a logo in a vacuum, Kaldon builds brand identity anchored to unmet demand signals: what language, aesthetics, and positioning will resonate with buyers who are already searching for solutions your competitors are not shipping.
 
-- Cost: Included in Kaldon Growth plan at $149/month.
+- See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 - Advantage: Brand identity is not a creative exercise. It is a product decision informed by market demand. Kaldon ensures your brand voice, visuals, and messaging are designed to capture the specific unmet demand you discovered, not to look like every other AI-generated brand.
-- [Start your free trial and build a demand-informed brand identity](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_generated_brand_identity_real_examples).
+- [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_generated_brand_identity_real_examples) for monthly allowances and optional costs before you decide.
 
 ## When AI brand identity is good enough (and when it is not)
 
@@ -226,7 +226,7 @@ Two solutions:
 1. **Custom GPTs and Claude Projects:** Create a custom GPT or Claude Project that includes your full brand guidelines (voice rules, vocabulary, tone, sample copy) in the system prompt. Every conversation with that GPT will reference your guidelines automatically. Cost: included in ChatGPT Plus and Claude Pro.
 2. **Brand governance platforms:** Tools like Adobe Marketo Engage AI Assistant and Improvado MDG allow you to upload brand assets (logos, colors, voice guidelines) and configure AI to stay within those constraints. These are expensive (enterprise pricing) but solve the governance problem at scale.
 
-**Kaldon's approach:** Kaldon's Create phase stores your brand guidelines (voice, visuals, positioning) and applies them automatically across all AI-generated content in the platform (product descriptions, ad headlines, social posts). You set the rules once, and every output respects them. This eliminates the "brand drift" problem that frustrates operators using standalone AI writing tools.
+Inspect each image and its source file, then check the marketplace's current disclosure rules before upload.
 
 ## The future: AI as brand enforcer, not brand creator
 
@@ -244,7 +244,7 @@ Most brand identity tools start with aesthetics. Kaldon starts with demand. The 
 
 This is the difference between a brand that looks nice and a brand that converts.
 
-[Start your free trial and build a brand anchored to real demand](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_generated_brand_identity_real_examples).
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_generated_brand_identity_real_examples) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

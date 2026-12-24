@@ -15,11 +15,6 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 const { Content } = await render(post);
-// Keep historical comparisons intact and distinguish them from the current offer.
-const historicalPricing = /Kaldon (?:Growth|Pro\b|Scale\b)|\$(?:149|249|299|399|499)\s*(?:\/mo|per month)|free (?:trial|analyses|scans)/i.test(
-  [post.body, post.data.excerpt, post.data.tldr].join(' ')
-);
-
 // Format author and computed fields for BlogPostLayout props
 const lastUpdatedLabel = post.data.lastUpdated
   ? new Date(post.data.lastUpdated).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })
@@ -83,12 +78,10 @@ const structuredData = [
   image={post.data.image}
   structuredData={structuredData}
 >
-  {historicalPricing && (
-    <aside class="mb-6 rounded-card border border-hairline p-5" aria-label="Pricing update">
-      <strong>Pricing update</strong>
-      <p>Plan names, prices and trial terms in this article may be out of date. <a href="/pricing">Check the current Kaldon offer and limits</a> before you decide.</p>
-    </aside>
-  )}
+  <aside class="mb-6 rounded-card border border-hairline p-5" aria-label="Article date and current terms">
+    <strong>Published {post.data.date}</strong>
+    <p>Platform rules, fees and outside prices can change. Check the cited source before using a dated figure. For today's Kaldon subscription and monthly limits, <a href="/pricing">see current pricing</a>.</p>
+  </aside>
   <Content />
 
   {post.data.citations && post.data.citations.length > 0 && (

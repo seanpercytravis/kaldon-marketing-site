@@ -24,7 +24,7 @@ Amazon launched **Discover Unmet Demand** inside Product Opportunity Explorer in
 
 The tool tells you **where demand exists**. It does not tell you whether you can profitably serve that demand. It does not flag saturated niches, margin-killing PPC costs, or MOQ traps. It does not check if the top 3 sellers own 80% of revenue or if your cost structure can survive a price war.
 
-Most sellers see unmet demand data and immediately start sourcing. That sequence loses money. The correct sequence: **unmet demand signal → filtering workflow → launch/no-launch decision → then sourcing**. This article walks through the exact filtering steps and decision criteria used by operators who have launched 150+ brands without burning capital on bad markets.
+Most sellers see unmet demand data and immediately start sourcing. That sequence loses money. The correct sequence: **unmet demand signal → filtering workflow → launch/no-launch decision → then sourcing**.
 
 ## Step 1: Pull Unmet Demand Keywords and Set Hard PPC Filters First
 
@@ -106,17 +106,11 @@ This stress test is what separates operators who launch profitably from sellers 
 
 For a full comparison of how Amazon's Product Opportunity Explorer compares to other research tools in 2026, see [Product Research Tools Comparison 2026](/blog/product-research-tools-comparison-2026).
 
-## How Kaldon Automates This Workflow (And Why Most Sellers Still Do It Manually)
+## Run the workflow with inspectable evidence
 
-The 5-step workflow above works. It also takes 6 to 8 hours per keyword if you are running it manually. Most sellers analyze 10 to 15 unmet demand keywords before they find one that passes all filters. That is 60 to 120 hours of research before you place an order.
+Export candidate terms from Amazon's Product Opportunity Explorer. For each term, compare current advertising bids, recent low-star reviews, supplier MOQ and estimated contribution margin. Cross-check the buyer complaint on Reddit or TikTok, then record what would make you reject the idea.
 
-Kaldon's Discover phase runs this entire workflow in under 10 minutes per keyword. The platform pulls unmet demand data from Amazon's Product Opportunity Explorer, overlays PPC cost from live bid data, scrapes review complaints from top ASINs and scores them for feature-gap frequency, checks MOQ against sell-through math using search volume and conversion benchmarks, cross-references Reddit and TikTok for external complaint signals, and flags brand concentration and margin pressure using revenue distribution and cost modeling.
-
-The output is a ranked list of unmet demand keywords with a **launch/no-launch recommendation and a confidence score**. You still make the final call. The platform eliminates the 90% of keywords that would have wasted your time.
-
-Most sellers still do this manually because they are stacking 6+ tools. Helium 10 Diamond for keyword data. Jungle Scout Brand Owner for revenue estimates. ChatGPT Pro for review analysis. Manual Reddit and TikTok searches. Supplier emails for MOQ. Spreadsheet math for margin pressure. That stack costs $18,000 to $50,000 per year and still requires manual integration.
-
-Kaldon Growth is $149 per month and covers the entire pipeline. For detailed pricing and feature breakdown, see [Kaldon Pricing](https://kaldon.io/pricing).
+A product analysis can help organize the findings, but it does not replace source checks or supplier quotes. [Review a sample report](https://app.kaldon.io/discover/example-report?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_unmet_demand_feature_product_selection_workflow) before paying for a full analysis.
 
 ## Why Most Sellers Stop at Step 1 (And Why That Loses Money)
 
@@ -158,7 +152,7 @@ Amazon's Discover Unmet Demand feature is the most powerful research tool Amazon
 
 Run the 5-step workflow: PPC filter, feature gap validation, MOQ stress test, external signal check, no-launch stress test. The keywords that survive are the ones worth launching. The keywords that fail are the ones that would have burned your capital.
 
-If you want to run this workflow in 10 minutes instead of 10 hours, try Kaldon. The Discover phase automates every filter in this article and outputs a ranked list of unmet demand opportunities with launch/no-launch recommendations. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_unmet_demand_feature_product_selection_workflow) and see how fast you can validate an unmet demand niche when the filtering is automated.
+If you use a product research tool, inspect its underlying sources and still run the margin, supplier and compliance checks in this article. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_unmet_demand_feature_product_selection_workflow) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

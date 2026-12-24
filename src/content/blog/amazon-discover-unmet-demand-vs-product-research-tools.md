@@ -143,9 +143,9 @@ The 2026 alternative layers Amazon's free native tools with one unified platform
 
 **Unified content + launch engine:**
 
-- Kaldon Growth ($149/month) covers research, content generation, image creation, social scheduling, and store management in one 5-phase pipeline. Replaces ChatGPT Pro, Jasper, Canva Teams, Midjourney, Later, and most Shopify premium apps. [Start free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_discover_unmet_demand_vs_product_research_tools).
+Replaces ChatGPT Pro, Jasper, Canva Teams, Midjourney, Later, and most Shopify premium apps. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_discover_unmet_demand_vs_product_research_tools) for monthly allowances and optional costs before you decide.
 
-This stack runs $1,788 to $2,964 per year (Kaldon + one validation tool), an 85 to 90 percent cost reduction versus the traditional premium stack. The trade is speed for depth: you lose some of the granular brand-tracking and ASIN-level forecasting that Jungle Scout Brand Owner and Helium 10 Diamond provide, but you gain a single pipeline that takes you from unmet demand to launched listing in under 4 weeks.
+The trade is speed for depth: you lose some of the granular brand-tracking and ASIN-level forecasting that Jungle Scout Brand Owner and Helium 10 Diamond provide, but you gain a single pipeline that takes you from unmet demand to launched listing in under 4 weeks. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 For a full comparison of research tools and where each fits in the 2026 workflow, see our [product research tools guide](/blog/product-research-tools-comparison-2026).
 
@@ -241,9 +241,9 @@ The 2026 research stack doesn't force you to pick Amazon's tools or third-party 
 1. **Start in Discover Unmet Demand.** Export 10 to 20 niches with high search volume + low conversion + specific missing features.
 2. **Validate in Jungle Scout or Helium 10.** Filter to 3 to 5 niches where brand count is under 10, keyword difficulty is under 50, and PPC CPC is under $1.50.
 3. **Check if the missing feature is truly absent.** Review top 10 listings. If competitors already solve the feature, skip the niche.
-4. **Build content and creative fast.** Use [Kaldon](https://kaldon.io/features) or your existing content stack to generate listing copy, images, and social content in under 1 week.
+4. **Build content and creative fast.** Use [Kaldon](https://kaldon.io/features) or your existing content stack to draft listing copy, images and social content after validating the product. Review each asset and any optional credit cost.
 5. **Launch with focused PPC.** Target exact match on the unmet-demand keyword. Let organic traffic build over 4 to 8 weeks.
-6. **Expand to Shopify and Walmart** once Amazon proves demand. Use the same content and creative. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_discover_unmet_demand_vs_product_research_tools).
+6. **Expand to Shopify and Walmart** once Amazon proves demand. Use the same content and creative. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_discover_unmet_demand_vs_product_research_tools) for monthly allowances and optional costs before you decide.
 
 Discover Unmet Demand is the first time Amazon has published demand signals this specific. The brands that move fastest win. The ones that wait for perfect validation lose the window.
 
@@ -261,7 +261,7 @@ Prioritize search volume + conversion gap + specific missing features. High-dema
 
 ### How much does a 2026 research stack cost if I use Discover Unmet Demand?
 
-A minimal stack costs $1,788 to $2,964 per year: Discover Unmet Demand (free), one validation tool like Jungle Scout Starter or Helium 10 Platinum ($29 to $99/month), and Kaldon Growth ($149/month) for content, visuals, and launch execution. This replaces the traditional $18,000 to $50,000 premium stack of 6+ subscriptions plus freelance services.
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ### What do I do when Discover Unmet Demand says high demand but Jungle Scout shows high competition?
 

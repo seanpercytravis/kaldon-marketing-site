@@ -47,7 +47,7 @@ For the full [Reddit-based unmet demand workflow](/blog/reddit-product-research-
 
 AI assistants now handle product discovery for 40 to 60 percent of U.S. shoppers. When someone asks ChatGPT, Google Gemini, or Amazon Rufus for a product and the assistant recommends a multi-product bundle, a vague alternative, or says "you might try combining X and Y," that is a product gap.
 
-Example from a Kaldon user in June 2026: A consumer asked ChatGPT, "What's a good travel baby monitor that works offline and has a battery life over 12 hours?" ChatGPT recommended three products. All required Wi-Fi. Two had 6-hour batteries. One had a 10-hour battery but was designed for home use (bulky). The assistant added, "You might pair a portable battery pack with the home model." That "might pair" phrase is a product-gap signal.
+Draft from a verified product brief, then review claims, rights and channel rules before publishing.
 
 The user designed a travel baby monitor with offline mode and a 14-hour battery, launched on Amazon FBA New Selection (which relaunched July 30, 2026 with lower fees for new branded ASINs), and captured 18 percent of "travel baby monitor" search volume in 90 days.
 
@@ -93,7 +93,7 @@ Another brand selling kitchen scales got repeated returns with the note "doesn't
 
 If you use Gorgias, Zendesk, or Shopify inbox, export ticket tags and return reasons monthly. Look for repeated phrases. If you see the same complaint 10+ times, validate it as a product opportunity.
 
-Kaldon integrates with Gorgias and Shopify to auto-tag pain-point tickets and surface clusters in the Discover dashboard.
+Record the buyer complaint, source date and competing offers, then test whether people will pay for the proposed fix.
 
 ## The Monthly Pain-Point Discovery Workflow (Repeatable Process)
 
@@ -119,7 +119,7 @@ For each pain cluster:
 
 If a pain cluster passes all four checks, it moves to product design.
 
-Kaldon Build automates validation. You input a pain cluster, and the platform runs search volume, trend analysis, competitor analysis, and price-band detection in under 60 seconds. Output: go/no-go recommendation with confidence score.
+For each pain cluster, record search demand, trend direction, competing products and a viable price band. Mark what is unknown before making a go/no-go decision.
 
 For a deeper dive on [validating product UVP before buying inventory](/blog/validate-product-uvp-before-buying-inventory), see the linked guide.
 
@@ -132,7 +132,7 @@ Convert the validated pain cluster into a product spec.
 3. **Price target**: Based on competitor pricing and the pain severity, set a target retail price. If competitors are $60 and complaints say "works but feels cheap," price at $80 to $90 and use better materials.
 4. **Visual brief**: Describe what the product looks like. Use the pain points to guide design. If complaints say "too bulky," the visual brief emphasizes compact form factor.
 
-Kaldon Build generates product specs from pain clusters automatically. You review and edit. Output: a one-page product brief with UVP, feature list, price target, and visual direction.
+Turn the complaint cluster into a one-page product brief: buyer problem, proposed fix, feature list, price target and visual direction. Check each claim against interviews and supplier constraints.
 
 ### Week 4: Source and Test
 
@@ -151,13 +151,13 @@ You can run this workflow manually with free tools (Reddit search, ChatGPT, Heli
 
 Or you can use platforms that automate scanning, clustering, and validation:
 
-- **Kaldon**: Full 5-phase platform (Discover, Build, Create, Launch, Grow). Discover phase automates Reddit scanning, AI query testing, review sentiment clustering, and support ticket analysis. Build phase converts pain clusters into product specs and runs validation checks. Pricing starts at $149/month. Replaces the $18,000 to $50,000 annual stack most sellers use (Jungle Scout Brand Owner, Helium 10 Diamond, ChatGPT Pro, Canva Teams, Jasper, Later, Hootsuite, Shopify Advanced, premium apps, freelance services). [Start free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_how_to_find_products_people_want_dont_exist_yet_pain_point_discovery_system).
+- **Kaldon**: Full 5-phase platform (Discover, Build, Create, Launch, Grow). Discover phase automates Reddit scanning, AI query testing, review sentiment clustering, and support ticket analysis. Build phase converts pain clusters into product specs and runs validation checks. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_how_to_find_products_people_want_dont_exist_yet_pain_point_discovery_system) for monthly allowances and optional costs before you decide.
 - **PainPointMap**: Reddit-specific tool. Scans subreddits for complaint posts and clusters by pain type. Does not include review mining or AI query testing. Pricing around $50/month.
 - **Scrapebadger**: Reddit and forum scraper. Exports posts matching keywords. You cluster manually. Free tier available.
 - **Helium 10 Review Downloader + Cerebro**: Exports Amazon reviews and shows search terms. You cluster manually. Helium 10 Diamond is $279/month.
 - **Gorgias and Zendesk**: Support ticket platforms with tagging and reporting. You run manual queries to find complaint clusters. Gorgias starts at $60/month.
 
-Kaldon is the only platform that combines all four signal sources (Reddit, AI queries, reviews, support tickets) into one dashboard with automated clustering and validation.
+Combine recent complaints from relevant forums, reviews and support tickets in a worksheet. Group them by buyer problem and verify each with purchase evidence.
 
 For more on [finding products people want that don't exist yet using the full unmet-demand system](/blog/find-products-people-want-dont-exist-yet-unmet-demand-system-2026), see the linked guide.
 
@@ -233,7 +233,7 @@ For more on [validating UVP before buying inventory](/blog/validate-product-uvp-
 
 ## How Kaldon Automates the Pain-Point Discovery System
 
-Kaldon is a 5-phase platform that replaces the 6+ premium tools and 3+ freelance services most sellers stack to launch a product. The pain-point discovery system described in this article is productized in the Discover and Build phases.
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
 ### Discover Phase
 
@@ -260,9 +260,9 @@ Once you have a validated spec:
 - **Launch**: Pushes listings to Amazon, Shopify, Walmart. Sets up pre-order tests and conversion tracking.
 - **Grow**: Tracks whether the product solves the pain (review sentiment, return rate, repeat purchase rate). Surfaces early warning signals if the product under-delivers vs. the UVP.
 
-Pricing: Kaldon Growth is $149/month. Includes all 5 phases, unlimited products, unlimited users. Replaces Jungle Scout Brand Owner ($589/year), Helium 10 Diamond ($279/month), ChatGPT Pro ($20/month), Jasper Business ($49/month), Canva Teams ($120/year per user), Later Agency ($80/month), Hootsuite Business ($739/month), Shopify Advanced ($299/month), premium apps, and freelance services (product photography, listing copy, brand design). Total replacement value: $18,000 to $50,000+ per year.
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
-[Start free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_how_to_find_products_people_want_dont_exist_yet_pain_point_discovery_system) or [view pricing](https://kaldon.io/pricing).
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_how_to_find_products_people_want_dont_exist_yet_pain_point_discovery_system) for monthly allowances and optional costs before you decide.
 
 ## What to Do Next
 
@@ -279,7 +279,7 @@ You will know within 30 days whether the pain cluster is real demand or noise. I
 
 For a complete walkthrough of [the unmet-demand playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook), including how to combine pain-point discovery with market size estimation and go-to-market strategy, see the pillar guide.
 
-If you want to automate the entire workflow and run multiple discovery cycles per month without hiring a research team, [try Kaldon free for 14 days](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_how_to_find_products_people_want_dont_exist_yet_pain_point_discovery_system).
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_how_to_find_products_people_want_dont_exist_yet_pain_point_discovery_system) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 
@@ -297,5 +297,5 @@ Yes. Enter natural-language queries your ICP would ask ("I need a dog collar tha
 
 ### What tools automate pain-point discovery for Amazon and DTC sellers?
 
-Kaldon automates Reddit scanning, AI query testing, review sentiment clustering, and support ticket analysis in one platform. Pricing starts at $149/month. PainPointMap scans Reddit only ($50/month). Helium 10 Diamond ($279/month) handles review downloads and keyword research but requires manual clustering. Kaldon is the only platform that combines all four signal sources with automated validation.
+Compare current tools by the sources they actually cover. Collect Reddit, reviews, support questions and search terms, then group the repeated buyer problems yourself. For current vendor prices and included use, check each provider. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 

@@ -107,7 +107,7 @@ If a campaign shows 3x+ ROAS but POAS below 1.0x, the product cannot support its
 
 **4. Pause and reallocate.** If price cannot increase, cost cannot decrease, and creative is optimized, the SKU is not viable for paid acquisition. Pause Sponsored Products, shift budget to winning SKUs, and rely on organic rank or liquidate inventory.
 
-Most negative-POAS situations trace back to launching the wrong product (cloned bestseller with no pricing power) rather than poor campaign execution. The fastest fix is to launch better products. Kaldon's 5-phase workflow discovers unmet demand, validates margin, and generates content in one platform, replacing the 6+ tool stack most sellers use. [Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_sponsored_products_roas_poas_profit_calculation_2026) to see how unmet-demand research prevents negative-POAS launches.
+Most negative-POAS situations trace back to launching the wrong product (cloned bestseller with no pricing power) rather than poor campaign execution. The fastest fix is to launch better products. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_sponsored_products_roas_poas_profit_calculation_2026) for monthly allowances and optional costs before you decide.
 
 ## Benchmark POAS by category and what strong looks like in 2026
 

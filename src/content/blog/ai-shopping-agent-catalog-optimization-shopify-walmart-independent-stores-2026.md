@@ -278,7 +278,7 @@ For a broader view of how to discover products that AI agents recommend, see [Fi
 
 Kaldon is an AI-powered eCommerce intelligence platform that covers the full product launch pipeline: Discover, Build, Create, Launch, and Grow. The Discover phase identifies unmet demand the market is paying for but nobody is shipping yet. The Build phase generates product specs, variants, and attributes structured for AI agent discovery. The Create phase produces catalog content, images, and schema markup optimized for machine readability.
 
-Kaldon Growth ($149/month) replaces the 6+ premium subscriptions and 3+ freelance services most sellers stack to launch a product. It covers research (Jungle Scout Brand Owner + Helium 10 Diamond), content (ChatGPT Pro, Jasper Business, Copy.ai Team), visuals (Canva Teams + Adobe CC + Midjourney), social (Later Agency + Hootsuite Business), store (Shopify Advanced + premium apps), and per-launch services (pro photography, listing agencies, brand studios). A premium DIY stack runs $18,000 to $50,000+ per year.
+It covers research (Jungle Scout Brand Owner + Helium 10 Diamond), content (ChatGPT Pro, Jasper Business, Copy.ai Team), visuals (Canva Teams + Adobe CC + Midjourney), social (Later Agency + Hootsuite Business), store (Shopify Advanced + premium apps), and per-launch services (pro photography, listing agencies, brand studios). A premium DIY stack runs $18,000 to $50,000+ per year. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 Kaldon's catalog optimization features include:
 

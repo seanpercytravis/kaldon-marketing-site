@@ -144,17 +144,17 @@ Once a product passes all five tests, you still have work to do.
 
 ## How Kaldon Automates the 7-Day vs 30-Day Comparison
 
-[Kaldon](https://kaldon.io) ingests TikTok Shop product data daily and calculates velocity ratio, creator participation rate, shop concentration, and price stability automatically. The Discover phase flags products where 7-day momentum diverges from 30-day trends, so you see decay signals before you order inventory.
+Record the buyer complaint, source date and competing offers, then test whether people will pay for the proposed fix.
 
 Kaldon also cross-references TikTok Shop velocity against Amazon search volume, Walmart category growth, and Shopify sales trends to identify products with multichannel durability, not just single-platform spikes. See [detect demand inflection using rate of change](/blog/detect-demand-inflection-rate-of-change-product-research-amazon-tiktok-walmart-2026) for how the platform measures acceleration across channels.
 
-You can validate a product in under 5 minutes instead of building a custom scraper, exporting CSVs, and running manual calculations in Google Sheets. [Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_7_day_30_day_momentum_viral_vs_durable_demand_2026) and run the framework on your next product idea.
+You can validate a product in under 5 minutes instead of building a custom scraper, exporting CSVs, and running manual calculations in Google Sheets. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_7_day_30_day_momentum_viral_vs_durable_demand_2026) for monthly allowances and optional costs before you decide.
 
 ## What Comes Next
 
 You now have a repeatable way to distinguish viral TikTok Shop spikes from durable demand. The next step is learning how to transfer that momentum to Amazon, Walmart, or Shopify without losing velocity. Read [TikTok Shop velocity vs durable demand validation framework](/blog/tiktok-shop-velocity-vs-durable-demand-validation-framework-2026) for the full cross-channel playbook, or start with [find a winning eCommerce product using the unmet demand playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook) if you want to discover demand the market is paying for but nobody is shipping yet.
 
-If you want to run the 7-day vs 30-day framework on live TikTok Shop data today, [sign up for Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_7_day_30_day_momentum_viral_vs_durable_demand_2026) and let the platform calculate velocity ratio, creator churn, and shop concentration automatically.
+If you want to run the 7-day vs 30-day framework on live TikTok Shop data today, [sign up for Kaldon](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_7_day_30_day_momentum_viral_vs_durable_demand_2026) and let the platform calculate velocity ratio, creator churn, and shop concentration automatically.
 
 ## Frequently asked questions
 

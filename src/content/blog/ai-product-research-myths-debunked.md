@@ -138,7 +138,7 @@ The commoditization myth assumes all AI tools use the same models and data, so p
 - **Verification layers differ:** Some link AI outputs to source records. Others present scores with no traceability.
 - **Workflow coverage differs:** Some tools stop at research. Others cover research, content, visuals, and launch in one platform.
 
-Kaldon replaces the 6+ premium subscriptions and 3+ freelance services most sellers stack: research tools (Jungle Scout, Helium 10), content platforms (ChatGPT Pro, Jasper), design tools (Canva, Adobe, Midjourney), social schedulers (Later, Hootsuite), store infrastructure (Shopify Advanced), and per-launch services (photography, listing optimization, brand studios). A premium DIY stack runs $18,000 to $50,000+ per year. Kaldon Growth is $149/mo and covers the full 5-phase pipeline from Discover to Grow.
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
 The difference is not just price. It is **workflow consolidation with consistent data and scoring** across all five phases, so you are not stitching together conflicting outputs from six different tools.
 
@@ -160,7 +160,7 @@ Only 14% of consumers say product information is consistently accurate across di
 
 Kaldon is built around **verifiable demand signals and transparent scoring**. Every product opportunity in the Discover phase shows search volume trends, competitive density, price distribution, and review concentration. You can drill into the data, export it, and cross-check it against your own tools. The AI is not a black box. It is a synthesis layer on top of real-time market intelligence.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_product_research_myths_debunked) and run a demand search in the Discover phase to see how transparent scoring works.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_product_research_myths_debunked) for monthly allowances and optional costs before you decide.
 
 ## The bottom line: AI accuracy is table stakes, not a solved problem
 
@@ -175,7 +175,7 @@ The myths persist because the market is noisy and vendors overpromise. The reali
 
 Kaldon's 5-phase platform (Discover, Build, Create, Launch, Grow) treats AI as an accelerant, not a replacement for judgment. The Discover phase surfaces demand gaps with transparent scoring. The Build phase guides supplier validation and cost modeling. The Create phase uses AI for content and creative, but you control the inputs and approve the outputs. The Launch and Grow phases connect your research to execution with automated publishing, SEO optimization, and cross-channel analytics.
 
-150+ brands have been launched using this process. Now it is productized at $149/mo instead of $18,000+ per year in stacked subscriptions.
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 [See how it works](https://kaldon.io/features) or [compare pricing](https://kaldon.io/pricing).
 

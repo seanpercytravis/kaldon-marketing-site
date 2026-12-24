@@ -1,96 +1,84 @@
 ---
 import ComparisonLayout from '../../layouts/ComparisonLayout.astro';
-
-const features = [
-  { name: 'Product Research', competitor: 'yes', kaldon: 'yes' },
-  { name: 'Product Tracker', competitor: 'yes', kaldon: 'yes' },
-  { name: 'Opportunity Finder', competitor: 'yes', kaldon: 'yes' },
-  { name: 'Supplier Database', competitor: 'yes', kaldon: 'no' },
-  { name: 'Sales Estimator', competitor: 'yes', kaldon: 'yes' },
-  { name: 'Amazon Listing Optimization', competitor: 'yes', kaldon: 'yes' },
-  { name: 'Beginner-Friendly UX', competitor: 'yes', kaldon: 'yes' },
-  { name: 'AI-Powered Analysis', competitor: 'partial', kaldon: 'yes' },
-  { name: 'Product Viability Scoring', competitor: 'partial', kaldon: 'yes' },
-  { name: 'AI Product Mockups', competitor: 'no', kaldon: 'yes' },
-  { name: 'Step-by-Step Action Plans', competitor: 'no', kaldon: 'yes' },
-  { name: 'AI Coaching', competitor: 'no', kaldon: 'yes' },
-  { name: 'Brand Identity Generation', competitor: 'no', kaldon: 'yes' },
-  { name: 'Logo Generation', competitor: 'no', kaldon: 'yes' },
-  { name: 'Content Calendar', competitor: 'no', kaldon: 'yes' },
-  { name: 'Social Media Content', competitor: 'no', kaldon: 'yes' },
-  { name: 'Video Studio', competitor: 'no', kaldon: 'yes' },
-  { name: 'Landing Page Builder', competitor: 'no', kaldon: 'yes' },
-  { name: 'Store Deployment', competitor: 'no', kaldon: 'yes' },
-  { name: 'Blog Engine', competitor: 'no', kaldon: 'yes' },
-  { name: 'Walmart Support', competitor: 'no', kaldon: 'yes' },
-  { name: 'DTC Support', competitor: 'no', kaldon: 'yes' },
-  { name: 'Ad Campaign Management', competitor: 'no', kaldon: 'yes' },
-  { name: 'Multi-Channel Pipeline', competitor: 'no', kaldon: 'yes' },
-  { name: 'Connected Data Flow', competitor: 'no', kaldon: 'yes' },
+const criteria = [
+  {
+    "question": "Do you need to watch ASINs over time?",
+    "alternative": "Product Tracker and Category Trends help review historical product and category performance.",
+    "kaldon": "A Kaldon analysis is a point-in-time decision brief. Do not use it as a replacement for ongoing ASIN tracking.",
+    "test": "Track a candidate across your normal decision window before changing tools.",
+    "source": "https://support.junglescout.com/hc/en-us/articles/37123724151319-Choosing-the-Right-Jungle-Scout-Platform-Catalyst-Cobalt-MCP",
+    "sourceLabel": "Jungle Scout platform overview"
+  },
+  {
+    "question": "Do you need a supplier search workflow?",
+    "alternative": "Jungle Scout describes a Supplier Database with quote, sample and purchase order organization.",
+    "kaldon": "Use a report to define a product specification and questions for suppliers. Confirm supplier identity, quote and samples outside the report.",
+    "test": "Keep a record of who has actually replied and what sample was inspected.",
+    "source": "https://www.junglescout.com/resources/articles/how-to-use-jungle-scout/",
+    "sourceLabel": "Jungle Scout guide"
+  },
+  {
+    "question": "Do you need help deciding what to test next?",
+    "alternative": "Opportunity Finder and research data can surface candidates for a seller to assess.",
+    "kaldon": "A full analysis ties the buyer problem, estimates, uncertainty and proposed next step to one candidate.",
+    "test": "Compare the same candidate in both tools and name the first falsifiable assumption.",
+    "source": "https://support.junglescout.com/hc/en-us/articles/37123724151319-Choosing-the-Right-Jungle-Scout-Platform-Catalyst-Cobalt-MCP",
+    "sourceLabel": "Jungle Scout platform overview"
+  }
 ];
-
-const kaldonAdvantages = [
-  { title: 'Research-to-Revenue Pipeline', description: 'Jungle Scout finds you a product. Kaldon takes that product and builds the entire business: brand, content, store, and marketing. No gaps, no extra tools.' },
-  { title: 'AI Brand Identity Creation', description: 'Generate a complete brand identity from your product research data, including logos, color systems, voice guidelines, and brand stories.' },
-  { title: 'Content Creation Suite', description: 'Social media posts, blog articles, email sequences, and video content, all generated from your product and brand data in one connected workflow.' },
-  { title: 'Store Deployment', description: 'Build and launch a complete online store with landing pages, blog, and checkout without needing a separate platform like Shopify.' },
-  { title: 'Walmart and DTC Support', description: 'Kaldon supports selling on Amazon, Walmart, and DTC from day one. Jungle Scout is Amazon-only.' },
-  { title: 'AI Coaching', description: 'Step-by-step action plans and AI-powered coaching tailored to your product, market conditions, and business stage.' },
+const alternativeStrengths = [
+  {
+    "title": "You monitor Amazon products",
+    "body": "Product Tracker and related analytics support repeated review over time.",
+    "source": "https://support.junglescout.com/hc/en-us/articles/37123724151319-Choosing-the-Right-Jungle-Scout-Platform-Catalyst-Cobalt-MCP",
+    "sourceLabel": "Jungle Scout platform overview"
+  },
+  {
+    "title": "You want supplier records in the research tool",
+    "body": "The supplier workflow can organize sourcing information and follow-ups.",
+    "source": "https://www.junglescout.com/resources/articles/how-to-use-jungle-scout/",
+    "sourceLabel": "Jungle Scout guide"
+  }
 ];
-
-const competitorAdvantages = [
-  { title: 'Supplier Database', description: 'Jungle Scout includes a supplier database that helps sellers find verified manufacturers and connect with sourcing partners. Kaldon does not currently offer supplier sourcing.' },
-  { title: 'Product Tracker', description: 'Track specific ASINs over time with daily sales estimates, rank history, and inventory monitoring. A proven tool that Amazon sellers have used for years.' },
-  { title: 'Beginner-Friendly Onboarding', description: 'Jungle Scout is widely recognized for its clean, intuitive interface that makes product research accessible to complete beginners.' },
-  { title: 'Lower Entry Price', description: 'Jungle Scout Starter begins at $29/mo, making it one of the most affordable entry points for new Amazon sellers who only need basic research tools.' },
+const kaldonFit = [
+  {
+    "title": "You need a structured decision",
+    "body": "Review one candidate with evidence, costs and explicit uncertainty before ordering inventory."
+  },
+  {
+    "title": "You need a task after the report",
+    "body": "Carry the candidate into sample, content and launch planning while preserving approval boundaries."
+  }
 ];
-
-const chooseCompetitor = [
-  'Only sell on Amazon and need a basic, affordable research tool to get started',
-  'Need a supplier database to find manufacturers',
-  'Want the simplest possible interface for product research only',
-  'Have an established brand and content workflow and only need data',
-  'Are on a tight budget and only need product research at $29/mo',
+const nextSteps = [
+  "Open the Kaldon example report and check whether its evidence answers your buyer question.",
+  "Run the same candidate through your Jungle Scout process. Keep the source estimates and your own cost assumptions visible.",
+  "Choose the tool that resolves your next decision. Keep specialist tracking or sourcing tools where they add proof."
 ];
-
-const chooseKaldon = [
-  'Want to go from product research to a live, branded business in one platform',
-  'Need brand building, content creation, and store deployment, not just research',
-  'Plan to sell on Amazon, Walmart, and your own DTC store',
-  'Are launching a new brand and need the full pipeline from idea to revenue',
-  'Want AI coaching and step-by-step action plans, not just raw data exports',
-  'Are tired of outgrowing research tools and needing to add 5+ more subscriptions',
-];
-
 const faqs = [
-  { q: 'Is Kaldon a Jungle Scout alternative?', a: 'Kaldon replaces Jungle Scout for product research and goes far beyond it. Jungle Scout finds the product. Kaldon launches the business. If you only need a supplier database, Jungle Scout has that edge. For everything else, Kaldon does more in one platform.' },
-  { q: 'Does Jungle Scout support Walmart or DTC?', a: 'Jungle Scout is primarily Amazon-focused. Kaldon supports Amazon, Walmart, and DTC from a single platform, making it the better choice for sellers who want to diversify across marketplaces and channels.' },
-  { q: 'Can I import my Jungle Scout data into Kaldon?', a: 'You do not need to import data. Simply run a new analysis in Kaldon on the same product categories you have been researching. Kaldon\'s AI analysis engine provides deeper insights and actionable next steps that Jungle Scout does not offer.' },
-  { q: 'How does pricing compare between Jungle Scout and Kaldon?', a: 'Start with the number of products you need to research. Compare your current bill with the Kaldon subscription, any extra analyses and the content credits you expect to use. Check the pricing page for current allowances.' },
-  { q: 'Does Jungle Scout offer brand building or content creation?', a: 'No. Jungle Scout is a research and analytics platform. It does not create brand identities, generate social content, build stores, or manage ad campaigns. These capabilities are unique to Kaldon.' },
-  { q: 'I am a beginner. Should I start with Jungle Scout or Kaldon?', a: 'If you are only exploring whether to sell on Amazon and want the cheapest entry point, Jungle Scout Starter at $29/mo is a reasonable choice. If you are ready to actually launch a product and build a brand, Kaldon gives you everything you need in one platform. Read the sample report before deciding.' },
+  {
+    "q": "Can Kaldon replace Jungle Scout?",
+    "a": "It depends on your task. Kaldon may cover a product decision brief, but it does not replace Jungle Scout Product Tracker or Supplier Database."
+  },
+  {
+    "q": "Can I import Jungle Scout work?",
+    "a": "Do not assume a direct import. Keep your existing notes, then compare one candidate against a Kaldon report."
+  },
+  {
+    "q": "Does either tool verify a supplier?",
+    "a": "A database entry is a lead. Confirm identity, terms, samples and quality before placing an order."
+  }
 ];
 ---
-
 <ComparisonLayout
-  title="Jungle Scout vs Kaldon: Honest Comparison for eCommerce Sellers (2026)"
-  description="Jungle Scout finds the product. Kaldon launches the business. Compare features, pricing, and capabilities side by side."
-  competitor="Jungle Scout"
-  tagline="Jungle Scout finds the product. Kaldon launches the business."
-  kaldonTagline="Find It. Brand It. Launch It. Grow It."
-  verdict="Jungle Scout is a popular product research tool for Amazon sellers, known for its Opportunity Finder, Product Tracker, and Supplier Database. It excels at finding products and estimating sales. But once you find your product, Jungle Scout cannot help you build a brand, create content, launch a store, or run ads. Kaldon does all of that. It is the difference between finding a product and launching a business."
-  features={features}
-  kaldonAdvantages={kaldonAdvantages}
-  competitorAdvantages={competitorAdvantages}
-  chooseCompetitor={chooseCompetitor}
-  chooseKaldon={chooseKaldon}
-  migrationTitle="Already Using Jungle Scout?"
-  migrationBody="Kaldon is not just a replacement. It is an upgrade. Here is how to see the difference."
-  migrationSteps={[
-    'Read the Kaldon sample report. Compare the evidence, unit costs and recommended next step with your current research.',
-    'Notice what Kaldon adds: AI product mockups, a step-by-step action plan, viability scoring, and coaching. Jungle Scout gives you data. Kaldon gives you a decision.',
-    'Click "Build Brand" from your analysis. Watch Kaldon generate a complete brand identity from your product data. This is where the pipeline begins.',
-    'Generate content, build a landing page, and deploy a store. Experience the full pipeline that Jungle Scout cannot offer.',
-  ]}
+  title={"Kaldon vs Jungle Scout: Product Research Decision Guide"}
+  description={"Compare Jungle Scout and Kaldon for Amazon product discovery, tracking, suppliers and product decisions. See where each fits."}
+  competitor={"Jungle Scout"}
+  tagline={"Product tracking and supplier search serve a different job from a report that frames a new product decision."}
+  verdict={"Jungle Scout is useful when you need Amazon product discovery, trend tracking or its supplier workflow. Kaldon is a fit to examine when you need an evidence-led brief for one candidate and a clear validation task. Neither tool verifies a supplier or guarantees a sale."}
+  criteria={criteria}
+  alternativeStrengths={alternativeStrengths}
+  kaldonFit={kaldonFit}
+  nextSteps={nextSteps}
   faqs={faqs}
 />

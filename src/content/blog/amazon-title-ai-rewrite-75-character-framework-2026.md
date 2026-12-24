@@ -258,7 +258,7 @@ Several tools help audit, rewrite, and monitor titles at scale.
 
 **Jungle Scout Listing Builder:** Auto-suggests title and Item Highlights splits based on keyword research and competitor analysis. Integrates with backend search term optimization.
 
-**Kaldon Discover + Build:** Kaldon's [product discovery framework](/blog/find-winning-ecommerce-product-unmet-demand-playbook) identifies unmet demand signals, then auto-generates titles and Item Highlights optimized for the 75-character cap. Unlike research tools that clone existing listings, Kaldon builds titles around demand gaps competitors have not filled. The system maps Tier 1, Tier 2, and Tier 3 keywords automatically and distributes them across title, highlights, and backend terms. [Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_title_ai_rewrite_75_character_framework_2026) to audit your catalog and auto-generate compliant rewrites.
+**Title check:** Use the [product discovery framework](/blog/find-winning-ecommerce-product-unmet-demand-playbook) to name the buyer problem. Check the current category title limit, place the most relevant term first, and review highlights and backend terms yourself. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_title_ai_rewrite_75_character_framework_2026) for monthly allowances and optional costs before you decide.
 
 For agencies managing multiple brands, flat file templates with title and Item Highlights columns enable bulk updates. Download the category-specific template from *Add Products via Upload* in Seller Central, edit both fields in Excel or Google Sheets, and reupload.
 

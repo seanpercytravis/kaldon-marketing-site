@@ -34,7 +34,7 @@ Your GA4 AI Assistant channel shows 0.5% to 1% of traffic. That number is real, 
 
 A June 2026 guide from Global Gravity calls this "The Great Decoupling." AI impressions are rising in Google Search Console while organic clicks are flat or declining, meaning AI is answering the question without sending traffic. At the same time, traffic from chatbot to internet increased 393% year over year, reinforcing that AI often acts as a discovery layer before users click through to sites. You need to measure both the direct click and the downstream lift in branded search, Direct traffic, and ad performance.
 
-Yotpo's June 2026 AI Visibility guide adds a metric stack that DTC buyers are quoting in RFPs: Citation Rate (how often you appear), Share of Voice across engines (your mentions divided by total category mentions), Attribute Accuracy (whether AI gets your specs and claims right), Organic Citation Overlap (whether AI cites your own pages or third-party content), and AI Referral Traffic. Kaldon Growth includes these metrics in the Discover phase to show where your brand is present, where you are invisible, and whether that is a data issue, a reputation issue, or a category-definition issue.
+Yotpo's June 2026 AI Visibility guide adds a metric stack that DTC buyers are quoting in RFPs: Citation Rate (how often you appear), Share of Voice across engines (your mentions divided by total category mentions), Attribute Accuracy (whether AI gets your specs and claims right), Organic Citation Overlap (whether AI cites your own pages or third-party content), and AI Referral Traffic. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## The Five-Layer AI Visibility Workflow
 
@@ -120,7 +120,7 @@ Run each query in ChatGPT, Perplexity, Gemini, and Google AI Overviews. Track:
 
 Roll this into Citation SOV (your mentions divided by total category mentions) and average citation position. Track weekly or monthly. The July 2026 5W AI Visibility Index for pharma ranks top companies by AI citation share across 60+ patient and consumer prompts, run five times per engine in Q2 2026. The methodology is influencing how DTC operators phrase what they want from tools: cross-engine AI visibility indices for their own categories, refreshed quarterly.
 
-Kaldon Growth includes AI citation tracking in the Discover phase, showing where you rank versus the top 10 competitors for 100 commercial prompts across ChatGPT, Perplexity, Gemini, and Google AI Overviews. The same data reveals unmet demand: the buyer questions AI answers well, but no product is shipping yet.
+The same data reveals unmet demand: the buyer questions AI answers well, but no product is shipping yet. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## AI Visibility as an Unmet Demand Discovery Surface
 
@@ -169,7 +169,7 @@ GA4's AI Assistant channel shows 0.5% to 1% of traffic for most DTC brands. The 
 
 ## How Kaldon Turns AI Visibility Into Revenue
 
-Kaldon is a unified 5-phase SaaS platform that replaces the 6+ premium subscriptions and 3+ freelance services most eCommerce sellers stack to launch a product. A premium DIY stack (Jungle Scout Brand Owner, Helium 10 Diamond, ChatGPT Pro, Jasper Business, Canva Teams, Adobe CC, Midjourney, Later Agency, Hootsuite Business, Shopify Advanced, plus per-launch photography and listing agencies) runs $18,000 to $50,000+ per year. [Kaldon Growth](https://kaldon.io/pricing) is $149/month and covers the whole pipeline.
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
 The 5 phases are Discover, Build, Create, Launch, Grow. AI visibility is woven into every phase:
 
@@ -179,7 +179,7 @@ The 5 phases are Discover, Build, Create, Launch, Grow. AI visibility is woven i
 - **Launch**: Seed off-site proof (Reddit threads, creator content, earned media placements) so AI engines learn to cite you for target question clusters. Monitor citation share of voice weekly to catch drops (like the Reddit complaint thread incident) and fix fast.
 - **Grow**: Track the full AI impact: trackable AI referrals, AI Overview impressions, dark AI traffic, citation share of voice, and downstream lift in branded search and ad performance. Use citation gaps as inputs for the next product cycle.
 
-150+ brands have been launched using the 5-phase process that Kaldon now productizes. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_visibility_dtc_brands_chatgpt_perplexity_agent_search_2026) to see your AI visibility score and unmet demand gaps in under 10 minutes.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_visibility_dtc_brands_chatgpt_perplexity_agent_search_2026) for monthly allowances and optional costs before you decide.
 
 ## Tools DTC Operators Actually Use for AI Visibility
 
@@ -188,7 +188,7 @@ Operators trading notes in Reddit AI-SEO and ecommerce subs are calling out a fe
 - **Triple Whale AI Visibility**: Positioned as the only free AI visibility tool built for ecommerce. Getting repeated organic mentions from Shopify brands for citation tracking and competitor gap analysis.
 - **Yotpo Discover / AI Visibility Metrics Platform**: Praised for structured audits and action steps (schema, reviews, off-site forums). Includes a free AI visibility audit tool at commerce-gpt.yotpo.com.
 - **Mentionova**: Called out in tool roundups as best for tracking Reddit and AI citation overlap, which operators now see as critical.
-- **Kaldon**: The only platform that combines AI visibility tracking with unmet demand discovery, product data structuring, content generation, and launch orchestration in one $149/month subscription. See [features](https://kaldon.io/features) and [pricing](https://kaldon.io/pricing).
+See [features](https://kaldon.io/features) and [pricing](https://kaldon.io/pricing). See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 A July 2026 LinkedIn post criticized generic AI visibility and GEO agencies that cannot show measurable citation lift, demanding hard metrics (share of citation, engine traffic, competitor deltas) and case studies, not buzzwords. Operators are demanding in-house experimentation with free tools (Triple Whale AI Visibility, Yotpo audits, Mentionova) rather than blind agency retainers.
 

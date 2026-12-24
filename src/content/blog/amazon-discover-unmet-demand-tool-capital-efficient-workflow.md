@@ -207,30 +207,11 @@ Discover Unmet Demand shows **search behavior**, not purchase intent. A high sea
 
 You must validate that people will **pay the price you need to charge** before you buy inventory. The best way: run a small PPC test campaign on a placeholder listing (if allowed by category) or create a landing page and drive traffic to gauge conversion. For validation workflows, see [how to validate product UVP before buying inventory](/blog/validate-product-uvp-before-buying-inventory).
 
-## How Kaldon Automates the Capital Filter
+## Apply the capital filter to each opportunity
 
-Kaldon's **Discover phase** does what Amazon's Discover Unmet Demand does not: it layers capital-efficiency scoring on top of demand signals.
+For each keyword from Amazon's Discover Unmet Demand, record the likely selling price, a supplier quote, current marketplace fees and an ad-cost scenario. Calculate contribution per unit after returns and shipping. Then check product dimensions, compliance needs, MOQ and the cash required to test it.
 
-When Kaldon identifies an unmet-demand opportunity, it automatically:
-
-- Pulls competitive pricing data and estimates landed COGS based on comparable products and supplier databases.
-- Calculates **net per unit** and **landed margin** using current Amazon fee structures and category-average PPC costs.
-- Assigns a **logistics risk tier** based on product dimensions, weight, compliance requirements, and supplier MOQ.
-- Flags opportunities that fail your capital thresholds (configurable by working-capital level).
-
-Instead of exporting 50 unmet-demand keywords and building a spreadsheet, you get a **ranked shortlist** of opportunities that pass all three gates. The ones that don't are hidden by default, with a toggle to review them if you want to see what you're skipping.
-
-For sellers with $3,000 to $10,000 in working capital, Kaldon's default filters are:
-
-- Minimum 35% landed margin
-- Minimum $18 net per unit
-- Tier 1 logistics only
-- MOQ under 200 units
-- Capital at risk under $2,500 per SKU
-
-For sellers with $50,000+, the filters relax to 28% margin, $12 net per unit, and Tier 1 to 3 logistics.
-
-You can override any threshold, but the system warns you when an opportunity exceeds safe capital deployment for your stage. [Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_discover_unmet_demand_tool_capital_efficient_workflow) and load your target category to see how many of Amazon's "unmet demand" opportunities actually pass the capital filter.
+Keep rejected ideas visible with the reason they failed. A ranked shortlist is useful only when you can inspect those assumptions. The 35% margin, $18 net-per-unit and logistics tiers used in this article are example gates, not Kaldon defaults or proof that a product is viable.
 
 ## Final Workflow: Discover Unmet Demand to Launch Decision
 
@@ -277,7 +258,7 @@ Use the capital threshold rules to adjust filters by seller stage. New sellers (
 
 Run every Discover Unmet Demand opportunity through this workflow before you order samples, validate UVP, or commit capital. The opportunities that pass all three gates are the ones worth testing. The ones that don't are expensive mistakes disguised as high search volume.
 
-Kaldon automates this filter in the Discover phase, so you see only the opportunities that match your capital stage and risk tolerance. [Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_discover_unmet_demand_tool_capital_efficient_workflow) and load your niche to see which unmet-demand gaps are actually worth filling.
+Kaldon automates this filter in the Discover phase, so you see only the opportunities that match your capital stage and risk tolerance. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_discover_unmet_demand_tool_capital_efficient_workflow) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

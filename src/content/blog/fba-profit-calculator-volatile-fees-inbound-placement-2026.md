@@ -111,13 +111,13 @@ This is not a annual review. Run the model every shipment and every time Amazon 
 
 ## How Kaldon Automates the Dynamic Model
 
-Kaldon connects to your Seller Central account and pulls live fee schedules, storage reports, advertising cost, return rates, and reimbursement data. The platform calculates contribution margin per SKU per week and flags SKUs that have moved from green to yellow or yellow to red.
+Export the current fees, orders and refunds from the system of record, then calculate contribution margin for this SKU.
 
 When placement fees spike, Kaldon recalculates margin at the new rate and compares it to TikTok Shop, Walmart WFS, and DTC margins using your actual supplier cost and current conversion data. If an alternative channel offers higher margin after shift cost, Kaldon surfaces the recommendation inside the Grow dashboard.
 
 You can also model "what if" scenarios: What if I raise price 10%? What if I cut ad spend 30%? What if I split inventory 50/50 between Amazon and Walmart? Kaldon runs the scenario and shows expected contribution margin for each SKU.
 
-This replaces the 6+ spreadsheets and 3+ paid tools most sellers stack to track profitability. One platform, one source of truth. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_fba_profit_calculator_volatile_fees_inbound_placement_2026) and connect your first marketplace in under 3 minutes.
+One platform, one source of truth. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_fba_profit_calculator_volatile_fees_inbound_placement_2026) for monthly allowances and optional costs before you decide.
 
 ## The Bigger Picture: From Product Research to Live Margin Tracking
 

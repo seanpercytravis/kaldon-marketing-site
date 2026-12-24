@@ -95,7 +95,7 @@ Data from brands running multi-channel attribution suggests TikTok Shop skews to
 
 **Strategic implication:** Treat TikTok Shop as a **90-day acquisition sprint**, not an always-on channel. Use it to seed a new product, test demand signals, and build a customer file. Then migrate those customers to email, SMS, and your owned site for retention. Do not let TikTok Shop become your primary revenue channel unless you are comfortable with permanent discounting and low LTV.
 
-Kaldon's **Discover** and **Launch** modules help you model these economics before you commit inventory. You can simulate creator commission scenarios, compare TikTok Shop unit economics against Amazon FBA and Shopify, and identify which SKUs can sustain TikTok-level discounting without margin collapse. [Start your free trial here](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_strategy_dtc_2026).
+Kaldon's **Discover** and **Launch** modules help you model these economics before you commit inventory. You can simulate creator commission scenarios, compare TikTok Shop unit economics against Amazon FBA and Shopify, and identify which SKUs can sustain TikTok-level discounting without margin collapse. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_strategy_dtc_2026) for monthly allowances and optional costs before you decide.
 
 ## Video and content requirements: what actually converts on TikTok Shop
 
@@ -259,7 +259,7 @@ If you answer no to more than one, treat TikTok as awareness only and push conve
 - Avoid health claims, misleading pricing, fake urgency.
 - Review all shoppable content pre-publish to reduce delisting risk.
 
-Kaldon automates steps 1, 2, 3, and 5. The **Discover** phase identifies TikTok-fit products based on unmet demand signals, margin models, and platform economics. The **Create** phase generates video scripts, hooks, and creator briefs. The **Launch** phase tracks attribution and performance across TikTok Shop, Amazon, and Shopify. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_strategy_dtc_2026).
+Kaldon automates steps 1, 2, 3, and 5. The **Discover** phase identifies TikTok-fit products based on unmet demand signals, margin models, and platform economics. The **Create** phase generates video scripts, hooks, and creator briefs. The **Launch** phase tracks attribution and performance across TikTok Shop, Amazon, and Shopify. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_strategy_dtc_2026) for monthly allowances and optional costs before you decide.
 
 ## Final take: TikTok Shop is a discovery engine, not a store replacement
 

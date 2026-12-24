@@ -195,9 +195,9 @@ In the Create phase, Kaldon generates:
 
 In the Discover phase, Kaldon identifies products with unmet demand, so you are not launching into saturated categories where listing optimization alone cannot overcome market dynamics.
 
-Kaldon Growth is $149/month and replaces the 6+ premium subscriptions and 3+ freelance services most sellers stack to launch a product. No per-project fees. No freelancer coordination. No tool-switching.
+No per-project fees. No freelancer coordination. No tool-switching. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_tiktok_listing_optimization_before_ads_2026) and optimize your first listing before you scale ads.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_tiktok_listing_optimization_before_ads_2026) for monthly allowances and optional costs before you decide.
 
 ## Summary
 

@@ -143,7 +143,7 @@ This is why a country-first approach is fragile. A rule change can reshuffle the
 
 ## How can Kaldon help with this?
 
-Kaldon is built around five phases: Discover, Build, Create, Launch, and Grow. The Discover phase surfaces unmet demand signals so you can score pricing power before you spend on samples or inventory. Kaldon Growth is $149/mo and covers the full pipeline. A premium DIY stack of research, content, visual, social, and store tools typically runs $18,000 to $50,000 or more per year. See the [pricing page](https://kaldon.io/pricing) for plan details, or [start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tariff_pricing_power_unmet_demand_walmart_importer_of_record_2027) to run your first product through the score.
+Kaldon is built around five phases: Discover, Build, Create, Launch, and Grow. The Discover phase surfaces unmet demand signals so you can score pricing power before you spend on samples or inventory. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tariff_pricing_power_unmet_demand_walmart_importer_of_record_2027) for monthly allowances and optional costs before you decide.
 
 ## Key takeaways
 

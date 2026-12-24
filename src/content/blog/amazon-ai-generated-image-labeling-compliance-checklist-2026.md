@@ -187,7 +187,7 @@ Here is the step-by-step compliance checklist for sellers uploading new images o
 
 The operational cost is highest for brands with large catalogs and heavy A+ Content usage. The compliance burden is lowest for brands using product-only shots or real photography. If you are just starting on Amazon, the safest default is product-on-white for hero images and real UGC for social proof. You can add AI-generated lifestyle imagery later if category data supports it.
 
-For sellers using [Kaldon's 5-phase launch workflow](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_ai_generated_image_labeling_compliance_checklist_2026), this checklist fits into the Create phase. Before you finalize listing images, confirm all synthetic-human assets are tagged. The alternative is to generate compliant product-only imagery through Kaldon's visual tools and skip the labeling workflow entirely.
+For sellers using [Kaldon's 5-phase launch workflow](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_ai_generated_image_labeling_compliance_checklist_2026), this checklist fits into the Create phase. Before you finalize listing images, confirm all synthetic-human assets are tagged. The alternative is to generate compliant product-only imagery through Kaldon's visual tools and skip the labeling workflow entirely.
 
 ## FAQ: Amazon AI-Generated Image Labeling
 

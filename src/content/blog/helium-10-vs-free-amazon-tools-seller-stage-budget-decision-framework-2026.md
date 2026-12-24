@@ -184,7 +184,7 @@ In that case, pay only for the tools you use. Do not pay for multi-platform cove
 
 Helium 10 does not help you decide whether to sell. It helps you execute once you have decided. If you are still exploring ideas, use free tools first.
 
-**Mistake 2: Paying annually to save $360 before you have revenue.**
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 The annual discount is real. But if you launch one product, realize Amazon is not for you, and cancel after three months, you lose $900+ on an annual plan. Pay monthly until you have consistent sales.
 
@@ -253,7 +253,7 @@ Three developments affect the "is Helium 10 worth it?" calculation:
 
 The question is not whether Helium 10 is better than free tools. It is. The question is whether the incremental data, speed, and automation justify $1,188 to $3,348 per year at your current stage and sales volume. For most beginners, the answer is no. For most active sellers, the answer is yes.
 
-If you want to skip the research-tool debate entirely and move straight to unmet-demand discovery, [try Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_helium_10_vs_free_amazon_tools_seller_stage_budget_decision_framework_2026). Kaldon is a 5-phase eCommerce intelligence platform that covers research, content, visuals, social, and store setup in one subscription at $149/month. No stacking. No per-launch freelancer costs. 150+ brands launched using the same process Kaldon now automates. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_helium_10_vs_free_amazon_tools_seller_stage_budget_decision_framework_2026).
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_helium_10_vs_free_amazon_tools_seller_stage_budget_decision_framework_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 
@@ -267,7 +267,7 @@ At a 20% net margin, Helium 10 Platinum ($99/month annual) requires roughly $495
 
 ### Should I subscribe monthly or pay annually for Helium 10?
 
-Pay monthly until you have consistent sales. The annual discount saves $360 per year on Platinum, but if you cancel after three months, you lose $900+ on an unused annual plan. Lock in annual billing only after you have launched 1+ products and confirmed you will use the tools weekly.
+Pay monthly until you have consistent sales. Lock in annual billing only after you have launched 1+ products and confirmed you will use the tools weekly.
 
 ### Can I use free tools instead of Helium 10 and still launch successfully?
 

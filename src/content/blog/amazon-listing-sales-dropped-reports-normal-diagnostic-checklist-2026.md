@@ -134,15 +134,15 @@ If Account Health shows any yellow or red metrics, resolve those before running 
 
 ## How Kaldon Automates SKU-Level Sales Diagnostics
 
-Kaldon's platform monitors 40+ SKU-level variables in real time and flags the specific change that caused a sales drop, before Seller Central's aggregated reports surface the problem.
+Check the current listing fields and verified product attributes, then review the draft against platform rules before publishing.
 
 The system tracks competitor pricing, creative changes, delivery-promise shifts, Buy Box hourly ownership, search-term impression distribution, inventory velocity, and cross-channel pricing gaps. When sales fall 20% or more vs. 7-day or 30-day baseline, Kaldon isolates the variable and recommends the fix: adjust price, restock inventory, update creative, or pause ads until delivery promises improve.
 
-For listings [that went live but are not selling](/blog/amazon-listing-live-not-selling-demand-optimization-diagnostic-2026), Kaldon's diagnostic runs the same 8-point framework automatically and returns a prioritized action list in under 60 seconds. The platform also pulls competitor A+ Content, video, and promotion status to quantify how far behind (or ahead) your listing is vs. the category baseline.
+Use the buyer complaint to draft a title and highlights; confirm keyword evidence and the current category limits.
 
 Existing Kaldon users reported catching suppressed search terms, delivery-promise degradation, and missed deal eligibility 3 to 7 days faster than manual Seller Central checks, recovering an average of $4,200 per incident in otherwise-lost revenue.
 
-Start a free trial at [app.kaldon.io/signup](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_listing_sales_dropped_reports_normal_diagnostic_checklist_2026) and connect your Amazon account. The platform runs the full diagnostic in under 2 minutes and exports a prioritized fix list.
+The platform runs the full diagnostic in under 2 minutes and exports a prioritized fix list. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## What to Do If the Diagnostic Shows Demand Loss (Not Optimization Failure)
 
@@ -219,3 +219,4 @@ Yes. One seller reported next-day Prime delivery shifting to 6 days out for a Ha
 
 It means conversion fell, not traffic. Check competitor pricing, creative (main image, A+ Content, video), and promotions. Stable impressions with falling orders almost always trace to price, creative, or Buy Box share.
 
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_listing_sales_dropped_reports_normal_diagnostic_checklist_2026) for monthly allowances and optional costs before you decide.

@@ -175,7 +175,7 @@ The 2026 Buy Box update is a forcing function for integrated channel strategy. I
 
 The [TikTok Shop strategy guide](/blog/tiktok-shop-strategy-dtc-2026) walks through how to launch on TikTok without triggering Amazon suppression (hint: unique SKUs, bundles, or exclusive colorways that do not map 1:1 to Amazon listings). The [DTC diversification playbook](/blog/amazon-dtc-diversification-playbook) explains how to phase DTC launches so you capture email, LTV, and brand equity without sacrificing Amazon Buy Box share during the transition.
 
-If you are planning a multi-channel expansion in 2026, your first step is not picking the next platform. It is auditing your current pricing architecture and building cross-channel repricing rules that keep you competitive on Amazon while preserving margin and flexibility on new channels. [Kaldon's Grow phase](https://kaldon.io/features) provides the unified dashboard to monitor Buy Box share, external prices, and margin simultaneously, so you can make repricing decisions with full visibility instead of managing five separate spreadsheets.
+Export the current fees, orders and refunds from the system of record, then calculate contribution margin for this SKU.
 
 ## FAQ
 

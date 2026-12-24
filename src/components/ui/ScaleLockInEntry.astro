@@ -14,7 +14,7 @@ const campaign = `${placement}_scale_lock_in`;
     <div class="offer-top">
       <div>
         <p class="offer-heading font-display">Scale LOCK IN <span class="offer-price">$97 <span>USD / month</span></span></p>
-        <p class="offer-summary"><strong data-lock-in-analyses></strong> · 2 discovery scan attempts · 0 included content credits each paid month.</p>
+        <p class="offer-summary"><strong data-lock-in-analyses></strong> and 2 discovery scan attempts per paid month. No content credits included.</p>
       </div>
       <Button href={appUrl('/pricing', campaign, { extra: { coupon: 'LOCK IN' } })} class="offer-cta" size="large" data-event={`${campaign}_cta_click`}>
         Get Scale LOCK IN
@@ -22,8 +22,7 @@ const campaign = `${placement}_scale_lock_in`;
       </Button>
     </div>
     <div class="offer-copy">
-      <p>New paid subscriptions only. Keep this rate while your monthly Scale plan stays active. Canceling or switching plans ends the rate.</p>
-      <p>Discovery scan attempts use a separate allowance. Manual edits and downloads are included.</p>
+      <p>For new paid subscriptions. Renews at $97 USD each month until you cancel. Canceling or changing plans ends the locked rate.</p>
       <p><span data-offer-overage></span> <span data-offer-credits></span></p>
     </div>
   </div>

@@ -35,7 +35,7 @@ A Reddit discussion updated October 26, 2026, highlights that sellers of toys an
 
 You are the importer. You are liable. Verification is not optional.
 
-[Kaldon Discovery](/blog/find-winning-ecommerce-product-unmet-demand-playbook) surfaces products with regulatory demand signals (organic, FSC, BPA-free, food-safe) during the research phase, so you can plan compliance into your product selection rather than retrofitting it during sourcing. [Start building your compliance-ready catalog free](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_verify_supplier_compliance_certificates_fsc_food_contact_material_validation_workflow_2026).
+[Kaldon Discovery](/blog/find-winning-ecommerce-product-unmet-demand-playbook) surfaces products with regulatory demand signals (organic, FSC, BPA-free, food-safe) during the research phase, so you can plan compliance into your product selection rather than retrofitting it during sourcing. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_verify_supplier_compliance_certificates_fsc_food_contact_material_validation_workflow_2026) for monthly allowances and optional costs before you decide.
 
 ## Step 1: Request certificate details before deposit
 
@@ -259,7 +259,7 @@ Set up:
 - **Batch-level documentation**: Require the supplier to include certificate number, issue date, and scope statement on each production batch's packing list or certificate of conformity. This creates an audit trail tying each shipment to a valid certificate.
 - **Change notification clause**: Require the supplier to notify you immediately if their certificate is suspended, withdrawn, or if they change production facilities. Build this into your supplier agreement.
 
-Kaldon stores compliance records at the SKU level, so you can track which products require which certificates, when those certificates expire, and which suppliers hold valid certificates. [Start your compliance-ready product pipeline free](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_verify_supplier_compliance_certificates_fsc_food_contact_material_validation_workflow_2026).
+Kaldon stores compliance records at the SKU level, so you can track which products require which certificates, when those certificates expire, and which suppliers hold valid certificates. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_verify_supplier_compliance_certificates_fsc_food_contact_material_validation_workflow_2026) for monthly allowances and optional costs before you decide.
 
 ## How marketplaces are tightening certificate verification in 2026
 

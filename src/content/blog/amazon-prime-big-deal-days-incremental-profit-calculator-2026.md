@@ -219,13 +219,13 @@ Other reasons to skip:
 
 Prime Big Deal Days is a customer-acquisition and ranking opportunity, not a universal requirement. Sellers with strong organic rank, high repeat rates, and healthy baseline profitability may generate better returns by skipping the event and investing in content, creative, or product development.
 
-## How Kaldon Growth Productizes the 5-Phase Process
+## How Kaldon Productizes the 5-Phase Process
 
-Kaldon Growth productizes the 5-phase Discover, Build, Create, Launch, Grow process that 150+ brands have used to launch products. The Discover phase identifies unmet demand the market is paying for but nobody is shipping yet, vs research tools that help you clone existing bestsellers. The Build phase stress-tests margin assumptions, calculates true profitability after all fees and ad costs, and models event economics including Prime Big Deal Days incremental contribution.
+The Discover phase identifies unmet demand the market is paying for but nobody is shipping yet, vs research tools that help you clone existing bestsellers. The Build phase stress-tests margin assumptions, calculates true profitability after all fees and ad costs, and models event economics including Prime Big Deal Days incremental contribution. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-Kaldon replaces the $18,000 to $50,000+ per year DIY stack (Jungle Scout Brand Owner + Helium 10 Diamond, ChatGPT Pro, Canva Teams, Later Agency, Shopify Advanced, plus per-launch services) with a $149/month unified platform. The Build phase includes a profit calculator that stress-tests discount, CPC inflation, conversion lift, deal fees, organic cannibalization, and post-event demand decay across Amazon, Walmart, Shopify, and TikTok.
+The Build phase includes a profit calculator that stress-tests discount, CPC inflation, conversion lift, deal fees, organic cannibalization, and post-event demand decay across Amazon, Walmart, Shopify, and TikTok. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-[Start your 7-day free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_prime_big_deal_days_incremental_profit_calculator_2026) and model your next event with real margin and bid assumptions in the Build phase. No per-launch fees, no agency retainer, no separate subscriptions.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_prime_big_deal_days_incremental_profit_calculator_2026) for monthly allowances and optional costs before you decide.
 
 ## Summary
 

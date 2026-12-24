@@ -1,116 +1,28 @@
 ---
-import ProductPane from '../visuals/ProductPane.astro';
+import ProductTest from './ProductTest.astro';
 import Button from '../ui/Button.astro';
-import LinkArrow from '../ui/LinkArrow.astro';
 import { appUrl } from '../../lib/urls';
 ---
-
-<section class="hero relative overflow-hidden">
-  <!-- Dot lattice background (Vercel pattern) -->
-  <div
-    class="absolute inset-0 pointer-events-none"
-    style="background-image: radial-gradient(circle, rgba(255,255,255,0.05) 1px, transparent 1px); background-size: 24px 24px; background-position: center top; -webkit-mask-image: linear-gradient(to bottom, black 40%, transparent 95%); mask-image: linear-gradient(to bottom, black 40%, transparent 95%);"
-    aria-hidden="true"
-  ></div>
-  <!-- Grain overlay. chroma-neutral material depth -->
-  <div class="grain-overlay" aria-hidden="true" style="opacity: 0.35;"></div>
-
-  <div class="container-custom relative z-10 pt-10 md:pt-28 pb-12 md:pb-20">
-    <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-10 lg:gap-20 items-center">
-      <div class="max-w-hero-copy min-w-0">
-        <span class="kicker">Product Research for Amazon, Walmart &amp; DTC Sellers</span>
-        <h1
-          class="font-display hero-h1"
-          style="color: var(--chalk); margin-top: 4px;"
-        >
-          <span class="hero-h1-line-1">Products people want</span><br />
-          <span class="hero-h1-line-2">that nobody's selling yet.</span>
-        </h1>
-        <p class="mt-6 text-body-lg" style="color: var(--ghost); line-height: 1.5; max-width: 540px;">
-          Kaldon is product research for <span style="color: var(--chalk); font-weight: 500;">Amazon, Walmart, and DTC sellers</span>. It finds real unmet demand, then builds your brand, content, store, and ads. <span style="color: var(--gold); font-weight: 500;">Research to revenue.</span> One platform, no copy-paste between tools.
-        </p>
-
-        <div class="hero-cta-row mt-8 flex flex-col sm:flex-row gap-3 sm:items-center">
-          <Button
-            variant="primary"
-            size="large"
-            class="hero-primary"
-            href="/pricing"
-            data-offer-href={appUrl('/pricing', 'home_hero', { extra: { coupon: 'LOCK IN' } })}
-            data-offer-label="Get Scale LOCK IN · $97/month"
-            data-event="hero_cta_click"
-          >
-            <span data-offer-link-label>See current offer</span>
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
-            </svg>
-          </Button>
-          <LinkArrow href="#pipeline" data-event="hero_see_how_click" class="sm:ml-1">
-            See how it works
-          </LinkArrow>
+<section class="hero" aria-labelledby="home-title">
+  <div class="container-custom py-10 md:py-16 lg:py-20">
+    <div class="grid lg:grid-cols-[1.1fr_0.9fr] gap-10 lg:gap-16 items-center">
+      <div class="min-w-0 max-w-2xl">
+        <span class="kicker">From product research to launch</span>
+        <h1 id="home-title" class="font-display mt-4" style="font-size: clamp(44px, 6vw, 64px); line-height: 1.06; letter-spacing: -0.022em; font-weight: 500; color: var(--chalk);">What would make buyers choose your product?</h1>
+        <p class="mt-6 text-body-lg" style="color: var(--ghost); line-height: 1.55;">Kaldon finds what buyers keep asking for and checks what rivals already sell. See what to improve, what it could cost and which sample to order before you buy inventory.</p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-3 sm:items-center">
+          <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'home_hero', { extra: { coupon: 'LOCK IN' } })} data-event="hero_cta_click" data-offer-label="See Scale · $97/month" class="!h-auto min-h-[52px] !px-5 py-3 text-center"><span data-offer-link-label>See the current offer</span> <span aria-hidden="true">→</span></Button>
+          <a href={appUrl('/discover/example-report', 'home_hero_example')} data-event="hero_example_report_click" class="hero-secondary">Read a sample report <span aria-hidden="true">↗</span></a>
         </div>
-
-        <p class="hero-trust mt-5 text-small" style="color: var(--ghost);" data-offer-fallback>
-          Current subscription availability is checked live.
-          <a href={appUrl('/discover/example-report', 'home_hero_example')} data-event="hero_example_report_click" class="hero-proof-link">Read a real report</a>
-          <a href="/demo" data-event="hero_demo_click" class="hero-proof-link">View demo</a>
-        </p>
-        <p class="hero-trust mt-5 text-small" style="color: var(--ghost);" data-offer-verified hidden>
-          New paid subscriptions only. 2 full analyses and 2 discovery scan attempts each paid month. 0 content credits included.
-          <a href={appUrl('/discover/example-report', 'home_hero_example')} data-event="hero_example_report_click" class="hero-proof-link">Read a real report</a>
-          <a href="/demo" data-event="hero_demo_click" class="hero-proof-link">View demo</a>
-        </p>
+        <p class="mt-5 text-small" style="color: var(--ghost);">No account needed for the example. <a href="/demo" class="underline underline-offset-4" data-event="hero_demo_click">Try the product demo</a>.</p>
       </div>
-
-      <div class="hero-visual-col min-w-0">
-        <div class="signals-chip mb-5">
-          <span class="pulse-dot"></span>
-          <span>LIVE INTELLIGENCE · ALL MARKETPLACES</span>
-        </div>
-        <ProductPane />
-      </div>
+      <ProductTest />
     </div>
   </div>
 </section>
-
 <style>
-  .hero {
-    background: var(--void);
-  }
-  .hero-cta-row :global(.hero-primary) {
-    white-space: normal;
-    text-align: center;
-    height: auto;
-    min-height: 52px;
-    padding: 10px 16px;
-  }
-  .hero-cta-row :global(.hero-primary svg) { flex-shrink: 0; }
-  .hero-proof-link { color: var(--chalk); text-decoration: underline; text-underline-offset: 3px; margin-left: 0.25rem; }
-  .hero-visual-col {
-    position: relative;
-  }
-  @media (max-width: 1023px) {
-    .hero-visual-col { margin-top: 0; }
-  }
-
-  /* Bigger display scale with weight contrast within the headline */
-  .hero-h1 {
-    font-size: clamp(44px, 7vw, 72px);
-    line-height: 1.02;
-    letter-spacing: -0.028em;
-    font-weight: 500;
-  }
-  .hero-h1-line-1 { font-weight: 500; }
-  .hero-h1-line-2 { font-weight: 400; color: var(--text-secondary); }
+  .hero { background: var(--void); }
+  .hero-secondary { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--chalk); text-decoration: underline; text-underline-offset: 4px; }
+  .hero-secondary:hover { color: white; }
+  .hero-secondary:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 2px; }
 </style>
-
-<script>
-  import { revealHero } from '../../scripts/motion';
-  // Fire on DOMContentLoaded. the section is above the fold, so we want
-  // the entrance to begin as soon as the DOM is ready, not wait for load.
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => revealHero('.hero'));
-  } else {
-    revealHero('.hero');
-  }
-</script>

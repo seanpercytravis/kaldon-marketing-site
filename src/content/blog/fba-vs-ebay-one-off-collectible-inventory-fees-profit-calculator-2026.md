@@ -71,7 +71,7 @@ This calculator assumes a $50 sale price, 1 lb shipping weight, standard size, O
 - **Net profit: $32.39**
 - **Margin: 64.8%**
 
-**FBA saves $7.33 per unit (23% better margin) if the item sells within 30 days.** If the item sits for six months, add $1.44 in monthly storage (six months × $0.24) and $0.15 long-term storage, bringing FBA total cost to $11.87 and net profit to $38.13. eBay cost remains $17.61 because there are no storage fees. **FBA is still cheaper, but the gap narrows.**
+**FBA is still cheaper, but the gap narrows.**
 
 If the item does not sell and you remove it from FBA, add $0.58 removal fee. Total FBA cost is now $12.45 with zero revenue. eBay cost to list and not sell is $0 (assuming Store subscription with zero-insertion-fee allowance). You relist, adjust price, or pull the item with no penalty.
 
@@ -105,7 +105,7 @@ Kaldon's Build and Create phases can still help. Use Build to research recent so
 
 The key difference: for repeatable products, Kaldon helps you launch a brand. For one-off inventory, Kaldon helps you sell individual items faster and at higher margin by positioning them correctly in search and presenting them with professional content. One seller managing 1,745 eBay listings used AI to identify bundling opportunities across low-value inventory, raising average order value from under $20 to over $30. That is the practical application: operational leverage on irregular inventory, not brand-building at scale.
 
-Start researching your next one-off or collectible product in [Kaldon's Discover phase](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_fba_vs_ebay_one_off_collectible_inventory_fees_profit_calculator_2026).
+Start researching your next one-off or collectible product in [Kaldon's Discover phase](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_fba_vs_ebay_one_off_collectible_inventory_fees_profit_calculator_2026).
 
 ## Policy and compliance: retail arbitrage documentation, Multi-Channel Fulfillment, and eBay dropshipping rules
 

@@ -112,7 +112,7 @@ Amazon announced up to 25 percent lower Multi-Channel Fulfillment fees for the f
 
 With a 20 percent discount, the small standard MCF fee drops to $3.60 to $4.40. This is competitive with 3PL rates if your 3PL charges $4.00 to $5.00 per pick-pack-ship.
 
-**Break-even analysis**: Export your last 90 days of Shopify, Walmart, and TikTok orders. Calculate average MCF cost per order using Amazon's fee calculator. Compare to your current 3PL cost per order (pick fee + pack fee + shipping cost + monthly storage). If MCF saves $1.00 or more per order, route all eligible orders to Amazon during the discount period.
+**Break-even analysis**: Export your last 90 days of Shopify, Walmart, and TikTok orders. Calculate average MCF cost per order using Amazon's fee calculator. Compare to your current 3PL cost per order (pick fee + pack fee + shipping cost + monthly storage).
 
 If your 3PL cost is lower, route only orders where Amazon's warehouse is closer to the customer (shorter transit time) or where you want to offer Prime delivery on Shopify.
 
@@ -174,7 +174,7 @@ Amazon says cross-channel profitability reporting—including ad spend, traffic,
 - You need profit tracking by SKU and channel without stitching together five separate reports.
 - You are [choosing between TikTok Shop and Amazon FBA](https://kaldon.io/blog/tiktok-shop-vs-amazon-fba-profit-calculator-2026) and need a profit calculator that includes fulfillment, ads, and returns.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_multi_channel_dashboard_setup_guide_shopify_walmart_tiktok_ebay_2026) and connect your Amazon, Shopify, and Walmart accounts. Kaldon pulls sales, costs, and ad spend, then shows profit by channel in one dashboard.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_multi_channel_dashboard_setup_guide_shopify_walmart_tiktok_ebay_2026) for monthly allowances and optional costs before you decide.
 
 ## What Amazon is building next (and what you still need to solve yourself)
 
@@ -202,7 +202,7 @@ Yes, for order consolidation and MCF routing. You can connect Shopify, Walmart, 
 
 No, for profit tracking, catalog automation, and inventory allocation. These features are planned or require manual work. If you need full multichannel control, you still need Shopify Marketplace Connect, a standalone tool like SellerCloud, or [Kaldon's Grow phase](https://kaldon.io/features) for profit and inventory visibility.
 
-The biggest unmet need: real-time contribution margin by channel. Until Amazon ships that feature, you are flying blind on which channel actually makes money after ads, fulfillment, and returns. [Kaldon calculates margin by SKU and channel](https://kaldon.io/pricing) today. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_multi_channel_dashboard_setup_guide_shopify_walmart_tiktok_ebay_2026) and see profit, not just revenue.
+The biggest unmet need: real-time contribution margin by channel. Until Amazon ships that feature, you are flying blind on which channel actually makes money after ads, fulfillment, and returns. [Kaldon calculates margin by SKU and channel](https://kaldon.io/pricing) today. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_multi_channel_dashboard_setup_guide_shopify_walmart_tiktok_ebay_2026) for monthly allowances and optional costs before you decide.
 
 For step-by-step instructions on expanding from Amazon to Walmart, Shopify, and TikTok, read the [Amazon DTC diversification playbook](https://kaldon.io/blog/amazon-dtc-diversification-playbook). For a detailed comparison of TikTok Shop and Amazon FBA economics, see the [TikTok Shop vs Amazon FBA profit calculator](https://kaldon.io/blog/tiktok-shop-vs-amazon-fba-profit-calculator-2026).
 

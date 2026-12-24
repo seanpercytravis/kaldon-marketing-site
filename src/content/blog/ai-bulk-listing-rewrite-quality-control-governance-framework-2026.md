@@ -199,7 +199,7 @@ AI bulk listing rewrites deliver speed. Quality-control governance delivers safe
 
 The governance framework outlined in this article covers before/after diffs, category-level sampling, risk-based review, rollback procedures, repeated-phrasing detection, evidence-backed claims, category-specific validation, and post-deployment monitoring. Implement these protocols before deploying rewrites at scale.
 
-Kaldon Growth ($149/month) provides AI-powered listing generation with field-level validation, evidence linking, compliance flagging, and deployment monitoring across Amazon, Walmart, Shopify, and TikTok Shop. [Start your free trial at Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_bulk_listing_rewrite_quality_control_governance_framework_2026) and build catalog-scale rewrites with governance built in.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_bulk_listing_rewrite_quality_control_governance_framework_2026) for monthly allowances and optional costs before you decide.
 
 For additional frameworks, see Kaldon's [Amazon title rewrite guide](/blog/amazon-title-ai-rewrite-75-character-framework-2026), [AI research validation protocols](/blog/ai-product-research-tool-validation-accuracy-testing-2026), and [listing performance diagnostics](/blog/amazon-listing-performance-diagnostic-framework-demand-vs-optimization).
 

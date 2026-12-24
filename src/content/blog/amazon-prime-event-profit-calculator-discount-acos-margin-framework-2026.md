@@ -154,7 +154,7 @@ A reusable calculator lets you model multiple SKUs, discount depths, and ACOS sc
 
 This structure lets you compare SKUs side by side and identify which products to promote, which to leave at full price, and which discount depths preserve profit.
 
-Kaldon Growth automates this calculation at the product level and recommends discount depth, bid adjustments, and inventory allocation based on predicted conversion lift, competitive pricing, and post-event demand probability. [Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_prime_event_profit_calculator_discount_acos_margin_framework_2026) to model your next Prime event before you commit budget.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_prime_event_profit_calculator_discount_acos_margin_framework_2026) for monthly allowances and optional costs before you decide.
 
 ## Where existing calculators fall short
 
@@ -168,13 +168,13 @@ For more detail on incremental profit calculation, see [Amazon Prime Big Deal Da
 
 ## How Kaldon models Prime event profitability at the product level
 
-Kaldon Growth calculates per-product contribution profit, break-even ACOS, required volume, and post-event demand probability in one dashboard. The platform combines Amazon fees, deal costs, advertising spend, conversion rate forecasts, inventory constraints, and baseline demand in a single SKU-level model.
+The platform combines Amazon fees, deal costs, advertising spend, conversion rate forecasts, inventory constraints, and baseline demand in a single SKU-level model. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 Kaldon's Discover phase identifies products with rising search volume and declining competitive density before events. The Launch phase forecasts event conversion rate, CPC, and demand pull-forward using historical Prime event data. The Grow phase validates post-event demand and recommends whether to maintain promotional pricing, return to full price, or adjust bids.
 
 The result is a ranked list of SKUs with predicted event profit, break-even volume, inventory risk, and demand durability. Sellers use this list to allocate inventory, set discount depth, and cap bids before the event starts.
 
-Kaldon Growth is $149 per month and replaces the 6+ premium subscriptions most sellers stack for research, content, visuals, social, and store operations. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_prime_event_profit_calculator_discount_acos_margin_framework_2026) and model your next Prime event before you commit budget.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_prime_event_profit_calculator_discount_acos_margin_framework_2026) for monthly allowances and optional costs before you decide.
 
 ## What to do before the next Prime event
 

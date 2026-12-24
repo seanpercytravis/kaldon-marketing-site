@@ -89,7 +89,7 @@ Walmart's ad platform wins in categories where Amazon's CPCs are inflated and Wa
 
 Both platforms are embedding ads into AI shopping assistants. Walmart's Sparky and Amazon's Alexa for Shopping surface product recommendations based on conversational queries. Early data suggests that brands with strong review counts, high ratings, and keyword-rich content are more likely to be recommended by AI agents.
 
-This is a new ranking signal. If your listing is optimized for AI extraction (structured data, FAQ schema, clear feature/benefit language), you will appear more often in AI-generated product comparisons. Kaldon's content tools generate AI-optimized PDPs that parse cleanly into both Walmart and Amazon's recommendation engines. [Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_walmart_vs_amazon_new_sellers_2026) to test your listing's AI readability score.
+This is a new ranking signal. If your listing is optimized for AI extraction (structured data, FAQ schema, clear feature/benefit language), you will appear more often in AI-generated product comparisons. Kaldon's content tools generate AI-optimized PDPs that parse cleanly into both Walmart and Amazon's recommendation engines. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_walmart_vs_amazon_new_sellers_2026) for monthly allowances and optional costs before you decide.
 
 ## Search algorithms and ranking factors
 
@@ -151,7 +151,7 @@ If your category is a tie, your decision should be based on where you can acquir
 
 If your category is a Walmart win, you should launch on Walmart first or simultaneously. Waiting to "prove it on Amazon" will cost you 6-12 months of Walmart GMV and allow a competitor to own the subcategory.
 
-Kaldon's Discover phase identifies unmet demand on both Amazon and Walmart by category. You see which platform has higher search volume, lower competition, and stronger price elasticity before you commit to a SKU. [Start your first product discovery](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_walmart_vs_amazon_new_sellers_2026).
+Kaldon's Discover phase identifies unmet demand on both Amazon and Walmart by category. You see which platform has higher search volume, lower competition, and stronger price elasticity before you commit to a SKU. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_walmart_vs_amazon_new_sellers_2026) for monthly allowances and optional costs before you decide.
 
 ## Practical decision framework
 
@@ -208,7 +208,7 @@ The best platform is the one where your product solves unmet demand. If 10,000 s
 
 Kaldon's 5-phase product launch system starts with Discover: finding categories and keywords where demand exists but supply is weak. You see search volume, competition density, price trends, and margin potential on both Amazon and Walmart before you commit to a SKU. Then Build, Create, Launch, and Grow phases handle product specs, content generation, listing optimization, and ad scaling across both platforms.
 
-150+ brands have used this process to launch products that hit profitability in 60-90 days. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_walmart_vs_amazon_new_sellers_2026) and compare Walmart vs Amazon demand for your category in under 10 minutes.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_walmart_vs_amazon_new_sellers_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

@@ -170,7 +170,7 @@ Kaldon's [Discover phase](/blog/find-winning-ecommerce-product-unmet-demand-play
 
 The [capital-efficient workflow](/blog/amazon-discover-unmet-demand-tool-capital-efficient-workflow) is designed for sellers who cannot afford to waste $8,000 on a bad launch. You validate before you order. You order before you advertise. You advertise with a quantified budget and a payback clock.
 
-[Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_discover_unmet_demand_validation_framework) and run your next Discover Unmet Demand signal through the five-step framework inside Kaldon's Discover phase.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_discover_unmet_demand_validation_framework) for monthly allowances and optional costs before you decide.
 
 ## When to Use This Framework vs. When to Walk Away
 

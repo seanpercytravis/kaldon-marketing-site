@@ -114,7 +114,7 @@ Prepare, but do not commit inventory to terms that do not exist. A practical seq
 5. **Clean up listings and returns.** Fix sizing, specs, and images on any SKU with return complaints before January 2027.
 6. **Watch official sources.** Rely on Walmart Seller Center and Walmart's announcements, not on summaries of summaries.
 
-If you are choosing a new product rather than filtering an existing catalog, [start a free trial of Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_walmart_store_based_fulfillment_pilot_product_selection_unmet_demand_2026) and run the demand-gap check before you spend on inventory. Plans and pricing are on the [pricing page](https://kaldon.io/pricing).
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_walmart_store_based_fulfillment_pilot_product_selection_unmet_demand_2026) for monthly allowances and optional costs before you decide.
 
 ## The bottom line
 

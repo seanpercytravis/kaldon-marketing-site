@@ -17,7 +17,7 @@ const {
   description,
   canonicalUrl = Astro.url.href,
   ogImage,
-  ogType = 'website',
+  ogType = Astro.url.pathname.startsWith('/blog/') && Astro.url.pathname.replace(/\/$/, '') !== '/blog' ? 'article' : 'website',
   noIndex = false,
   structuredData = [],
 } = Astro.props;
@@ -43,12 +43,8 @@ function ogSlugFromPath(path: string): string {
     'vs/shopify': 'vs-shopify',
   };
   if (map[clean]) return map[clean];
-  // Pages without a generated OG image fall back to og-default.webp.
-  // Keeps social previews working on /contact, /privacy, /terms, /404,
-  // and individual blog posts (which don't have per-post OGs yet).
-  const noOgImage = new Set(['contact', 'privacy', 'terms', '404']);
-  if (noOgImage.has(clean)) return '';
-  // Multi-segment paths not in map (e.g., /blog/{slug}) → default
+  if (clean.startsWith('blog/')) return clean.replace('/', '-');
+  if (clean === '404.html') return '404';
   if (clean.includes('/')) return '';
   // Single-segment routes: pricing, features, how-it-works, demo, blog,
   // about, who-its-for → use the segment directly
@@ -117,12 +113,12 @@ const breadcrumbList = segments.length > 0
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` },
-        ...segments.map((seg, i) => ({
+        ...segments.flatMap((seg, i) => i === 0 && ['vs', 'compare', 'use-cases'].includes(seg) ? [] : [{
           '@type': 'ListItem',
-          position: i + 2,
+          position: i + (['vs', 'compare', 'use-cases'].includes(segments[0]) ? 1 : 2),
           name: titleize(seg),
           item: `${siteUrl}/${segments.slice(0, i + 1).join('/')}/`,
-        })),
+        }]),
       ],
     }
   : null;
@@ -148,6 +144,7 @@ const breadcrumbList = segments.length > 0
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:image" content={fullOgImage} />
+  <meta property="og:image:alt" content={title} />
   <meta property="og:url" content={canonicalUrl} />
   <meta property="og:type" content={ogType} />
   <meta property="og:site_name" content="Kaldon" />
@@ -156,6 +153,7 @@ const breadcrumbList = segments.length > 0
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={title} />
   <meta name="twitter:description" content={description} />
+  <meta name="twitter:image:alt" content={title} />
   <meta name="twitter:image" content={fullOgImage} />
 
   <!-- Fonts: self-hosted Satoshi + Inter Variable + JetBrains Mono via global.css -->
@@ -163,50 +161,70 @@ const breadcrumbList = segments.length > 0
   <link rel="preload" href="/fonts/satoshi/Satoshi-Medium.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/jetbrains-mono/jetbrains-mono-variable-latin.woff2" as="font" type="font/woff2" crossorigin />
 
-  <!-- Plausible Analytics. Privacy-first pageviews + custom events. -->
-  <script defer data-domain="kaldon.io" src="https://plausible.io/js/script.js"></script>
-
-  <!-- PostHog. Funnel + cohort + session replay + cross-domain attribution
-       to app.kaldon.io. Loads only when PUBLIC_POSTHOG_KEY is set. -->
-  {posthogKey && (
-    <script is:inline define:vars={{ posthogKey, posthogHost }}>
-      !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug getPageViewId captureTraceFeedback captureTraceMetric".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
-      posthog.init(posthogKey, {
-        api_host: posthogHost,
-        person_profiles: 'identified_only',
-        cross_subdomain_cookie: true,
-        persistence: 'localStorage+cookie',
-        capture_pageview: 'history_change',
-        capture_pageleave: true,
-        autocapture: true,
-        disable_session_recording: false,
-        respect_dnt: true
-      });
-    </script>
-  )}
-
-  <!-- Rewardful affiliate tracking. Fires on every page load so referral
-       attribution is captured before any CTA click that crosses to app.kaldon.io. -->
-  <script is:inline>(function(w,r){w._rwq=r;w[r]=w[r]||function(){(w[r].q=w[r].q||[]).push(arguments)}})(window,'rewardful');</script>
-  <script is:inline async src="https://r.wdfl.co/rw.js" data-rewardful="e619ee"></script>
-
-  <!-- HeyCatch: powers the on-domain short links used for social bio attribution -->
+  <!-- Load optional marketing tools only after the visitor opts in.
+       The public pricing service and campaign URLs work independently. -->
+  <script is:inline define:vars={{ posthogKey, posthogHost }}>
+    (function () {
+      let started = false;
+      const load = (src, key, value) => {
+        const script = document.createElement('script');
+        script.async = true;
+        script.src = src;
+        script.dataset[key] = value;
+        document.head.appendChild(script);
+      };
+      document.addEventListener('kaldon:analytics-enabled', () => {
+        if (started || document.documentElement.dataset.analytics !== 'enabled') return;
+        started = true;
+        load('https://plausible.io/js/script.js', 'domain', 'kaldon.io');
+        window._rwq = 'rewardful';
+        window.rewardful = window.rewardful || function () {
+          (window.rewardful.q = window.rewardful.q || []).push(arguments);
+        };
+        load('https://r.wdfl.co/rw.js', 'rewardful', 'e619ee');
+        if (!posthogKey) return;
+        !function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug getPageViewId captureTraceFeedback captureTraceMetric".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+        posthog.init(posthogKey, {
+          api_host: posthogHost,
+          person_profiles: 'identified_only',
+          cross_subdomain_cookie: true,
+          persistence: 'localStorage+cookie',
+          capture_pageview: 'history_change',
+          capture_pageleave: true,
+          autocapture: false,
+          disable_session_recording: true,
+          respect_dnt: true
+        });
+      }, { once: true });
+    })();
+  </script>
   <script>
-    import { analytics } from '@heycatch/sdk';
-
-    analytics.init({
-      projectKey: 'hck_pk_FmvhFZfZx1kYPZf5t4rng1MubFSe6L3R',
-      install: {
-        framework: 'astro',
-        frameworkVersion: '6',
-        agent: 'claude-code',
-      },
-    });
+    const start = async () => {
+      const { analytics } = await import('@heycatch/sdk');
+      if (document.documentElement.dataset.analytics !== 'enabled') return;
+      analytics.init({
+        projectKey: 'hck_pk_FmvhFZfZx1kYPZf5t4rng1MubFSe6L3R',
+        install: {
+          framework: 'astro',
+          frameworkVersion: '6',
+          agent: 'claude-code',
+        },
+      });
+    };
+    if (document.documentElement.dataset.analytics === 'enabled') void start();
+    else document.addEventListener('kaldon:analytics-enabled', start, { once: true });
   </script>
 
   <!-- Structured Data -->
+  {(!noIndex && !structuredData.length) && (
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': path === 'contact' ? 'ContactPage' : path === 'about' ? 'AboutPage' : path === 'blog' ? 'CollectionPage' : 'WebPage',
+      name: title, description, url: canonicalUrl,
+    }).replaceAll('<', '\\u003c')} />
+  )}
   {structuredData.map((data) => (
-    <script type="application/ld+json" set:html={JSON.stringify(data)} />
+    <script type="application/ld+json" set:html={JSON.stringify(data).replaceAll('<', '\\u003c')} />
   ))}
   {breadcrumbList && (
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbList)} />
@@ -224,7 +242,7 @@ const breadcrumbList = segments.length > 0
 
   <Nav />
 
-  <main id="main-content" class="flex-1">
+  <main id="main-content" tabindex="-1" class="flex-1">
     <slot />
   </main>
 
@@ -260,24 +278,28 @@ const breadcrumbList = segments.length > 0
     void showVerifiedOffer();
   </script>
 
-  <!-- Cookie Consent (legal requirement. minimal, no blocking modal) -->
-  <div id="cookie-consent" class="hidden fixed bottom-6 left-6 right-6 sm:left-auto sm:right-6 sm:max-w-sm rounded-card p-5 z-40 border border-hairline" style="background: #12121A;">
-    <p class="text-small text-ghost mb-4">
-      We use cookies to improve your experience. <a href="/privacy" class="text-signal hover:underline">Privacy Policy</a>.
+  <!-- Keep the choice in the document flow on phones and short viewports. -->
+  <style>
+    @media (min-width: 768px) and (min-height: 540px) {
+      #cookie-consent { position: fixed; bottom: 0; right: 0; }
+    }
+  </style>
+  <aside id="cookie-consent" hidden aria-label="Cookie settings" class="m-3 sm:max-w-sm sm:self-end rounded-card p-4 z-40 border border-hairline bg-deep-space shadow-xl">
+    <p class="text-body-sm text-chalk mb-3">
+      Allow optional cookies to measure visits, clicks and referrals? <a href="/privacy#section-6" class="underline underline-offset-2">Privacy policy</a>
     </p>
+    <p id="cookie-choice" class="text-body-sm text-ghost mb-3" hidden></p>
     <div class="flex gap-3">
-      <button id="accept-cookies" class="btn-primary flex-1" style="height: 36px; padding: 0 14px; font-size: 13px;">Accept</button>
-      <button id="decline-cookies" class="btn-secondary flex-1" style="height: 36px; padding: 0 14px; font-size: 13px;">Decline</button>
+      <button id="accept-cookies" class="btn-secondary flex-1">Allow</button>
+      <button id="decline-cookies" class="btn-secondary flex-1">Decline</button>
     </div>
-  </div>
+  </aside>
 
   <!-- Client-side scripts: trackEvent + cookie consent. Nav + Footer have their own scripts. -->
   <script is:inline>
-    // Conversion tracking helper. Fans out to Plausible (privacy-first
-    // pageviews + custom events), PostHog (funnel + cohort + replay),
-    // gtag (Google Ads), and fbq (Meta Pixel). Each guard is independent
-    // so missing libraries don't block the others.
+    // Optional event tracking stays off until the visitor allows it.
     window.trackEvent = function(eventName, params) {
+      if (document.documentElement.dataset.analytics !== 'enabled') return;
       if (typeof window.plausible === 'function') window.plausible(eventName, { props: params });
       if (window.posthog && typeof window.posthog.capture === 'function') window.posthog.capture(eventName, params);
       if (typeof gtag === 'function') gtag('event', eventName, params);
@@ -289,21 +311,74 @@ const breadcrumbList = segments.length > 0
       });
     });
 
-    // Cookie consent
     (function() {
       const banner = document.getElementById('cookie-consent');
-      if (!banner) return;
-      if (!localStorage.getItem('cookie-consent')) {
-        setTimeout(function() { banner.classList.remove('hidden'); }, 1500);
+      const settings = document.getElementById('cookie-options');
+      const allow = document.getElementById('accept-cookies');
+      const decline = document.getElementById('decline-cookies');
+      const current = document.getElementById('cookie-choice');
+      const key = 'cookie-consent';
+      function readChoice() {
+        try {
+          if (sessionStorage.getItem(key) === 'declined') return 'declined';
+        } catch {}
+        try { return localStorage.getItem(key); } catch { return null; }
       }
-      document.getElementById('accept-cookies')?.addEventListener('click', function() {
-        localStorage.setItem('cookie-consent', 'accepted');
-        banner.classList.add('hidden');
+      let choice = readChoice();
+      const enable = () => {
+        document.documentElement.dataset.analytics = 'enabled';
+        document.dispatchEvent(new Event('kaldon:analytics-enabled'));
+      };
+      function withdraw() {
+        // Unload optional scripts, including those without a teardown API.
+        document.documentElement.dataset.analytics = 'disabled';
+        try { window.posthog?.set_config?.({ capture_pageleave: false }); } catch {}
+        location.reload();
+      }
+      function syncChoice() {
+        const saved = readChoice();
+        if (choice === 'accepted' && saved !== 'accepted') return withdraw();
+        choice = saved;
+        banner.hidden = choice === 'accepted' || choice === 'declined';
+        if (choice === 'accepted' && document.documentElement.dataset.analytics !== 'enabled') enable();
+      }
+      window.addEventListener('storage', (event) => {
+        if (event.key === key || event.key === null) syncChoice();
       });
-      document.getElementById('decline-cookies')?.addEventListener('click', function() {
-        localStorage.setItem('cookie-consent', 'declined');
-        banner.classList.add('hidden');
+      window.addEventListener('pageshow', (event) => {
+        if (event.persisted) syncChoice();
       });
+      if (choice === 'accepted') enable();
+      else if (choice !== 'declined') banner.hidden = false;
+      let fromSettings = false;
+      settings?.addEventListener('click', () => {
+        fromSettings = true;
+        current.hidden = choice !== 'accepted' && choice !== 'declined';
+        current.textContent = choice === 'accepted' ? 'Optional cookies are on.' : 'Optional cookies are off.';
+        banner.hidden = false;
+        (choice === 'accepted' ? allow : decline).focus();
+      });
+      function choose(next) {
+        const previous = choice;
+        choice = next;
+        try { sessionStorage.removeItem(key); } catch {}
+        try {
+          localStorage.setItem(key, next);
+        } catch {
+          // A full storage quota must never restore an older opt-in on reload.
+          if (next === 'declined') {
+            try { localStorage.removeItem(key); } catch {}
+            try { sessionStorage.setItem(key, next); } catch {}
+          }
+        }
+        banner.hidden = true;
+        if (next === 'accepted' && document.documentElement.dataset.analytics !== 'enabled') enable();
+        if (previous === 'accepted' && next === 'declined') return withdraw();
+        if (fromSettings) settings.focus();
+        fromSettings = false;
+      }
+      allow.addEventListener('click', () => choose('accepted'));
+      decline.addEventListener('click', () => choose('declined'));
     })();
   </script>
 </body>

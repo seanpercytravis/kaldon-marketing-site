@@ -92,7 +92,7 @@ The **Launch** phase connects to Amazon SP-API, Walmart Marketplace API, Shopify
 
 The critical difference: Kaldon does not consolidate your order data or fulfillment routing. You keep independent control of pricing, inventory placement, and customer data. Kaldon operates upstream of operations, in the research and content layer where competitive advantage is built. You can use Amazon's multi-channel dashboard for fulfillment and Kaldon for everything that happens before the first order ships.
 
-Kaldon Growth is $149 per month and replaces the research tools (Jungle Scout, Helium 10), content tools (Jasper, Copy.ai), visual tools (Canva, Midjourney), and per-launch services most sellers stack to launch a product. The typical DIY premium stack runs $18,000 to $50,000 per year. Kaldon collapses that into one platform. [Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_multi_channel_dashboard_walmart_tiktok_shopify_2026) and run unmet-demand research across Amazon, Walmart, TikTok, and Shopify in under 10 minutes.
+Kaldon collapses that into one platform. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_multi_channel_dashboard_walmart_tiktok_shopify_2026) for monthly allowances and optional costs before you decide.
 
 ## The Real Question: Do You Want to Optimize for Amazon or for Your Brand?
 

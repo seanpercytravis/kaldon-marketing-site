@@ -150,13 +150,13 @@ Multiply contribution margin by unit sales to calculate total SKU profit. Sum ac
 
 ## How [Kaldon](https://kaldon.io) Automates SKU-Level Reconciliation
 
-[Kaldon](https://kaldon.io) connects to Amazon Seller Central, Shopify, Walmart Seller Center, TikTok Shop, and ad platforms to pull sales, fees, returns, and ad spend into a single SKU-level P&L. The platform automatically allocates MCF fees to non-Amazon orders, attributes returns to originating channels, splits ad spend by campaign and ASIN, and maps late-posting fees to the correct SKU.
+Export the current fees, orders and refunds from the system of record, then calculate contribution margin for this SKU.
 
 You upload landed COGS and inbound freight once per SKU. Kaldon calculates contribution margin per unit, channel ROAS, and inventory-weighted profit in real time. No manual VLOOKUP. No monthly spreadsheet reconciliation.
 
 **Use case:** You sell the same product on Amazon, Shopify, and Walmart. You run Amazon Sponsored Products, TikTok Spark Ads, and Walmart Connect. Kaldon shows you which channel delivers the highest contribution margin after all fees, MCF costs, and advertising. You shift budget to the winning channel and stop overspending on the channel that looks profitable in Amazon's dashboard but loses money after reconciliation.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_multichannel_profit_reporting_accuracy_reconciliation_framework_2026) to connect your first channel and see true SKU-level profit in under 10 minutes.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_multichannel_profit_reporting_accuracy_reconciliation_framework_2026) for monthly allowances and optional costs before you decide.
 
 For operators building a first product or expanding an existing brand to new channels, the full product-discovery-to-launch workflow is detailed in [Find Your Winning eCommerce Product: The Unmet Demand Playbook for 2026](/blog/find-winning-ecommerce-product-unmet-demand-playbook).
 

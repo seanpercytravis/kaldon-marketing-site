@@ -129,7 +129,7 @@ Target 200+ reviews per competitor. Look for:
 **Tools:**
 
 - Helium 10 Review Insights (Amazon-only, $29/month for 1 product)
-- Kaldon Discover phase (scrapes + clusters unmet-demand phrases across Amazon, Google, Reddit, and review sites in one view)
+- Record the buyer complaint, source date and competing offers, then test whether people will pay for the proposed fix.
 - Manual: export reviews via browser extension, paste into Claude or ChatGPT with prompt "Extract top 10 unmet needs from these reviews."
 
 **Validation threshold:**
@@ -206,15 +206,15 @@ Validation is not a one-shot process. Expect to run 2–3 iterations of Tests 1�
 
 The 5-test sequence described above works, but it is manual, slow, and tool-heavy. Most sellers spend 4–8 weeks and $1,500–$3,000 running these tests across Jungle Scout, Helium 10, Canva, Google Ads, Meta Ads Manager, and manual review scraping.
 
-[Kaldon](https://kaldon.io) compresses the validation loop into 5 phases that replace the 6+ subscriptions and 3+ freelance services most eCommerce operators stack to validate and launch a product.
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
-The [Discover phase](https://kaldon.io/features) runs Tests 3 and 4 automatically: it scrapes competitor reviews, clusters unmet-demand phrases, and surfaces the exact language buyers use when a product fails to deliver. You see the problem your UVP should solve before you write a single bullet.
+Compare recent search, review and sales signals; keep the source and uncertainty beside each product hypothesis.
 
 The Build phase generates UVP-anchored product concepts and tests them against demand data. The Create phase builds landing pages, ad creative, and listing copy in one flow. The Launch phase publishes to Shopify, Amazon, or Walmart. The Grow phase tracks conversion, CAC, and LTV so you know whether to reorder inventory.
 
-One platform. One login. $149/month. No freelancer coordination. No tool-stack Frankenstein.
+One platform. No freelancer coordination. No tool-stack Frankenstein.
 
-If you are running validation tests manually right now, [try Kaldon free for 14 days](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_validate_product_uvp_before_buying_inventory) and see how much faster you move when research, content, and creative are automated.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_validate_product_uvp_before_buying_inventory) for monthly allowances and optional costs before you decide.
 
 ## The validation checklist (copy this)
 
@@ -249,7 +249,7 @@ Validation does not guarantee success, but it eliminates the most common failure
 
 **How much does pre-launch validation cost?**
 
-$500–$1,500 total if you run all 5 tests manually. Breakdown: $50–$200 for landing page, $300–$500 for paid traffic, $0–$300 for review scraping tools (or free if manual), $0 for would-you-click-buy test, $0–$500 for preorder platform fees (Shopify, Gumroad, or Kickstarter). If you use Kaldon, the entire validation stack is included in the $149/month Growth plan.
+$500–$1,500 total if you run all 5 tests manually. Breakdown: $50–$200 for landing page, $300–$500 for paid traffic, $0–$300 for review scraping tools (or free if manual), $0 for would-you-click-buy test, $0–$500 for preorder platform fees (Shopify, Gumroad, or Kickstarter). See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 **Can I validate a product idea without paying for ads?**
 
@@ -271,7 +271,7 @@ If strangers will prepay before the product exists, your UVP is strong. If they 
 
 Validation is the highest-leverage work you can do before manufacturing. It costs under $1,500 and eliminates 80% of launch risk.
 
-If you are ready to validate your next product idea, [start your free Kaldon trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_validate_product_uvp_before_buying_inventory) and run the Discover phase on your category. You will see unmet demand, competitor gaps, and buyer language in one view. Then use the Build phase to generate UVP concepts and test them against demand signals before you write a single line of copy.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_validate_product_uvp_before_buying_inventory) for monthly allowances and optional costs before you decide.
 
 For the full product-launch playbook, read our guide on [how to find a winning eCommerce product using unmet demand](/blog/find-winning-ecommerce-product-unmet-demand-playbook).
 
@@ -279,7 +279,7 @@ For the full product-launch playbook, read our guide on [how to find a winning e
 
 ### How much does pre-launch validation cost?
 
-$500–$1,500 total if you run all 5 tests manually. Breakdown: $50–$200 for landing page, $300–$500 for paid traffic, $0–$300 for review scraping tools (or free if manual), $0 for would-you-click-buy test, $0–$500 for preorder platform fees. If you use Kaldon, the entire validation stack is included in the $149/month Growth plan.
+$500–$1,500 total if you run all 5 tests manually. Breakdown: $50–$200 for landing page, $300–$500 for paid traffic, $0–$300 for review scraping tools (or free if manual), $0 for would-you-click-buy test, $0–$500 for preorder platform fees. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ### Can I validate a product idea without paying for ads?
 

@@ -104,7 +104,7 @@ The most valuable insight in the TikTok Shop vs Amazon debate is not which chann
 
 Buyers discover products on TikTok Shop, then complete the transaction on Amazon. This happens for three reasons. First, Amazon's saved payment methods and one-click checkout reduce friction at the decision moment. Second, Amazon's return policy is more trusted than TikTok Shop's. Third, Amazon's shipping speed and reliability are predictable. A product that goes viral on TikTok Shop will often see a 30% to 50% lift in Amazon search volume within 7 to 14 days. If you are not tracking that spillover, you are missing attribution.
 
-TikTok Shop's new off-site measurement tools track sales that happen on Shopify and DTC sites after a TikTok Shop touchpoint, but as of August 2026, the tool does not track Amazon or Walmart spillover. That means attribution is manual. You need to monitor Amazon search trends, branded search volume, and review velocity to detect when TikTok Shop activity is driving Amazon demand. Kaldon's cross-channel intelligence layer automates that tracking. The platform monitors TikTok engagement, Amazon search trends, and Walmart listing performance in one view, so you can see when discovery on one channel is creating intent on another.
+Check the current listing fields and verified product attributes, then review the draft against platform rules before publishing.
 
 If you launch TikTok Shop first and see strong engagement but weak conversion, check Amazon search data. If branded search volume is climbing on Amazon, your TikTok Shop creative is working but buyers are completing the purchase on Amazon. In that scenario, the correct move is to launch Amazon immediately and capture the demand TikTok Shop created. If you wait, a competitor will rank for your branded keyword and steal the spillover traffic.
 
@@ -132,9 +132,9 @@ Use this path if your product has proven demand on Amazon (5,000+ monthly search
 
 **Path 3: Simultaneous Launch with Attribution Tracking**
 
-Use this path if your product has both strong visual storytelling potential AND existing Amazon search demand. Launch both channels in the same week and track cross-channel attribution manually or with Kaldon. Budget $8,000 to $12,000 for month-one combined spend. Use TikTok Shop for discovery and Amazon for conversion. Monitor which channel drives CAC below $20 and double down on that channel in month two. This path requires the most operational capacity but generates the fastest validation.
+Inspect each image and its source file, then check the marketplace's current disclosure rules before upload.
 
-If you are unsure which path fits your product, use Kaldon's Discover phase to analyze search trends, engagement velocity, and keyword-to-video alignment before you commit capital. The platform will tell you whether demand exists or needs to be created, and that signal determines launch sequence. Start your analysis at [Kaldon's signup page](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_vs_amazon_new_sellers_2026_launch_decision_framework).
+If you are unsure which path fits your product, use Kaldon's Discover phase to analyze search trends, engagement velocity, and keyword-to-video alignment before you commit capital. The platform will tell you whether demand exists or needs to be created, and that signal determines launch sequence. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_vs_amazon_new_sellers_2026_launch_decision_framework) for monthly allowances and optional costs before you decide.
 
 For sellers comparing TikTok Shop to other marketplaces, see Kaldon's breakdown of [Walmart vs Amazon for new sellers](/blog/walmart-vs-amazon-new-sellers-2026). The same decision framework applies: launch where demand lives, not where the marketing materials are loudest.
 

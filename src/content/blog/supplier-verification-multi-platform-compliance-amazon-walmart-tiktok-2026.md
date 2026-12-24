@@ -261,7 +261,7 @@ Supplier verification should begin during product research, not after you place 
 - Verify that all required documents are valid and uploaded.
 - If any document is missing or expired, pause the launch until documents are obtained.
 
-Kaldon automates this process by integrating supplier verification into the 5-phase product launch pipeline (Discover, Build, Create, Launch, Grow). During the Build phase, Kaldon flags platform-specific compliance requirements and tracks document expiry dates, so you know exactly which certificates you need before you place a production order. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_supplier_verification_multi_platform_compliance_amazon_walmart_tiktok_2026) to see how supplier verification fits into your product launch checklist.
+Kaldon automates this process by integrating supplier verification into the 5-phase product launch pipeline (Discover, Build, Create, Launch, Grow). During the Build phase, Kaldon flags platform-specific compliance requirements and tracks document expiry dates, so you know exactly which certificates you need before you place a production order. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_supplier_verification_multi_platform_compliance_amazon_walmart_tiktok_2026) for monthly allowances and optional costs before you decide.
 
 ## FAQ
 

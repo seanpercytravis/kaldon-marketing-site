@@ -102,7 +102,7 @@ Amazon has not published a grace period or warning-first policy for this rule. T
 
 Seller reports from the first week after rollout show suppression is real. Several brands in apparel and beauty categories saw listings go dark within 48 hours of Amazon's policy email, with images removed and SKUs moved to "under review" status. In most cases, re-uploading properly tagged images restored the listing within 24 hours, but the temporary suppression caused thousands in lost revenue.
 
-The larger risk is invisible. Amazon's algorithm increasingly correlates image quality and authenticity signals with search ranking and Buy Box eligibility. Listings perceived as using low-quality AI imagery (even if technically compliant) show measurably lower conversion rates, which triggers ranking penalties over time. Kaldon's Launch phase monitors image-related conversion drops and alerts brands when AI asset changes correlate with performance loss.
+Inspect each image and its source file, then check the marketplace's current disclosure rules before upload.
 
 Compliance is table stakes. Brands that treat this as a one-time audit and then continue using unlabeled AI models risk ongoing suppression and slow erosion of organic rank.
 
@@ -118,7 +118,7 @@ Amazon's policy creates a discoverable competitive moat. Categories with high AI
 - Listings with high impressions but low add-to-cart rates (buyers notice fake imagery)
 - Review comments mentioning "fake photos" or "product looks different in person"
 
-Kaldon's Discover phase scrapes Amazon image metadata at scale and flags categories where the majority of top-ranked listings use AI lifestyle photos without the required synthetic performer tag. This data is cross-referenced with unmet demand keywords (high search volume, low product availability) to surface launch opportunities where authentic product photography creates immediate trust differentiation.
+Record which assets are generated, who reviewed them, and which disclosure was applied to each listing.
 
 For example, a women's activewear subcategory analyzed in late July 2026 showed 68% of top 20 listings using AI-generated models in secondary images, with only 12% properly tagged. Search volume for "real customer photos" and "actual product fit" in that niche increased 140% month-over-month. Brands launching with real model photography and authentic customer imagery captured 22% higher conversion rates in the first 30 days versus AI-heavy competitors.
 
@@ -151,35 +151,13 @@ For brands selling across Amazon, Shopify, and Walmart, the safest workflow is:
 
 [AI search engines like Rufus](/blog/amazon-rufus-ai-search-listing-optimization-2026) and [cross-platform AI discovery tools](/blog/ai-search-listing-optimization-amazon-walmart-tiktok-2026) increasingly reward listings with authentic imagery and proper disclosure, making compliance a ranking factor as much as a legal requirement.
 
-## Kaldon's AI Compliance + Competitive Discovery Workflow
+## Review generated images before publication
 
-Kaldon automates the three-step compliance loop that manual sellers miss: detect, tag, and monitor.
+**1. Identify the asset.** Keep the original file, generation record and any editing history. Decide whether it depicts a real product, a concept or a synthetic person. Do not infer how a competitor made an image from appearance alone.
 
-**1. Detect AI-generated people in uploaded assets**
+**2. Check the current rule.** Read the marketplace's current image and disclosure policy for the product category. Record the required label or metadata, who applied it and when it was checked. A generated concept image does not replace accurate photography of the product sold.
 
-Kaldon's computer vision pipeline scans every image uploaded to the Create phase and flags photorealistic AI-generated humans. The detection model is trained on common generative AI artifacts (anatomical errors, lighting inconsistencies, cloned faces) and cross-references image metadata for tool signatures (Midjourney, Stable Diffusion, DALL-E).
-
-When an AI person is detected, the system prompts the user to confirm the image type and whether the person was AI-generated or a real photo. This creates a compliance audit trail for every SKU.
-
-**2. Tag assets with platform-required metadata**
-
-Once confirmed, Kaldon writes the required tags:
-
-- **Amazon:** `contains-synthetic-performer` in XMP dc:subject
-- **EU AI Act:** machine-readable deepfake label per Article 50
-- **TikTok / Google:** AI-Assisted badge metadata
-
-Assets are exported with the correct metadata for each target platform, eliminating manual tagging and the risk of uploading unlabeled images.
-
-**3. Monitor for non-compliant competitors and conversion impact**
-
-Kaldon's Discover phase scrapes competitor listings in your target categories and flags images that appear to contain AI-generated people but lack the required metadata. This data is surfaced as a competitive opportunity report: categories where you can launch with compliant, authentic imagery and capture demand from shoppers filtering for trust signals.
-
-The Launch phase monitors your own listings post-publication and alerts you if conversion rates drop after uploading AI-assisted images, even when properly tagged. This catches the invisible penalty: compliant but low-quality AI imagery that buyers reject.
-
-Brands using Kaldon's full 5-phase workflow report 30% faster time-to-compliance versus manual metadata tagging, and 18% higher conversion rates in categories where competitors are non-compliant.
-
-Start a free trial at [app.kaldon.io/signup](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_ai_generated_image_labeling_policy_compliance_2026) to audit your catalog and discover compliance-gap opportunities in your niche.
+**3. Monitor your own listing.** After publishing, inspect listing status and buyer feedback in the seller account. If an image is rejected or a claim is questioned, use the platform's notice and source policy to correct it. Keep the review decision with the SKU so a later edit can be checked again.
 
 ## What Happens Next: Enforcement Expansion and EU Convergence
 
@@ -197,7 +175,7 @@ The EU AI Act's Article 50 deepfake labeling requirement took effect August 1, 2
 
 Amazon's July 2026 rollout includes backend metadata tagging but limited consumer-facing indicators. As the rule matures, Amazon will likely make AI disclosure badges visible on all listings, similar to "Climate Pledge Friendly" or "Small Business" tags. This turns compliance into a trust signal and non-compliance into a visible red flag.
 
-Brands that build compliance into their asset pipeline now will avoid the scramble when enforcement tightens. Kaldon's roadmap includes real-time policy monitoring and automatic re-tagging when platform rules change, future-proofing your catalog against regulatory drift.
+Keep an inventory of generated assets, their source files and disclosure decisions. Recheck the current marketplace policy before publishing or updating an image; do not rely on automatic re-tagging.
 
 ## FAQ: Amazon AI-Generated Image Labeling Policy
 
@@ -219,7 +197,7 @@ Amazon KDP has a separate AI content disclosure policy requiring authors to decl
 
 **How do I find competitors using unlabeled AI people so I can launch in their category with compliant imagery?**
 
-Use Kaldon's Discover phase to scrape Amazon image metadata at scale. The platform flags categories where top-ranked listings use AI lifestyle photos without the required synthetic performer tag, cross-referenced with unmet demand keywords and low buyer trust signals (high bounce rate, review complaints about fake photos). You can also manually audit competitor listings by downloading their images and checking metadata in ExifTool or Adobe Bridge. Look for anatomical errors, inconsistent lighting, and repeated AI model faces as visual tells. Launch with real model photography and authentic customer imagery to capture the trust premium.
+Record which assets are generated, who reviewed them, and which disclosure was applied to each listing.
 
 ## Frequently asked questions
 
@@ -237,5 +215,6 @@ Yes, AI Creative Studio images are allowed in secondary slots. If the generated 
 
 ### How do I find competitors using unlabeled AI people so I can launch in their category with compliant imagery?
 
-Use Kaldon's Discover phase to scrape Amazon image metadata at scale and flag categories where top listings use AI photos without required tags. Manually, audit competitor images for anatomical errors, inconsistent lighting, and repeated AI faces, then launch with real photography to capture the trust premium.
+Recheck the platform policy when an image changes; keep the original and the review decision together.
 
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_ai_generated_image_labeling_policy_compliance_2026) for monthly allowances and optional costs before you decide.

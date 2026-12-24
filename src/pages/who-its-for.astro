@@ -3,151 +3,46 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/ui/PageHero.astro';
 import Button from '../components/ui/Button.astro';
 import { appUrl } from '../lib/urls';
-
-const segments = [
-  {
-    num: '01',
-    kicker: 'New Sellers',
-    title: 'The aspiring builder',
-    tagline: "I want to create a product but don't know what the market actually wants.",
-    body: "Weeks of research, 47 open browser tabs, and spreadsheets comparing niches, and you still don't know if your idea is a real gap or a saturated category with better-funded competitors. Kaldon reads billions of signals, finds the unmet demand, validates the UVP, and walks you from concept to shipped product.",
-    href: '/use-cases/new-sellers',
-  },
-  {
-    num: '02',
-    kicker: 'Existing Brands',
-    title: 'The operator',
-    tagline: "I need to vet what I'm already selling, optimize it, and ship what's next.",
-    body: "You're making sales but know there's room in three directions. Kaldon's three modes cover all of them: VET your current catalog to find pricing, review, and creative wins; DISCOVER adjacent unmet demand your brand can own; EXPAND across Walmart, DTC, TikTok, Etsy, and every major channel with on-brand launch assets.",
-    href: '/use-cases/existing-brands',
-  },
-  {
-    num: '03',
-    kicker: 'Agencies',
-    title: 'The scaling operator',
-    tagline: "I need to launch new products for clients without burning my team out.",
-    body: "Every client launch is 40+ hours of research, branding, content, and deployment. Kaldon compresses that into one afternoon per client: unmet-demand discovery, validated UVP, verified supplier, brand identity, launch content, live store. Move from 2 launches/mo to 10 without hiring.",
-    href: '/use-cases/agencies',
-  },
+const people = [
+  { type: 'New seller', title: 'You need a first product worth testing.', problem: 'Every search shows products that already exist. You need a buyer problem, a practical fix, and a small test before an inventory order.', path: 'Start with a report, check reviews and prices, then ask for a sample with clear pass or fail criteria.', href: '/use-cases/new-sellers' },
+  { type: 'Growing brand', title: 'You need to choose the next product carefully.', problem: 'Your customers know what they wish your current product did better. That feedback can guide the next version or a related product.', path: 'Compare customer complaints with the market, keep your brand consistent, and measure the new product against actual orders and returns.', href: '/use-cases/existing-brands' },
+  { type: 'Agency', title: 'You need a reviewable plan for each client.', problem: 'A team can draft quickly but still lose the reason behind a product choice as work passes between research, design, and launch.', path: 'Keep the product brief, sources, sample tests, assets, approvals, and launch checks together for client review.', href: '/use-cases/agencies' },
 ];
 ---
-
 <BaseLayout
-  title="Who Kaldon Is For. From First-Time Sellers to Scaling Agencies"
-  description="Whether you're launching your first product, expanding beyond Amazon, or running an agency, Kaldon fits your stage. See the three seller profiles we're built for."
+  title="Who Kaldon Is For. Sellers, Brands, and Agencies"
+  description="See how new sellers, growing brands, and agencies use Kaldon to research a buyer problem, test a product, review assets, and measure sales."
+  structuredData={[{ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Kaldon', applicationCategory: 'BusinessApplication', operatingSystem: 'Web', audience: { '@type': 'Audience', audienceType: 'Ecommerce sellers and agencies' } }]}
 >
-  <PageHero
-    kicker="Who It's For"
-    headline="Three profiles. One creation pipeline."
-    subhead="Whether you're building your first product from scratch, adding new products to an existing brand, or shipping new products for clients. Kaldon adapts to the stage you're at."
-  />
-
+  <PageHero kicker="Who it's for" headline="Where are you starting?" subhead="Find your first product, expand a line you already sell or show a client which idea is worth testing." />
   <section class="section-spacing" style="background: var(--void);">
     <div class="container-custom max-w-5xl">
       <div class="grid gap-4">
-        {segments.map((s) => (
-          <a href={s.href} class="segment-card">
-            <div class="segment-left">
-              <span class="segment-num">{s.num}</span>
-              <span class="segment-kicker">{s.kicker}</span>
-            </div>
-            <div class="segment-right">
-              <h2 class="segment-title">{s.title}</h2>
-              <p class="segment-tagline">"{s.tagline}"</p>
-              <p class="segment-body">{s.body}</p>
-              <span class="link-arrow mt-5">
-                See the full playbook
-                <span class="arrow" aria-hidden="true">→</span>
-              </span>
-            </div>
-          </a>
+        {people.map((person) => (
+          <article class="person-card">
+            <div><span class="kicker">{person.type}</span><h2 class="font-display mt-3" style="color: var(--chalk); font-size: clamp(26px, 3vw, 34px); line-height: 1.2; font-weight: 500;">{person.title}</h2></div>
+            <div><h3 class="person-label">The problem</h3><p>{person.problem}</p><h3 class="person-label mt-5">Your path</h3><p>{person.path}</p><a href={person.href} class="person-link">See this use case <span aria-hidden="true">→</span></a></div>
+          </article>
         ))}
       </div>
     </div>
   </section>
-
-  <section class="section-spacing-lg relative overflow-hidden" style="background: var(--void);">
-    <div
-      class="absolute inset-0 pointer-events-none"
-      style="background-image: radial-gradient(circle, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 24px 24px; -webkit-mask-image: radial-gradient(ellipse at center, black 0%, transparent 75%); mask-image: radial-gradient(ellipse at center, black 0%, transparent 75%);"
-      aria-hidden="true"
-    ></div>
-    <div class="container-custom relative z-10 text-center max-w-prose mx-auto">
-      <h2 class="font-display" style="font-weight: 500; font-size: clamp(32px, 4.5vw, 48px); line-height: 1.08; letter-spacing: -0.022em; color: var(--chalk);">
-        See the current Scale offer and what is included each month.
-      </h2>
-      <p class="mt-5 text-body-lg" style="color: var(--ghost);">
-        Scale LOCK IN includes 2 full analyses and 2 discovery scan attempts each paid month. Review the terms before you commit.
-      </p>
-      <div class="mt-8">
-        <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'who_its_for_cta', { extra: { coupon: 'LOCK IN' } })} data-event="who_final_cta">
-          See Scale offer
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
-          </svg>
-        </Button>
+  <section class="section-spacing" style="background: var(--void);">
+    <div class="container-custom max-w-3xl text-center">
+      <h2 class="font-display" style="font-size: clamp(28px, 4vw, 40px); color: var(--chalk);">Start with a report you can inspect.</h2>
+      <p class="mt-4 text-body-lg" style="color: var(--ghost);">See the public example, then review the current subscription price, monthly use, renewal terms, and optional costs. The example is not a verified sales result.</p>
+      <div class="mt-7 flex flex-col sm:flex-row justify-center gap-3 sm:items-center">
+        <Button variant="primary" size="large" href={appUrl('/discover/example-report', 'who_its_for_example')} data-event="who_example_click">Inspect sample report <span aria-hidden="true">↗</span></Button>
+        <a href="/pricing" data-offer-href={appUrl('/pricing', 'who_its_for_cta', { extra: { coupon: 'LOCK IN' } })} data-event="who_final_cta" class="person-link">See current offer <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>
 </BaseLayout>
-
 <style>
-  .segment-card {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 24px;
-    padding: 32px;
-    background: var(--deep-space);
-    border: 1px solid var(--hairline);
-    border-radius: 12px;
-    transition: border-color 160ms var(--ease-out-quad);
-  }
-  .segment-card:hover { border-color: var(--hairline-active); }
-  .segment-card:hover .arrow { transform: translateX(3px); }
-
-  @media (min-width: 768px) {
-    .segment-card { grid-template-columns: 180px 1fr; gap: 40px; }
-  }
-
-  .segment-left { display: flex; flex-direction: column; gap: 6px; }
-  .segment-num {
-    font-family: var(--font-mono);
-    font-size: 48px;
-    font-weight: 400;
-    line-height: 1;
-    color: var(--gold);
-    letter-spacing: -0.04em;
-  }
-  .segment-kicker {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--ghost);
-    font-weight: 500;
-  }
-
-  .segment-title {
-    font-family: var(--font-display);
-    font-weight: 600;
-    font-size: 22px;
-    color: var(--chalk);
-    letter-spacing: -0.015em;
-  }
-  .segment-tagline {
-    margin-top: 8px;
-    font-family: var(--font-display);
-    font-style: italic;
-    font-weight: 500;
-    font-size: 16px;
-    color: var(--signal);
-    letter-spacing: -0.01em;
-  }
-  .segment-body {
-    margin-top: 14px;
-    font-size: 14.5px;
-    line-height: 1.65;
-    color: var(--ghost);
-    letter-spacing: -0.005em;
-  }
+  .person-card { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(20px, 5vw, 56px); padding: clamp(24px, 4vw, 42px); border: 1px solid var(--hairline); border-radius: 12px; background: var(--deep-space); }
+  .person-card p { color: var(--ghost); line-height: 1.6; }
+  .person-label { color: var(--chalk); font-size: 14px; font-weight: 600; margin-bottom: 8px; }
+  .person-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 18px; color: var(--chalk); text-decoration: underline; text-underline-offset: 4px; }
+  .person-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+  @media (max-width: 767px) { .person-card { grid-template-columns: 1fr; } }
 </style>

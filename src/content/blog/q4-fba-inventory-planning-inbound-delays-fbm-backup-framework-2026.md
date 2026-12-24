@@ -138,19 +138,19 @@ Do not use FBM when:
 - You cannot meet Amazon's handling-time or tracking requirements. Late shipments and tracking defects will cost you buy box eligibility and account health.
 - The product requires specialized prep, fragile handling, or multi-item kitting that you cannot execute reliably in-house.
 
-Calculate the break-even conversion drop for each SKU. If FBA costs $3.50 per unit and FBM costs $2.00 per unit, you save $1.50 per unit. If your margin is $8.00 per unit, you can afford a 15.8% order-rate drop ($1.50 ÷ ($8.00 + $1.50)) before FBM becomes less profitable than FBA. If actual FBA-to-FBM conversion drop is lower than the break-even, FBM is the better allocation.
+Calculate the break-even conversion drop for each SKU. If your margin is $8.00 per unit, you can afford a 15.8% order-rate drop ($1.50 ÷ ($8.00 + $1.50)) before FBM becomes less profitable than FBA. If actual FBA-to-FBM conversion drop is lower than the break-even, FBM is the better allocation.
 
 For SKUs where you are uncertain whether FBA or FBM is optimal, split inventory: place a base stock level in FBA to test Prime conversion, route overflow to FBM, and compare sales velocity and profitability over 2–4 weeks. Use observed data to inform the allocation for the next replenishment cycle.
 
 ## How Kaldon Turns This Framework Into an Operating System
 
-Kaldon is an AI-powered eCommerce intelligence platform that productizes the 5-phase process used to launch 150+ brands: Discover, Build, Create, Launch, Grow. The Grow phase includes demand forecasting, SKU-level profitability analysis, and multi-channel inventory allocation.
+The Grow phase includes demand forecasting, SKU-level profitability analysis, and multi-channel inventory allocation. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 Kaldon calculates post-fee contribution margin by SKU, flags products that cross into unprofitable under peak fees, models event lift scenarios (low/base/high), and recommends FBA versus backup-channel allocation based on velocity, margin, and cash-flow constraints. Instead of building this framework in a spreadsheet each quarter, you get an exception list: which SKUs to buy, how many units, where to place them, and when to reorder.
 
-The platform replaces the 6+ premium subscriptions and 3+ freelance services most sellers stack (research, content, visuals, social, store, and per-launch services like photography and listing agencies). A premium DIY stack runs $18,000 to $50,000+ per year. Kaldon Growth is $149/mo and covers the entire pipeline. Core differentiator: Kaldon discovers unmet demand the market is paying for but nobody is shipping yet, versus research tools that help you clone existing bestsellers. See [how to find a winning eCommerce product using the unmet demand playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook).
+The platform replaces the 6+ premium subscriptions and 3+ freelance services most sellers stack (research, content, visuals, social, store, and per-launch services like photography and listing agencies). A premium DIY stack runs $18,000 to $50,000+ per year. Core differentiator: Kaldon discovers unmet demand the market is paying for but nobody is shipping yet, versus research tools that help you clone existing bestsellers. See [how to find a winning eCommerce product using the unmet demand playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook). See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_q4_fba_inventory_planning_inbound_delays_fbm_backup_framework_2026) and turn Q4 inventory planning into a repeatable operating system instead of a quarterly scramble.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_q4_fba_inventory_planning_inbound_delays_fbm_backup_framework_2026) for monthly allowances and optional costs before you decide.
 
 ## What to Do Right Now
 

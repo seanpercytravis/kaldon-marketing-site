@@ -46,7 +46,7 @@ Peak-season fees apply **October 15 through January 14**. If 40% of your annual 
 
 MCF also applies a **3.5% fuel and logistics surcharge** as of October 2026. On a **$7.19** MCF fee, that adds **$0.25**. Over 10,000 units, the surcharge totals **$2,500**. Most 3PLs pass through carrier fuel surcharges (typically **10% to 15%** of postage), but the blended effective rate depends on your carrier mix and negotiated discounts.
 
-The six-month **15–25% MCF Preferred Pricing discount** offsets these costs during the promotional window. If your average MCF fee is **$6.50** and the discount is **20%**, you save **$1.30 per unit** for six months. On 5,000 units, that is **$6,500** in savings. After month six, the discount expires. Your year-two cost model should assume full MCF rates, full peak fees, and full storage charges.
+The six-month **15–25% MCF Preferred Pricing discount** offsets these costs during the promotional window. After month six, the discount expires. Your year-two cost model should assume full MCF rates, full peak fees, and full storage charges. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Channel-specific constraints: Walmart, TikTok, Shopify, eBay
 
@@ -147,7 +147,7 @@ Use this formula:
 
 Run the calculation for 12 months at full rates (no MCF discount). If MCF is **15% cheaper** post-discount, it is a strong candidate. If the difference is under **10%**, the operational flexibility and branding control of a 3PL may justify the cost. If MCF is **20%+ cheaper** and you can accept the packaging and inventory constraints, migrate.
 
-For brands expanding beyond Amazon, [Kaldon](https://kaldon.io) helps you model fulfillment costs during product research, so you know whether MCF or a 3PL fits your target margin before you commit capital. You can see how Kaldon integrates cost modeling across research, content, and launch in the [5-phase unmet-demand playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook). [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_mcf_vs_3pl_post_discount_true_cost_calculator_2026) to build your scenario-based cost model in minutes, not days.
+For brands expanding beyond Amazon, [Kaldon](https://kaldon.io) helps you model fulfillment costs during product research, so you know whether MCF or a 3PL fits your target margin before you commit capital. You can see how Kaldon integrates cost modeling across research, content, and launch in the [5-phase unmet-demand playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook). [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_mcf_vs_3pl_post_discount_true_cost_calculator_2026) for monthly allowances and optional costs before you decide.
 
 ## Conclusion: MCF is a logistics layer, not a strategy
 

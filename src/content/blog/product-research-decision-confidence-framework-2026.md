@@ -208,7 +208,7 @@ Here is the checklist. If you cannot produce all eight items, your research is n
 
 If you have all eight, you are done. If you are missing even one, you are still guessing.
 
-[Kaldon](https://kaldon.io) automates most of this checklist in the Discover and Build phases. The platform surfaces unmet demand with traceable review sources, calculates fully-loaded unit economics including tariffs and ad costs, and generates a go/no-go scorecard based on margin thresholds and competitive intensity. You still make the final call, but you make it with structured inputs instead of spreadsheets and intuition. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_research_decision_confidence_framework_2026) to see how the Decision Confidence Framework works in practice.
+[Kaldon](https://kaldon.io) automates most of this checklist in the Discover and Build phases. The platform surfaces unmet demand with traceable review sources, calculates fully-loaded unit economics including tariffs and ad costs, and generates a go/no-go scorecard based on margin thresholds and competitive intensity. You still make the final call, but you make it with structured inputs instead of spreadsheets and intuition. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_research_decision_confidence_framework_2026) for monthly allowances and optional costs before you decide.
 
 ## How AI-Powered Tools Change 'Research Is Done' in 2026
 
@@ -262,9 +262,9 @@ Most sellers never finish research because they treat it as data collection inst
 
 Your research is done when you can show another operator your work and they can make the same call you did. That requires documentation: gap explanation, demand proof, fully-loaded cost sheet, HTS code, compliance checklist, competitor scorecard, kill criteria, and test results. If you have all eight, you are done. If you are missing one, you are still in discovery.
 
-[Kaldon](https://kaldon.io) turns the Decision Confidence Framework into a repeatable workflow. The platform surfaces unmet demand with traceable sources, calculates fully-loaded unit economics including hidden costs, and generates go/no-go scorecards based on margin and competition thresholds. It does not make the decision for you. It structures the inputs so you can make the decision confidently. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_research_decision_confidence_framework_2026) and see how the framework works in the Discover and Build phases.
+[Kaldon](https://kaldon.io) turns the Decision Confidence Framework into a repeatable workflow. The platform surfaces unmet demand with traceable sources, calculates fully-loaded unit economics including hidden costs, and generates go/no-go scorecards based on margin and competition thresholds. It does not make the decision for you. It structures the inputs so you can make the decision confidently. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_research_decision_confidence_framework_2026) for monthly allowances and optional costs before you decide.
 
-For a complete overview of the 5-phase launch process that Kaldon productizes, see [Find Winning eCommerce Products: The Unmet Demand Playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook).
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Frequently asked questions
 

@@ -42,7 +42,7 @@ Storage becomes materially more expensive in Q4. Standard-size inventory costs $
 
 Return processing is a separate charge. Amazon does not publish a single return-processing rate because it depends on the product category, size tier, and whether the return is routed back to your address or liquidated. For planning purposes, assume $2-$5 per return for small-standard products and $5-$10 for large-standard products. If your return rate is 8-12%, this adds $0.16-$1.20 to your effective per-unit cost.
 
-Dimensional weight penalties apply when the package size is disproportionately large relative to actual weight. Amazon calculates dimensional weight as (length × width × height) / 139 for standard shipping. If dimensional weight exceeds actual weight, Amazon charges the higher figure. This is why packaging optimization through programs like Ships in Product Packaging can save $0.04-$1.32 per unit: reducing box size lowers dimensional weight and avoids the penalty.
+Dimensional weight penalties apply when the package size is disproportionately large relative to actual weight. Amazon calculates dimensional weight as (length × width × height) / 139 for standard shipping. If dimensional weight exceeds actual weight, Amazon charges the higher figure.
 
 ## How MCF Rates Scale by Order Size and Why Single-Item Orders Are Expensive
 
@@ -190,7 +190,7 @@ Strategic separation with a neutral 3PL costs 5-15% more per unit in most cases,
 
 The real question is not whether MCF is cheaper. The real question is whether the 5-15% cost difference is worth the strategic flexibility of keeping your fulfillment stack independent from the marketplace that controls 40% of U.S. eCommerce search traffic.
 
-If you are modeling contribution margin across Amazon, Shopify, Walmart, and TikTok Shop and need a calculator that includes actual fulfillment costs, storage, returns, and marketplace fees, [start a free Kaldon trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_multi_channel_fulfillment_true_cost_post_discount_calculator_2026) and run the numbers before you commit inventory. The Discover and Build phases show you exactly which channels and fulfillment strategies protect margin at your price point and order volume.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_multi_channel_fulfillment_true_cost_post_discount_calculator_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

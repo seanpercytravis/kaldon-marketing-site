@@ -26,7 +26,7 @@ Old approach: cram 15 keywords into the title, hope A9 indexes them all.
 
 New approach: title answers identity ("what is this?"), Item Highlights answer comparison ("why this one?"), bullets answer buyer questions ("will it work for my use case?").
 
-This article walks through the framework 150+ brands used to transition catalogs before the July deadline without losing rank, plus the measurement layer that shows whether your title works for both classic A9 and AI-overview surfaces.
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## The Three-Layer Keyword Distribution Framework
 
@@ -343,7 +343,7 @@ Recommended approach:
 
 If you sell across multiple channels, this same title-optimization discipline applies to [Walmart, TikTok Shop, and Shopify](/blog/amazon-tiktok-walmart-listing-optimization-prioritization-framework). Each platform has different character limits and discovery algorithms, but the core framework (identity in the title, comparison in structured fields, answers in bullets) works everywhere.
 
-Brands using [Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_title_limits_item_highlights_optimization_framework_2026) to manage multi-channel catalogs report 40% faster listing updates and higher keyword coverage because the platform auto-generates compliant titles, Highlights, and bullets from a single product brief, then adapts formatting for each marketplace.
+Brands using [Kaldon](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_title_limits_item_highlights_optimization_framework_2026) to manage multi-channel catalogs report 40% faster listing updates and higher keyword coverage because the platform auto-generates compliant titles, Highlights, and bullets from a single product brief, then adapts formatting for each marketplace.
 
 ## Next Steps: Update Your Top SKUs Before July 27
 
@@ -355,7 +355,7 @@ Track both traditional rank (Helium 10, Jungle Scout) and AI-overview visibility
 
 If you are launching a new product in 2026 or expanding to DTC, TikTok, or Walmart, use the same three-layer framework from day one. Build listings that work for classic search and AI assistants simultaneously, so you do not have to rewrite everything when the next platform update hits.
 
-Most sellers stack 6+ tools to research, write, and optimize listings (Jungle Scout, Helium 10, ChatGPT, Canva, manual spreadsheets). That stack costs $18,000 to $50,000 per year and still requires hours of manual work per SKU. [Kaldon Growth](https://kaldon.io/pricing) ($149/month) replaces the full stack with a unified 5-phase platform that discovers unmet demand, generates compliant listings, and measures performance across Amazon, Walmart, TikTok, and Shopify in one workflow. Try it free for 14 days at [app.kaldon.io/signup](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_title_limits_item_highlights_optimization_framework_2026).
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_title_limits_item_highlights_optimization_framework_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

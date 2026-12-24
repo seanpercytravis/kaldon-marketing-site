@@ -368,7 +368,7 @@ Most brands end up on two or three channels within 12-18 months, but starting wi
 
 ## How Kaldon Models Contribution Margin Across Channels
 
-[Kaldon](https://kaldon.io) is an AI-powered eCommerce intelligence platform that replaces the 6+ premium subscriptions and 3+ freelance services most sellers stack to launch a product. The Build phase models contribution margin across TikTok Shop, Amazon FBA, and Walmart WFS during product research so you can see profit per order by channel before you commit inventory.
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
 Kaldon's Build phase pulls in:
 
@@ -387,7 +387,7 @@ It outputs:
 
 This lets you compare TikTok Shop vs Amazon vs Walmart on real P&L impact during the Discover phase, not just after you have launched and burned cash.
 
-[Start modeling contribution margin across channels on Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_amazon_walmart_contribution_margin_calculator_framework_2026). Kaldon Growth is $149/month and covers the whole 5-phase pipeline from product research to launch.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_amazon_walmart_contribution_margin_calculator_framework_2026) for monthly allowances and optional costs before you decide.
 
 ## FAQ
 

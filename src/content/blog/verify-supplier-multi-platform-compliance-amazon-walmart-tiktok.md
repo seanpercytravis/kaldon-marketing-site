@@ -94,7 +94,7 @@ For livestream compliance, order sample products and evaluate packaging, labelin
 
 Kaldon's Discover phase identifies unmet demand the market is paying for but nobody is shipping yet, giving you products with built-in margin and differentiation. The Build phase includes supplier vetting workflows that flag compliance gaps before you commit inventory. Kaldon does not replace human judgment, but it surfaces the data you need to make go/no-go decisions faster: supplier contact verification, compliance document templates, and platform-specific requirement checklists.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_verify_supplier_multi_platform_compliance_amazon_walmart_tiktok) to access the full compliance checklist and supplier verification workflows.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_verify_supplier_multi_platform_compliance_amazon_walmart_tiktok) for monthly allowances and optional costs before you decide.
 
 ## Common Compliance Gaps That Block Multi-Channel Expansion
 
@@ -153,13 +153,13 @@ If the supplier has strong references, trade show history, and compliance docume
 4. **Test authorization letter verification.** If you sell branded products, call the brand owner's customer service or email their wholesale department and ask if your supplier is an authorized distributor. Provide the supplier's legal business name and contact information. If the brand owner does not recognize the supplier, you are sourcing from an unauthorized middleman.
 5. **Request a third-party inspection report.** Hire SGS, Bureau Veritas, or QIMA to inspect the factory and product quality before placing bulk orders. Inspection reports validate factory conditions, product specifications, and compliance documentation. Cost is typically $200-$500 per inspection, cheap insurance against $10,000+ inventory losses.
 
-Kaldon's Build phase includes compliance checklist templates and supplier verification workflows that guide you through these tests. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_verify_supplier_multi_platform_compliance_amazon_walmart_tiktok) to access the full checklist.
+Kaldon's Build phase includes compliance checklist templates and supplier verification workflows that guide you through these tests. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_verify_supplier_multi_platform_compliance_amazon_walmart_tiktok) for monthly allowances and optional costs before you decide.
 
-## Why Kaldon Growth Replaces the DIY Stack
+## Why Kaldon Replaces the DIY Stack
 
 Most eCommerce sellers stack 6+ premium subscriptions and 3+ freelance services to launch a product: research (Jungle Scout Brand Owner + Helium 10 Diamond), content (ChatGPT Pro, Jasper Business, Copy.ai Team), visuals (Canva Teams + Adobe CC + Midjourney), social (Later Agency + Hootsuite Business), store (Shopify Advanced + premium apps), and per-launch services (pro photography, listing agencies, brand studios). A premium DIY stack runs $18,000 to $50,000+ per year.
 
-Kaldon Growth is $149/mo and covers the whole pipeline. The 5 phases are Discover, Build, Create, Launch, Grow. Core differentiator: discovers UNMET DEMAND the market is paying for but nobody is shipping yet, vs research tools that help you clone existing bestsellers.
+The 5 phases are Discover, Build, Create, Launch, Grow. Core differentiator: discovers UNMET DEMAND the market is paying for but nobody is shipping yet, vs research tools that help you clone existing bestsellers. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 **How Kaldon's 5-phase process covers supplier verification:**
 
@@ -169,7 +169,7 @@ Kaldon Growth is $149/mo and covers the whole pipeline. The 5 phases are Discove
 - **Launch:** Orchestrates go-to-market across Amazon, Walmart, DTC, and TikTok Shop with channel-specific compliance built in.
 - **Grow:** Tracks performance metrics, inventory turnover, and compliance alerts across all channels.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_verify_supplier_multi_platform_compliance_amazon_walmart_tiktok) or see [full pricing](https://kaldon.io/pricing).
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_verify_supplier_multi_platform_compliance_amazon_walmart_tiktok) for monthly allowances and optional costs before you decide.
 
 ## Related Resources
 

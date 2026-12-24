@@ -242,7 +242,7 @@ Export AI search term reports monthly. Identify new attributes shoppers are aski
 
 Track which AI agent queries show competitors instead of your products. Analyze whether the gap is attribute-based (you sell the product but lack the specific attribute) or assortment-based (you do not sell the product at all). Attribute gaps are fast fixes. Assortment gaps are new product opportunities.
 
-[Kaldon Growth](https://kaldon.io/pricing) automates catalog audits, AI visibility checks, and demand gap analysis. It monitors agent-ready scores across your entire catalog, flags missing attributes, and surfaces unmet demand signals from AI agent query logs. Most eCommerce stacks require 3-6 separate tools (Helium 10, ChatGPT Pro, schema validators, feed managers, analytics dashboards) to maintain agent-ready data. Kaldon covers the full pipeline at $149/mo.
+It monitors agent-ready scores across your entire catalog, flags missing attributes, and surfaces unmet demand signals from AI agent query logs. Most eCommerce stacks require 3-6 separate tools (Helium 10, ChatGPT Pro, schema validators, feed managers, analytics dashboards) to maintain agent-ready data. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Agent-Ready Data Is the New SEO
 
@@ -250,7 +250,7 @@ SEO in 2026 is not keyword density or backlinks. It is complete, structured, rea
 
 The baseline is 95% attribute coverage, server-rendered JSON-LD schema, real-time sync under 15 minutes, and ongoing audits. The opportunity is unmet demand: clean data reveals what shoppers are asking for and not finding, before keyword tools catch it.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_data_optimization_ai_shopping_agents_chatgpt_meta_muse_2026) and audit your catalog for agent readiness in under 10 minutes.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_data_optimization_ai_shopping_agents_chatgpt_meta_muse_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

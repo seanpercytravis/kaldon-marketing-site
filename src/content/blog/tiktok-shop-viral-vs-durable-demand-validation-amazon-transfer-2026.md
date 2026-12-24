@@ -134,11 +134,11 @@ For more on velocity vs. durable demand, see [TikTok Shop Velocity vs. Durable D
 
 ## How Kaldon Automates TikTok Shop to Amazon Demand Validation
 
-Kaldon is the only platform that validates durable demand across TikTok Shop and Amazon in one workflow. The Discover phase identifies unmet demand signals across both platforms, including TikTok Shop product movement, seller-count growth, refund rates, and Amazon search volume. The Build phase scores cross-platform transferability using repeat-purchase signals, conversion decay, and margin sustainability. The Launch phase generates Amazon-optimized listings using validated TikTok Shop creative.
+Compare TikTok Shop order and refund trends with Amazon search and sales evidence before calling demand durable. The Discover phase identifies unmet demand signals across both platforms, including TikTok Shop product movement, seller-count growth, refund rates, and Amazon search volume. The Build phase scores cross-platform transferability using repeat-purchase signals, conversion decay, and margin sustainability. The Launch phase generates Amazon-optimized listings using validated TikTok Shop creative.
 
-Kaldon replaces the six-tool stack most sellers use to validate demand: TikTok Shop scrapers ($45 to $200/month), Amazon research tools ($50 to $100/month), keyword tools ($30 to $100/month), creative platforms ($12 to $50/month), and per-launch services ($500 to $2,000 per product). Kaldon Growth is $149/month and covers the entire pipeline.
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_viral_vs_durable_demand_validation_amazon_transfer_2026) and validate your next TikTok Shop product in under 48 hours.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_viral_vs_durable_demand_validation_amazon_transfer_2026) for monthly allowances and optional costs before you decide.
 
 ## What to Do Next
 

@@ -156,7 +156,7 @@ Keep your purchase invoices. Clearance stock from big retailers is a common targ
 
 Clearance arbitrage reacts to someone else's pricing. It works, but the margin depends on how long a markdown lasts, and you are always competing with other sellers who scan the same shelves. That is the limit of this model.
 
-Kaldon is built for the other side of the problem. It looks for unmet demand: products buyers are paying for that few sellers are shipping. The same durable-demand checks in this article feed into that process. If you want to move from reselling markdowns to launching a product you own, see [Kaldon's features](https://kaldon.io/features) and [pricing](https://kaldon.io/pricing), or [start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_post_christmas_clearance_fba_buy_now_or_wait_january_returns_decision_model_2027).
+Kaldon is built for the other side of the problem. It looks for unmet demand: products buyers are paying for that few sellers are shipping. The same durable-demand checks in this article feed into that process. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_post_christmas_clearance_fba_buy_now_or_wait_january_returns_decision_model_2027) for monthly allowances and optional costs before you decide.
 
 ## A ten-minute checklist before you buy
 

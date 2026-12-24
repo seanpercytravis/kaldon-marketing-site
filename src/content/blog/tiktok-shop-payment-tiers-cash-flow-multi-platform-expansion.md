@@ -212,7 +212,7 @@ You can model scenarios: "If I launch on TikTok Shop and land in 8-day Standard 
 
 This is critical because TikTok Shop's dynamic tier system means your payment terms are not static. You need to model best case (3-day Accelerated, 10% reserve), base case (8-day Standard, 20% reserve), and worst case (15-day Extended, 30% reserve) to understand your risk. Kaldon's model updates monthly as your performance data changes, so you can see tier risk before it hits your bank account.
 
-If you are evaluating TikTok Shop as part of a multi-platform expansion, [start a free Kaldon trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_payment_tiers_cash_flow_multi_platform_expansion) and run the cash flow model in the Build phase. You will see exactly how TikTok Shop's payment terms affect your working capital vs Amazon, Walmart, and Shopify, and whether adding TikTok Shop improves margin or just adds top-line revenue.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_payment_tiers_cash_flow_multi_platform_expansion) for monthly allowances and optional costs before you decide.
 
 ## Practical Checklist: Evaluating TikTok Shop Payment Terms Before Launch
 
@@ -235,7 +235,7 @@ TikTok Shop's 4-tier settlement framework is not a back-office detail. It is a p
 
 If you are expanding from Amazon to TikTok Shop, from Shopify to multi-platform, or launching your first product, [Kaldon's 5-phase framework](/blog/find-winning-ecommerce-product-unmet-demand-playbook) includes cash flow modeling and settlement tier planning as part of the Build phase. You can compare TikTok Shop's payment terms to Amazon, Walmart, and Shopify in a single view and decide where to allocate inventory and ad spend based on net margin, not just top-line revenue.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_payment_tiers_cash_flow_multi_platform_expansion) and model your TikTok Shop cash flow today.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_payment_tiers_cash_flow_multi_platform_expansion) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

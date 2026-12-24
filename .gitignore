@@ -28,3 +28,6 @@ pnpm-debug.log*
 .dev.vars*
 !.dev.vars.example
 !.env.example
+
+# Article previews are generated during the marketing build.
+/public/images/og/blog-*.png

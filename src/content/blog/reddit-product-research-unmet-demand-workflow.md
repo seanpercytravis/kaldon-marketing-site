@@ -183,9 +183,9 @@ For more on how to spot unmet demand signals across Reddit, Amazon, Walmart, and
 
 Kaldon's Discover phase combines Reddit monitoring, Amazon review mining, Walmart listing analysis, and TikTok trend tracking into a unified unmet-demand engine. Instead of manually logging threads and clustering themes, Kaldon's AI scans 500+ subreddits daily, extracts pain-point comments, and surfaces the top 10 unmet-demand opportunities in your category, ranked by demand intensity and competitive whitespace.
 
-The platform also auto-generates the phrase bank, product specs, and positioning copy from the raw Reddit data, so you move from signal to launch-ready SKU in days, not months. Kaldon Growth is $149/month and replaces the $18,000+ stack of research subscriptions (Jungle Scout, Helium 10), content tools (ChatGPT Pro, Jasper), and freelance services most sellers use.
+The platform also auto-generates the phrase bank, product specs, and positioning copy from the raw Reddit data, so you move from signal to launch-ready SKU in days, not months. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_reddit_product_research_unmet_demand_workflow) and let Kaldon run your Reddit product research workflow automatically.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_reddit_product_research_unmet_demand_workflow) for monthly allowances and optional costs before you decide.
 
 ## Common Mistakes (And How to Avoid Them)
 
@@ -229,7 +229,7 @@ The 9:1 rule means you post nine helpful, non-promotional contributions (answers
 
 ### How long does it take to build a product shortlist from Reddit research?
 
-If you monitor 10 to 20 subreddits daily and log threads consistently, you will have 30 to 50 logged threads within 2 to 3 weeks. At that point, cluster themes and identify the top 3 to 5 recurring unmet-demand signals. Total time from starting monitoring to validated shortlist is 3 to 4 weeks. Kaldon automates this and delivers a ranked shortlist in under 7 days.
+If you monitor 10 to 20 subreddits daily and log threads consistently, you will have 30 to 50 logged threads within 2 to 3 weeks. At that point, cluster themes and identify the top 3 to 5 recurring unmet-demand signals. Total time from starting monitoring to validated shortlist is 3 to 4 weeks. Keep the source link and date beside each candidate, then test the top complaints against search demand and supplier feasibility.
 
 ## Next Steps: Turn Reddit Signals Into a Launch-Ready Product
 
@@ -240,9 +240,9 @@ Reddit product research is the first step in the unmet-demand workflow. Once you
 3. **Prototype product specs** based on the specific feature requests users described.
 4. **Build your listing, creative, and launch plan** using AI-generated copy and visuals that match Reddit language.
 
-Kaldon automates all five phases (Discover, Build, Create, Launch, Grow) in one platform. Instead of stitching together Jungle Scout, Helium 10, ChatGPT Pro, Canva Teams, and freelance services, Kaldon delivers a launch-ready SKU from Reddit signal to Shopify listing in under 30 days.
+Move from a Reddit complaint to a supplier brief, sample test and listing draft in stages. Timing depends on evidence, supplier work and your own review.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_reddit_product_research_unmet_demand_workflow) and let Kaldon turn Reddit comments into your next winning product.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_reddit_product_research_unmet_demand_workflow) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 
@@ -264,5 +264,5 @@ The 9:1 rule means you post nine helpful, non-promotional contributions (answers
 
 ### How long does it take to build a product shortlist from Reddit research?
 
-If you monitor 10 to 20 subreddits daily and log threads consistently, you will have 30 to 50 logged threads within 2 to 3 weeks. At that point, cluster themes and identify the top 3 to 5 recurring unmet-demand signals. Total time is 3 to 4 weeks. Kaldon automates this and delivers a ranked shortlist in under 7 days.
+If you monitor 10 to 20 subreddits daily and log threads consistently, you will have 30 to 50 logged threads within 2 to 3 weeks. At that point, cluster themes and identify the top 3 to 5 recurring unmet-demand signals. Total time is 3 to 4 weeks. Keep the source link and date beside each candidate, then test the top complaints against search demand and supplier feasibility.
 

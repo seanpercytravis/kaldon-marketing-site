@@ -155,9 +155,9 @@ The platform layers in:
 
 You can validate a keyword cluster in under 10 minutes instead of spending 2-3 hours per opportunity. For sellers running multi-SKU launches or agencies managing client pipelines, this compression matters.
 
-Kaldon Growth is $149/month and covers the full 5-phase launch pipeline: Discover, Build, Create, Launch, Grow. It replaces the $18,000 to $50,000+ annual stack most operators run (Jungle Scout Brand Owner, Helium 10 Diamond, ChatGPT Pro, Canva Teams, Shopify Advanced, plus freelance services for photography, listing copy, and creative).
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-[Start validating unmet demand opportunities in Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_discover_unmet_demand_feature_step_by_step_workflow_2026) or explore the full platform at [kaldon.io/features](https://kaldon.io/features).
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_discover_unmet_demand_feature_step_by_step_workflow_2026) for monthly allowances and optional costs before you decide.
 
 ## What This Workflow Does Not Cover
 
@@ -185,7 +185,7 @@ If you are running this workflow manually, expect 2-3 hours per keyword cluster.
 
 [Kaldon](https://kaldon.io) automates the validation stack and compresses decision time from hours to minutes. You can score and rank opportunities, then move directly into sourcing and creative production inside the same platform.
 
-See how Kaldon's 5-phase system replaces your current research, content, creative, and launch stack at [kaldon.io/pricing](https://kaldon.io/pricing).
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
 ## Frequently asked questions
 

@@ -278,7 +278,7 @@ To [validate a product's UVP](/blog/validate-product-uvp-before-buying-inventory
 
 Kaldon's [5-phase launch framework](/blog/find-winning-ecommerce-product-unmet-demand-playbook) (Discover, Build, Create, Launch, Grow) includes a category compliance filter in the Discover phase. The platform cross-checks TikTok Shop, Amazon, and Walmart documentation requirements and flags which categories you can realistically qualify for based on your supplier's certifications. This prevents the common mistake of finding high-demand niches you cannot legally enter.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_category_qualification_compliance_checklist_2026) to see which TikTok Shop categories match your compliance stack and where unmet demand exists inside qualified-only verticals.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_category_qualification_compliance_checklist_2026) for monthly allowances and optional costs before you decide.
 
 ## How Category Qualification Affects Account Health, Affiliate Access, and GMV
 
@@ -452,7 +452,7 @@ If you are launching your first product or expanding from Amazon to TikTok Shop,
 
 Kaldon's [Discover phase](https://kaldon.io/features) cross-checks TikTok Shop, Amazon, and Walmart documentation requirements and flags which categories you can realistically qualify for based on your supplier's certifications. The platform also surfaces unmet demand signals inside gated categories, so you enter with a compliance moat and differentiated positioning.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_category_qualification_compliance_checklist_2026) to see which TikTok Shop categories match your compliance stack and where unmet demand exists inside qualified-only verticals.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_category_qualification_compliance_checklist_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

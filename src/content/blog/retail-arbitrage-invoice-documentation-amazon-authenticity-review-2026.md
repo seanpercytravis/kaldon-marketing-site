@@ -207,7 +207,7 @@ If the product is in a gated category or brand, and you cannot obtain a complian
 
 Retail arbitrage remains viable for sellers who understand and navigate Amazon's documentation requirements. Retail receipts are acceptable for ungated, low-risk products but fail authenticity reviews, brand approvals, and category-ungating requests that require distributor invoices. Successful arbitrage sellers in 2026 either limit themselves to open categories or build hybrid sourcing models that include wholesale relationships producing compliant invoices. The profitability question is no longer "What is the margin?" It is "Can I prove where this inventory came from if Amazon asks?"
 
-If you are building a product launch strategy that accounts for gating, approval workflows, and supplier traceability from day one, [start your free Kaldon trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_retail_arbitrage_invoice_documentation_amazon_authenticity_review_2026) to discover unmet demand in categories where your documentation will pass review.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_retail_arbitrage_invoice_documentation_amazon_authenticity_review_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

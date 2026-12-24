@@ -150,34 +150,13 @@ The unmet-demand model breaks even 75% faster. If you sell 100 units/mo, payback
 
 This is why [product research tool ROI economics changed in 2026](/blog/product-research-tool-roi-economics-helium10-junglescout-2026). Tools that clone bestsellers deliver slower payback. Tools that discover unmet demand shorten time to profit.
 
-## When Unmet-Demand Discovery Pays for Itself vs. Cloning Bestsellers
+## Test whether research changes your economics
 
-Unmet-demand discovery pays for itself when:
+Do not assume that an unmet-demand idea has lower acquisition cost or faster payback. Model a realistic selling price, product cost, marketplace fees, expected ad cost and returns. Then test a small buyer problem before ordering inventory.
 
-1. **CAC is 40%+ lower** because you enter before competition saturates the niche
-2. **CVR is 15%+ higher** because product-market fit is stronger (buyers are searching, no one is shipping)
-3. **Payback period is under 12 months** even without repeat purchase
+Compare a candidate gap with an established bestseller on the same assumptions. If the gap offers a clearer customer benefit and workable contribution margin, ask suppliers for samples. If either scenario depends on unsupported conversion or CAC gains, keep researching.
 
-Bestseller cloning pays for itself when:
-
-1. **You have $50K+ in working capital** to survive 24+ month payback
-2. **Your LTV is 4x+ CAC** because you have a retention model (subscription, consumable, ecosystem)
-3. **You can out-execute on listing, creative, and Buy Box** to win share in a saturated category
-
-Most new sellers and bootstrapped brands do not have $50K runway or 4x LTV models. They need faster payback. That means entering niches where demand exists but supply is thin.
-
-Kaldon Growth ($149/mo) replaces the $1,500-$4,200/mo research stack and shifts from bestseller cloning to unmet-demand discovery. The ROI case:
-
-- Old stack: $14,151 per launch, 3,877 customers to break even (bestseller cloning)
-- Kaldon stack: $447 per launch (3 months at $149/mo), 977 customers to break even (unmet-demand discovery)
-- Savings: $13,704 per launch
-- Faster payback: 75% fewer customers needed
-
-If you launch 4 SKUs per year, the old stack costs $56,604 annually and requires 15,508 total customers to break even across all launches. Kaldon costs $1,788 annually and requires 3,908 customers. The difference is $54,816 in saved research cost and 11,600 fewer customers needed.
-
-That is the [5-phase Discover-Build-Create-Launch-Grow playbook](https://kaldon.io/features) productized. You discover unmet demand, validate it with AI-powered research, build the product spec, create listing and creative assets, launch on Amazon/Shopify/Walmart, and grow with lifecycle marketing. All in one platform. All at $149/mo.
-
-[Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_research_roi_rising_cac_cpc_2026) and run the ROI math on your own SKU pipeline.
+Kaldon's current offer has 2 full analyses and 2 separate discovery scan attempts each paid month, with no included content credits. [Check current pricing](/pricing) before calculating any tool cost or claimed saving.
 
 ## The Hidden Cost of Researching Saturated Niches
 
@@ -247,9 +226,9 @@ Product research ROI in 2026 is simple math: total research cost divided by net 
 
 The fix: build a forward ROI model that uses current CPCs, compare unmet-demand discovery against bestseller cloning, and calculate SKU-level break-even before you commit capital. If your research stack costs $14,151 per launch and your blended profit per customer is $3.65, you need 3,877 customers to break even. If you cannot hit that in 12-18 months, the product does not work.
 
-Kaldon Growth replaces the $1,500-$4,200/mo research stack, discovers unmet demand instead of cloning bestsellers, and shortens payback by 75%. At $149/mo, total research cost per launch drops to $447 (3 months). With lower CAC and higher CVR, break-even drops to under 1,000 customers. That is the difference between surviving and scaling.
+With lower CAC and higher CVR, break-even drops to under 1,000 customers. That is the difference between surviving and scaling. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-[See pricing](https://kaldon.io/pricing) or [start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_research_roi_rising_cac_cpc_2026) and calculate your own ROI.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_research_roi_rising_cac_cpc_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

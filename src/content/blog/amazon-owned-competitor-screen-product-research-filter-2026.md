@@ -196,7 +196,7 @@ Amazon has launched private-label brands in hundreds of categories. If Amazon en
 
 **Q: Can Kaldon automate the Amazon-owned competitor screen?**
 
-Yes. Kaldon includes the Amazon-owned competitor screen as part of the **Discover** phase. The system identifies Amazon-owned brands in search results, calculates competitive suppression risk, and flags keywords where Amazon holds a top-10 position. You see only opportunities where you have structural pricing and fulfillment advantage. The filter runs automatically on every keyword in your research queue. You can start a free trial at [app.kaldon.io/signup](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_owned_competitor_screen_product_research_filter_2026).
+Yes. Kaldon includes the Amazon-owned competitor screen as part of the **Discover** phase. The system identifies Amazon-owned brands in search results, calculates competitive suppression risk, and flags keywords where Amazon holds a top-10 position. You see only opportunities where you have structural pricing and fulfillment advantage. The filter runs automatically on every keyword in your research queue. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Frequently asked questions
 
@@ -220,3 +220,4 @@ If Amazon enters your niche after you launch, your margin will compress and your
 
 Yes. Kaldon includes the Amazon-owned competitor screen as part of the Discover phase. The system identifies Amazon-owned brands in search results, calculates competitive suppression risk, and flags keywords where Amazon holds a top-10 position. The filter runs automatically on every keyword in your research queue.
 
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_owned_competitor_screen_product_research_filter_2026) for monthly allowances and optional costs before you decide.

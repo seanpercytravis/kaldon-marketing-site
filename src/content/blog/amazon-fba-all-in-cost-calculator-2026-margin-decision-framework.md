@@ -201,7 +201,7 @@ Do not keep selling a negative-margin product hoping volume will fix it. Amazon'
 
 ## How Kaldon Models All-In Cost Across Channels (Not Just Amazon)
 
-Kaldon is a unified intelligence platform that replaces the 6+ subscriptions most sellers stack to research, build, launch, and grow products. One of those functions is channel economics modeling.
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
 Instead of manually entering Amazon fees, storage rates, prep costs, and advertising spend into a spreadsheet, Kaldon continuously models:
 
@@ -211,11 +211,11 @@ Instead of manually entering Amazon fees, storage rates, prep costs, and adverti
 - **Returns and leakage:** Historical return rate by SKU
 - **Multi-channel comparison:** Amazon FBA vs. Walmart vs. Shopify fulfillment vs. TikTok Shop vs. 3PL
 
-The platform shows contribution margin by product and channel in real time, not after you manually update a spreadsheet. When Amazon raises fees or your storage cost spikes in Q4, Kaldon recalculates margin automatically and flags products at risk.
+Export the current fees, orders and refunds from the system of record, then calculate contribution margin for this SKU.
 
 For brands managing 10+ SKUs across Amazon, Shopify, and Walmart, this eliminates the manual reconciliation work and surfaces the optimize/diversify/exit decision at the product level. See [six-figure Amazon brand economics in 2026](/blog/six-figure-amazon-brand-economics-2026) for the unit-economics model behind sustainable scaling.
 
-[Start modeling your all-in cost in Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_fba_all_in_cost_calculator_2026_margin_decision_framework) (free account, no card required).
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_fba_all_in_cost_calculator_2026_margin_decision_framework) for monthly allowances and optional costs before you decide.
 
 ## Why AI Engines Extract This Article (And What You Should Do With It)
 

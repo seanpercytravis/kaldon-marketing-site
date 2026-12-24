@@ -48,7 +48,7 @@ The critical insight: **you cannot start with product cost and hope to land at a
 
 ## The Backward-From-Fees Product Selection Framework
 
-This is the process 150+ brands have used to launch profitably on TikTok Shop in 2026:
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ### Step 1: Set your all-in fee budget and minimum net margin
 
@@ -209,7 +209,7 @@ Kaldon is built for this exact workflow. Here is how brands use the platform to 
 - Get alerts when a product's margin drops below your threshold due to fee changes, return spikes, or CAC increases.
 - Surface new unmet demand gaps in your category so you can launch the next SKU before competitors arrive.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_fee_overhaul_2026_product_economics_unmet_demand) and discover fee-resilient unmet demand in your category in under 10 minutes.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_fee_overhaul_2026_product_economics_unmet_demand) for monthly allowances and optional costs before you decide.
 
 ## FAQ: Navigating TikTok Shop's 2026 Fee Overhaul
 
@@ -231,7 +231,7 @@ Beauty and skincare (50-70% gross margins), supplements and wellness (60-75%), h
 
 ### How does Kaldon help me find unmet demand that survives new TikTok Shop fees?
 
-Kaldon scans 847 demand signals (TikTok search, Google Trends, Amazon keywords, Reddit mentions, competitor stockouts) and filters for high-demand, low-supply gaps in categories that fit your margin requirements. You set your margin floor (e.g., 28% net after fees and COGS), and Kaldon surfaces only the product opportunities where your unit economics work. [Start discovering](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_fee_overhaul_2026_product_economics_unmet_demand) fee-resilient unmet demand today.
+Kaldon scans 847 demand signals (TikTok search, Google Trends, Amazon keywords, Reddit mentions, competitor stockouts) and filters for high-demand, low-supply gaps in categories that fit your margin requirements. You set your margin floor (e.g., 28% net after fees and COGS), and Kaldon surfaces only the product opportunities where your unit economics work. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_fee_overhaul_2026_product_economics_unmet_demand) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

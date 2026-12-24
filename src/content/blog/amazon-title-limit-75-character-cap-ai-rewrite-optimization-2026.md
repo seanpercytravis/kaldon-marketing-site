@@ -256,7 +256,7 @@ The new structure forces clarity: brand name, product type, one differentiator i
 
 For sellers building multi-channel listings across Amazon, Walmart, and Shopify, the 75-character mobile-first title structure is now the baseline. Write it once and reuse it across platforms.
 
-If you want a unified workflow that discovers unmet demand, structures compliant titles and Item Highlights, and auto-generates multi-channel listings without duct-taping six subscriptions together, [Kaldon](https://kaldon.io) handles the full pipeline from product research to launch. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_title_limit_75_character_cap_ai_rewrite_optimization_2026) and run the 5-phase workflow on your next product.
+If you want a unified workflow that discovers unmet demand, structures compliant titles and Item Highlights, and auto-generates multi-channel listings without duct-taping six subscriptions together, [Kaldon](https://kaldon.io) handles the full pipeline from product research to launch. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_title_limit_75_character_cap_ai_rewrite_optimization_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

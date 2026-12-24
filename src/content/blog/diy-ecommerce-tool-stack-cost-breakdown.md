@@ -186,19 +186,11 @@ AI tools promise to replace freelancers, but in practice they create more work:
 
 The AI tools reduce cost per asset by 30 to 50 percent, but they do not eliminate the need for freelancers. You still pay $12,000 to $30,000 per year for shoots, agencies, and specialists.
 
-## What consolidation looks like
+## What consolidation can mean
 
-Kaldon Growth ($149/month, $1,788/year) consolidates the 5-phase pipeline into a single platform:
+Map each task to a tool you actually use. A connected workflow may reduce handoffs between research, product planning and draft content, but it does not replace your store, advertising, inventory, suppliers or human review. Optional AI content tools can require purchased credits.
 
-- **Discover:** Unmet-demand research powered by AI assistant queries, review complaints, and search-with-no-results patterns. Replaces Jungle Scout Brand Owner ($7,068/year) and Helium 10 Diamond ($3,348/year) for finding what to build.
-- **Build:** Product brief generator, margin calculator, compliance checklists, and supplier matchmaking. Eliminates manual spreadsheet work and reduces freelance consulting spend.
-- **Create:** AI content engine for listings, emails, social captions, and ads, plus visual asset generator for product shots, infographics, and ad backgrounds. Replaces Jasper Business ($5,988/year), Copy.ai Team ($2,988/year), ChatGPT Pro ($2,400/year), Canva Teams ($1,440/year), and Midjourney Mega ($1,440/year).
-- **Launch:** Multi-channel listing optimization, SEO and AEO (Answer Engine Optimization) for AI discoverability, and launch checklist. Reduces reliance on listing agencies ($900 to $9,000/year).
-- **Grow:** Social scheduler, email sequence builder, analytics dashboard, and growth playbooks. Replaces Later Agency ($3,600/year) and Hootsuite Business ($8,868/year).
-
-Total DIY software stack being consolidated: $20,016 to $43,512 per year. Kaldon Growth: $1,788 per year. Savings: $18,228 to $41,724 annually.
-
-Kaldon does not replace Shopify or Amazon Seller Central (you still need a store), but it eliminates the research, content, visual, and social tool sprawl that drives cost and complexity.
+Compare your real invoices with [Kaldon's current offer and monthly limits](/pricing). The high-cost stack in this article is a June 2026 scenario, not a typical seller bill or a verified amount you would save.
 
 ## Who the DIY stack works for (and who it does not)
 
@@ -271,17 +263,15 @@ You do not need:
 
 The premium DIY stack gives you access to everything, but you use 20 percent of the feature set and spend $30,000 to $60,000 per year managing it.
 
-Kaldon gives you the 20 percent you actually use, in a single workflow, for $1,788 per year.
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_diy_ecommerce_tool_stack_cost_breakdown) or [compare Kaldon's pricing](https://kaldon.io/pricing) to your current stack.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_diy_ecommerce_tool_stack_cost_breakdown) for monthly allowances and optional costs before you decide.
 
 ## The bottom line
 
-A premium DIY eCommerce tool stack costs $18,000 to $50,000+ per year in software subscriptions alone. Add freelance services (photography, agencies, creators) and the total climbs to $30,000 to $60,000 annually. Most of that spend goes to redundant tools, unused features, and integration overhead.
+A stack can become costly when tools overlap or remain unused. Start with your own invoices. Keep the tools that answer your next decision or support a necessary store function, then test whether a connected workflow lets you remove a real subscription.
 
-Kaldon consolidates the research, content, visual, and social layers into a single 5-phase platform for $149/month ($1,788/year), saving $18,000 to $41,000 per year while eliminating the integration tax and context-switching cost.
-
-If you are launching your first product, the DIY stack is overkill. If you are scaling to multiple products per year, the DIY stack is expensive and fragmented. Kaldon gives you the capabilities you need, in the order you need them, without the tool sprawl.
+See [current Kaldon pricing](/pricing) for included analyses, separate scan attempts and optional content credit costs.
 
 ## Frequently asked questions
 
@@ -297,7 +287,7 @@ Store infrastructure (Shopify Advanced plus 10 to 15 premium apps) costs $7,000 
 
 Yes, but you will spend significantly more time. Free and low-cost alternatives exist for research (Google Trends, Amazon Best Sellers), content (ChatGPT free tier), visuals (Canva free), and social (native scheduling). Expect to spend 20 to 40 extra hours per product on manual work. Most operators find that premium tools pay for themselves in time savings after the first launch.
 
-### How does Kaldon replace a $30,000+ DIY tool stack?
+### Which parts of a DIY stack could Kaldon cover?
 
-Kaldon consolidates research (unmet-demand discovery), content (AI writing for listings and ads), visuals (image generation), and social (scheduling and analytics) into a single 5-phase workflow for $149/month ($1,788/year). It eliminates the integration tax, reduces context switching, and replaces 6+ premium subscriptions. You still need a store (Shopify or Amazon), but Kaldon handles the pipeline from idea to launch.
+Compare the research and planning tasks you use today with a Kaldon sample report. Count only subscriptions you can cancel without losing necessary work. You still need a store, suppliers, inventory and a launch budget. See [current Kaldon pricing](/pricing) for included use and optional costs.
 

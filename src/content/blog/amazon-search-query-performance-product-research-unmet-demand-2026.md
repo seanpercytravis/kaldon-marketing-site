@@ -203,7 +203,7 @@ SQP is not a replacement for third-party tools. It is a complement. Use third-pa
 
 The traditional workflow treats Search Query Performance as a keyword dashboard. The reverse workflow treats it as a demand-validation layer. Filter for high-intent queries with weak purchase share and poor competitor satisfaction signals, cluster by product attribute and job-to-be-done, and validate demand outside Amazon. The queries where shoppers click, add to cart, and then abandon are the queries where the market is asking for something nobody is shipping yet.
 
-Kaldon automates the complete unmet-demand workflow: SQP ingestion, query clustering, social listening, POE cross-reference, supplier matching, content generation, and launch orchestration across Amazon, Walmart, Shopify, and TikTok. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_search_query_performance_product_research_unmet_demand_2026) and discover what the market is searching for in under 10 minutes.
+Kaldon automates the complete unmet-demand workflow: SQP ingestion, query clustering, social listening, POE cross-reference, supplier matching, content generation, and launch orchestration across Amazon, Walmart, Shopify, and TikTok. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_search_query_performance_product_research_unmet_demand_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

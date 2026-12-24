@@ -232,9 +232,9 @@ Kaldon tracks demand signals across Amazon, Walmart, TikTok Shop, and DTC channe
 
 **Grow phase:** Measures repeat purchase rate, review velocity, and customer lifetime value by acquisition source, so you know which event traffic produced durable customers.
 
-Kaldon Growth is $149 per month and replaces the 6+ premium subscriptions and 3+ freelance services most eCommerce sellers stack to validate demand: research tools like Jungle Scout Brand Owner ($8,388/year) and Helium 10 Diamond ($3,588/year), content tools like ChatGPT Pro ($240/year) and Jasper Business ($1,188/year), creative tools like Canva Teams ($360/year) and Adobe Creative Cloud ($659/year), and per-launch services like pro photography ($500 to $2,000 per product) and listing agencies ($1,500 to $5,000 per launch). A premium DIY stack runs $18,000 to $50,000+ per year. Kaldon covers the whole pipeline for $1,788 per year.
+A premium DIY stack runs $18,000 to $50,000+ per year. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_post_prime_event_demand_validation_spike_vs_durable_opportunity_2026) and validate post-Prime demand in the Discover phase before you order inventory.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_post_prime_event_demand_validation_spike_vs_durable_opportunity_2026) for monthly allowances and optional costs before you decide.
 
 ## When Event Demand Is Actually Durable
 
@@ -293,7 +293,7 @@ The post-Prime demand validation framework separates temporary spike traffic fro
 
 Validated demand decays less than 40%, holds conversion within 20% of event levels, produces repeat customers at 15%+ within 60 days, and sells across multiple channels at full price. Order inventory for the post-event stabilized daily sales rate, not the event peak.
 
-Kaldon tracks demand signals across Amazon, Walmart, TikTok Shop, and DTC channels and separates organic demand from promotional lift in real time. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_post_prime_event_demand_validation_spike_vs_durable_opportunity_2026) and validate post-Prime demand before you order inventory.
+Kaldon tracks demand signals across Amazon, Walmart, TikTok Shop, and DTC channels and separates organic demand from promotional lift in real time. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_post_prime_event_demand_validation_spike_vs_durable_opportunity_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

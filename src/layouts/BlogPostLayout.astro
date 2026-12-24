@@ -43,10 +43,10 @@ const resolvedHeroAlt = heroAlt ?? title;
 // Kept inline here since the blog is small; move to a content collection
 // if it grows past ~20 posts.
 const allPosts = [
-  { slug: 'true-cost-ecommerce-product-launch-2026', title: 'The true cost of launching an eCommerce product in 2026', excerpt: 'Six subscriptions. $205+/mo. 200+ hours of manual work.', category: 'Product Research', date: 'Mar 18, 2026', readTime: '8 min', image: '/images/screenshots/01-analysis-hero.webp' },
+  { slug: 'true-cost-ecommerce-product-launch-2026', title: 'The true cost of launching an eCommerce product in 2026', excerpt: 'Build a cost estimate from the tools and services you actually use.', category: 'Product Research', date: 'Mar 18, 2026', readTime: '8 min', image: '/images/screenshots/01-analysis-hero.webp' },
   { slug: 'how-to-find-winning-product-sell-online-2026', title: 'How to find a winning product to sell online (2026)', excerpt: 'Step-by-step: niche selection to validation, with frameworks.', category: 'Product Research', date: 'Mar 18, 2026', readTime: '12 min', image: '/images/screenshots/16-opportunity-feed.webp' },
   { slug: 'amazon-to-dtc-build-brand-beyond-marketplace', title: 'Amazon to DTC: build a brand beyond the marketplace', excerpt: 'Reduce marketplace dependency. Build a brand customers seek.', category: 'Brand Building', date: 'Mar 18, 2026', readTime: '10 min', image: '/images/screenshots/07-brand-detail.webp' },
-  { slug: 'helium-10-vs-jungle-scout-vs-kaldon', title: 'Helium 10 vs Jungle Scout vs Kaldon: which to use?', excerpt: 'Fair three-way comparison. Features, pricing, what happens after research.', category: 'Marketplace Tips', date: 'Mar 18, 2026', readTime: '10 min', image: '/images/screenshots/01-analysis-hero.webp' },
+  { slug: 'helium-10-vs-jungle-scout-vs-kaldon', title: 'Helium 10 vs Jungle Scout vs Kaldon: which to use?', excerpt: 'Compare the research task, included use and current cost.', category: 'Marketplace Tips', date: 'Mar 18, 2026', readTime: '10 min', image: '/images/screenshots/01-analysis-hero.webp' },
   { slug: 'what-ai-product-research-actually-looks-like', title: 'What AI product research actually looks like', excerpt: 'Real AI-powered analysis report with commentary on every section.', category: 'Product Research', date: 'Mar 18, 2026', readTime: '9 min', image: '/images/screenshots/03-analysis-action-plan.webp' },
 ];
 
@@ -103,7 +103,7 @@ const relatedPosts = [...sameCategory, ...otherPosts].slice(0, 2);
       <!-- TLDR summary (auto-generated posts only) -->
       {tldr && (
         <div class="blog-tldr mt-10">
-          <span class="kicker" style="color: var(--gold); margin-bottom: 8px; display: inline-block;">TLDR</span>
+          <span class="kicker" style="margin-bottom: 8px; display: inline-block;">Summary</span>
           <p style="font-family: var(--font-display); font-weight: 500; font-size: 17px; line-height: 1.5; color: var(--chalk); letter-spacing: -0.01em; margin: 0;">{tldr}</p>
         </div>
       )}
@@ -129,9 +129,9 @@ const relatedPosts = [...sameCategory, ...otherPosts].slice(0, 2);
 
       <!-- CTA -->
       <div class="mt-16 rounded-card p-8 text-center" style="background: var(--deep-space); border: 1px solid var(--hairline);">
-        <span class="kicker">Try Kaldon</span>
-        <h3 class="font-display font-semibold mt-2" style="font-weight: 600; font-size: 22px; color: var(--chalk); letter-spacing: -0.015em;">See the pipeline for yourself.</h3>
-        <p class="mt-3 text-body-sm" style="color: var(--ghost);">See a complete example report, then review the current Scale offer.</p>
+        <span class="kicker">Next step</span>
+        <h3 class="font-display font-semibold mt-2" style="font-weight: 600; font-size: 22px; color: var(--chalk); letter-spacing: -0.015em;">Review a report before you choose.</h3>
+        <p class="mt-3 text-body-sm" style="color: var(--ghost);"><a href={appUrl('/discover/example-report', blogCampaign)} class="underline underline-offset-4">Read a complete example report</a>, then check the current Scale LOCK IN terms. The offer includes 2 full analyses and 2 discovery scan attempts each paid month. Content credits are optional and cost extra.</p>
         <div class="mt-6">
           <Button variant="primary" href="/pricing" data-offer-href={appUrl('/pricing', blogCampaign, { extra: { coupon: 'LOCK IN' } })} data-event="blog_post_cta">
             See Scale offer
@@ -171,9 +171,42 @@ const relatedPosts = [...sameCategory, ...otherPosts].slice(0, 2);
     </div>
   </article>
 
+  <script>
+    // Markdown task lists arrive as disabled, unnamed checkboxes. Give each
+    // its own label and let readers work through the guide without an account.
+    for (const list of document.querySelectorAll<HTMLElement>('.blog-prose .contains-task-list')) {
+      const tasks = list.querySelectorAll<HTMLInputElement>(':scope > li.task-list-item > input[type=checkbox], :scope > li.task-list-item > p:first-child > input[type=checkbox]');
+      if (!tasks.length) continue;
+      const summary = document.createElement('p');
+      summary.className = 'task-progress';
+      summary.setAttribute('role','status');
+      const update = () => {
+        const count = Array.from(tasks).filter(task => task.checked).length;
+        summary.textContent = count + ' of ' + tasks.length + ' checked. Marks last until you reload this page.';
+      };
+      tasks.forEach(task => {
+        const row = task.parentElement!;
+        const label = document.createElement('label');
+        label.className = 'task-toggle';
+        const text = document.createElement('span');
+        while (task.nextSibling && !['UL','OL','P'].includes(task.nextSibling.nodeName)) text.appendChild(task.nextSibling);
+        task.before(label);
+        label.append(task,text);
+        task.disabled = false;
+        task.addEventListener('change', update);
+      });
+      list.before(summary);
+      update();
+    }
+  </script>
 </BaseLayout>
 
 <style>
+  .blog-prose :global(.task-progress) { font-size: 15px; color: var(--ghost); margin-top: 24px; }
+  .blog-prose :global(.contains-task-list) { padding-left: 0; }
+  .blog-prose :global(li.task-list-item) { list-style: none; }
+  .blog-prose :global(.task-toggle) { display: flex; gap: 12px; padding: 12px 0; min-height: 48px; border-top: 1px solid var(--hairline); align-items: flex-start; cursor: pointer; }
+  .blog-prose :global(.task-toggle input) { margin-top: 3px; width: 22px; height: 22px; flex: none; accent-color: var(--signal); }
   .blog-avatar {
     width: 40px;
     height: 40px;
@@ -203,7 +236,7 @@ const relatedPosts = [...sameCategory, ...otherPosts].slice(0, 2);
     padding: 24px 28px;
     background: var(--deep-space);
     border: 1px solid var(--hairline);
-    border-left: 2px solid var(--gold);
+    border-left: 2px solid var(--hairline-active);
     border-radius: 10px;
   }
 
@@ -256,12 +289,13 @@ const relatedPosts = [...sameCategory, ...otherPosts].slice(0, 2);
     margin-bottom: 20px;
   }
   .blog-prose :global(a) {
-    color: var(--signal);
-    text-decoration: none;
+    color: var(--chalk);
+    text-decoration: underline;
+    text-underline-offset: 3px;
     transition: color 160ms var(--ease-out-quad);
   }
   .blog-prose :global(a:hover) {
-    text-decoration: underline;
+    text-decoration-thickness: 2px;
     text-underline-offset: 3px;
   }
   .blog-prose :global(strong) {

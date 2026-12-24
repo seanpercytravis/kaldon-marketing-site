@@ -151,7 +151,7 @@ Agencies managing 20+ client accounts are embedding tagging into their standard 
 - **Client handoff checklists**: SOPs require verification that metadata is present before Seller Central upload.
 - **API integrations**: Platforms like Kaldon that generate A+ Content or listing images programmatically now write the tag at render time when AI people are detected.
 
-For sellers using [Kaldon's Create phase](/blog/find-winning-ecommerce-product-unmet-demand-playbook) to generate product visuals and lifestyle images, the platform auto-tags any AI-generated photorealistic humans during export, eliminating the manual compliance step.
+Inspect each image and its source file, then check the marketplace's current disclosure rules before upload.
 
 ## Shopper-Facing Disclosure and Conversion Impact
 
@@ -184,7 +184,7 @@ The August 2026 rule affects the second category. Brands must now:
 - Tag AI-generated people in lifestyle images before upload.
 - Decide whether to use AI people in main images (where the disclosure is most visible) or reserve them for A+ and secondary images.
 
-For brands using [Kaldon's Discover tool](/blog/amazon-discover-unmet-demand-tool-capital-efficient-workflow) to find unmet demand and Kaldon's Create phase to generate compliant visuals, the tagging happens automatically. The platform detects photorealistic AI humans during generation and embeds `contains-synthetic-performer` in the exported file, maintaining a full audit trail for legal and compliance teams.
+Record which assets are generated, who reviewed them, and which disclosure was applied to each listing.
 
 ## Verification and Compliance Monitoring
 
@@ -269,7 +269,7 @@ The August 2026 rule is the first major platform-level AI content regulation for
 
 For brands building AI-first creative workflows, the operational takeaway is clear: metadata management is no longer optional. Tagging must be embedded at the asset production stage, not treated as a post-upload cleanup task.
 
-Brands using end-to-end platforms like Kaldon gain a structural advantage here. When you generate product images, lifestyle shots, or A+ Content in [Kaldon's Create phase](https://kaldon.io/features), the system writes required compliance metadata (including `contains-synthetic-performer` when applicable) at render time, exports a compliance manifest, and integrates with upload workflows to prevent non-compliant assets from reaching Seller Central. This reduces the median time-to-compliant-launch from 2 days (manual audit, tagging, re-upload) to under 1 hour (automated pipeline).
+Recheck the platform policy when an image changes; keep the original and the review decision together.
 
 For a step-by-step compliance checklist covering all Amazon AI image rules (not just synthetic performers), see the [Amazon AI-Generated Image Labeling Compliance Checklist](/blog/amazon-ai-generated-image-labeling-compliance-checklist-2026). For broader policy context and enforcement history, see [Amazon AI-Generated Image Labeling Policy: What Sellers Need to Know](/blog/amazon-ai-generated-image-labeling-policy-compliance-2026).
 

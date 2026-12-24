@@ -151,7 +151,7 @@ Most tools fail at least three of these five tests. That is why 72% of eCommerce
 
 ## The Real Stack: What You Need to Calculate Product Research Tool ROI
 
-If you want to know whether a product research subscription is worth $149 to $399 per month, you need:
+To decide whether any product research subscription is worth its current monthly cost, calculate:
 
 1. **The tool's data**: Search volume, keyword list, competitor ASIN list, estimated revenue.
 2. **Ad cost data**: ACoS benchmarks from your own campaigns, Amazon's suggested bid data, or a third-party PPC tool like Perpetua or Adtomic.
@@ -172,12 +172,12 @@ Here is how it works:
 
 1. You enter your COGS structure, target net margin, and preferred sales channels (Amazon, Walmart, DTC).
 2. Kaldon calculates your ACoS ceiling for each product idea based on platform fees, fulfillment costs, and your margin target.
-3. The platform pulls keyword-level CPC estimates and category ACoS benchmarks from advertising APIs and Kaldon's proprietary launch database (150+ brands, 2,400+ products).
+3. Get keyword CPC and category advertising benchmarks from current source data, then record their date and uncertainty.
 4. Kaldon filters out products where market ACoS exceeds your ceiling. You only see opportunities that can hit your margin target.
 
 This is not a feature you can bolt onto Helium 10 or Jungle Scout. It requires a different data model. Most product research tools are built to find demand. Kaldon is built to find profitable demand.
 
-If you are tired of launching products that look good in a dashboard but bleed money when you turn on ads, [try Kaldon free for 14 days](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_research_roi_real_ad_costs_margin_calculation_2026). The platform replaces your product research tool, your content stack, and your launch workflow in one subscription at $149/month.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_research_roi_real_ad_costs_margin_calculation_2026) for monthly allowances and optional costs before you decide.
 
 ## What to Do if You Already Pay for Helium 10, Jungle Scout, or SmartScout
 
@@ -215,7 +215,7 @@ Before you renew your Helium 10 or Jungle Scout subscription, ask:
 
 If you cannot answer those questions, you are not measuring ROI. You are renting a dashboard.
 
-For a detailed comparison of product research platforms and their ROI models, see [Product Research Tool ROI & Economics: Helium 10, Jungle Scout & AI Alternatives in 2026](/blog/product-research-tool-roi-economics-helium10-junglescout-2026). To see how Kaldon replaces traditional product research tools with a margin-first discovery engine, visit [Kaldon Pricing](https://kaldon.io/pricing) or [start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_research_roi_real_ad_costs_margin_calculation_2026).
+For a detailed comparison of product research platforms and their ROI models, see [Product Research Tool ROI & Economics: Helium 10, Jungle Scout & AI Alternatives in 2026](/blog/product-research-tool-roi-economics-helium10-junglescout-2026). [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_research_roi_real_ad_costs_margin_calculation_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

@@ -162,7 +162,7 @@ Most sellers face a build-vs-buy decision: hire a listing agency, hire a freelan
 
 **Hire a freelancer ($50–$500 per SKU):** If you sell medium-margin products, launch 5–20 SKUs per year, and need bullet points and basic images, a freelancer makes sense. Freelancers rewrite titles, bullets, and descriptions based on keyword research. They do not typically build structured feeds or variant-level data. If you need AI-agent optimization, confirm the freelancer can deliver feed files, not just copy-paste text.
 
-**Use a platform ($50–$300/month):** If you sell low-margin products, launch 20+ SKUs per year, or sell across multiple channels, a platform makes sense. Platforms automate feed generation, variant structure, schema markup, and multi-channel sync. [Kaldon Growth](https://kaldon.io/pricing) is $149/month and covers the full pipeline: unmet-demand research, answer-level content generation, variant optimization, feed export for Amazon, Shopify, Walmart, and Google, and AI-agent readiness audits. A premium DIY stack (Jungle Scout, Helium 10, ChatGPT Pro, Canva, Shopify Advanced, and listing agencies) runs $18,000 to $50,000+ per year. Kaldon replaces the stack.
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
 The decision depends on SKU count, margin, and how often you launch. If you launch one product per year and make $50 profit per unit, hire an agency. If you launch 50 products per year and make $5 profit per unit, use a platform.
 
@@ -176,7 +176,7 @@ The decision depends on SKU count, margin, and how often you launch. If you laun
 
 **Google Shopping:** Track impressions, clicks, and conversions from Shopping ads and AI Mode. Google Merchant Center shows feed diagnostics and disapproval reasons. Fix feed errors before measuring traffic.
 
-**AI agent citation:** Track whether AI agents recommend your product when buyers ask specific questions. Tools like Kaldon, BrandBastion, and Yotpo monitor third-party discussions and agent citations. If ChatGPT recommends your product in response to "find a desk lamp at least 140 cm tall, under $400, delivered this week," that is a citation. Track citation volume and conversion rate separately from traditional referral traffic.
+Check the current listing fields and verified product attributes, then review the draft against platform rules before publishing.
 
 The goal is not to optimize every platform equally. The goal is to optimize where agents can access your catalog, where margin justifies the effort, and where unmet demand lives. Track success by platform and adjust effort based on payback.
 
@@ -186,7 +186,7 @@ The goal is not to optimize every platform equally. The goal is to optimize wher
 2. **Fix eligibility gaps.** Confirm every SKU has a unique ID, GTIN, price, availability, dimensions, and delivery data. AI agents drop incomplete listings. Fix missing fields first.
 3. **Identify unmet demand.** Use [Kaldon's Discover phase](https://kaldon.io/features) to find the exact buying questions the market is asking but competitors are not answering. Write product data that answers those questions, then optimize for the platform where that demand is searching.
 
-If you want to automate the full sequence, start a [free trial of Kaldon Growth](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_optimize_product_listing_google_amazon_ai_agents_prioritization_framework_2026). You will get unmet-demand research, answer-level content generation, variant optimization, and AI-agent readiness audits in one workflow. No stacking subscriptions. No hiring agencies. One platform, $149/month, full pipeline.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_optimize_product_listing_google_amazon_ai_agents_prioritization_framework_2026) for monthly allowances and optional costs before you decide.
 
 For more on AI agent optimization tactics, see [Amazon, TikTok, and Walmart listing optimization prioritization](/blog/amazon-tiktok-walmart-listing-optimization-prioritization-framework) and [product data optimization for AI shopping agents](/blog/product-data-optimization-ai-shopping-agents-chatgpt-meta-muse-2026).
 

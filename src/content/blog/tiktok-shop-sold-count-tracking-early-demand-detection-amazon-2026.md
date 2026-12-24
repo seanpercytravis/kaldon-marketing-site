@@ -48,7 +48,7 @@ The workflow:
 4. **Flag acceleration.** If a product's daily velocity increased by 50% or more between two snapshots, flag it. A product that went from 200 units per day to 300 units per day is accelerating.
 5. **Cross-reference Amazon.** Search Amazon for the product by name, brand, or key features. Count the number of listings. Check review counts and Best Sellers Rank. If Amazon has fewer than 10 listings and none have more than 50 reviews, the market is open.
 
-[Kaldon](https://kaldon.io) automates this workflow in the Discover phase. It monitors TikTok Shop velocity, identifies acceleration, cross-references Amazon listings, and surfaces products where TikTok demand is proven but Amazon supply is incomplete. The system flags products during the opportunity window, not after saturation.
+Check the current listing fields and verified product attributes, then review the draft against platform rules before publishing.
 
 ## Distinguishing creator-driven bursts from durable trends
 
@@ -155,7 +155,7 @@ The full workflow:
 
 The workflow treats TikTok Shop as a leading indicator, not a sales channel. You are not trying to become a TikTok seller. You are using TikTok data to find products that will work on Amazon before Amazon sellers figure it out.
 
-[Start tracking TikTok Shop velocity with Kaldon's free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_sold_count_tracking_early_demand_detection_amazon_2026). The Discover phase surfaces high-velocity TikTok products with low Amazon competition, cross-references suppliers, and validates margin in one workflow.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_sold_count_tracking_early_demand_detection_amazon_2026) for monthly allowances and optional costs before you decide.
 
 ## Common mistakes when tracking TikTok Shop sold counts
 
@@ -187,7 +187,7 @@ TikTok Shop sold-count tracking works because TikTok demand proves itself before
 
 The workflow is scraping, velocity calculation, Amazon cross-reference, supplier validation, and launch. The mistakes are ignoring velocity, skipping supplier validation, and launching too late. The advantage is finding products during the opportunity window, not after saturation.
 
-[Kaldon](https://kaldon.io) automates the full workflow in the Discover phase. It monitors TikTok Shop velocity, identifies acceleration, cross-references Amazon listings, validates suppliers, and surfaces products where demand is proven but competition is low. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_sold_count_tracking_early_demand_detection_amazon_2026) and see which TikTok products are ready for Amazon launch this week.
+Check the current platform rule and the supplier's document for this exact SKU before publication or ordering. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_sold_count_tracking_early_demand_detection_amazon_2026) for monthly limits and optional costs.
 
 ## Frequently asked questions
 

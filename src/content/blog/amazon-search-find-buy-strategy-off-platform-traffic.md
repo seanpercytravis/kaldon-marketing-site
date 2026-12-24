@@ -79,7 +79,7 @@ If click share is high but conversion share is low, your listing is not converti
 
 As your branded SFB volume grows, Amazon begins associating your listing with related category keywords. Example: if 200 people search "[YourBrand] Tesla phone mount" and convert, Amazon infers your listing is relevant for "Tesla phone mount," "Model 3 phone holder," "magnetic car mount," and similar terms.
 
-Track your organic rank for 5-10 target category keywords using Helium 10, Jungle Scout, or Kaldon. You should see rank improvement within 7-14 days of sustained branded traffic. The lift is typically 10-30 positions for mid-competition keywords (search volume 1,000-5,000/month). High-competition keywords (20,000+/month) move slower because existing top-ranked listings have years of SFB history.
+Track your organic rank for 5-10 target category keywords using Helium 10, Jungle Scout, or Kaldon. Compare rank and qualified traffic over a consistent period. Movement varies by category and cannot be promised from branded traffic alone.
 
 This is where unmet-demand keywords outperform. If you target a keyword where existing listings have weak conversion rates (shoppers click 5 listings, read reviews, leave without buying), your clean SFB pattern from off-platform traffic will stand out. Amazon sees: "Every time someone searches this term and lands on this listing, they buy. Move it up."
 
@@ -162,7 +162,7 @@ The Launch phase includes Amazon listing optimization (title, bullets, A+ Conten
 
 The Grow phase tracks your Brand Analytics data and flags when branded search volume is increasing week-over-week, and when category keyword rank is lifting. You see cost per branded search, SFB conversion rate, and rank movement in one dashboard instead of toggling between TikTok Ads Manager, Amazon Seller Central, and Helium 10.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_search_find_buy_strategy_off_platform_traffic) and run the Discover phase on your category to find unmet-demand keywords where SFB will work faster than saturated terms.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_search_find_buy_strategy_off_platform_traffic) for monthly allowances and optional costs before you decide.
 
 ## The New Reality: AI Agents and SFB in 2026
 

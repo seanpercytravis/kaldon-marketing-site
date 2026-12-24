@@ -171,7 +171,7 @@ Measurement is moving beyond GA4 and website traffic. AI-originated direct-check
 
 Platform capabilities that track AI impressions, card position, offer position, feed attribution, assisted conversions, and AI-originated orders are more valuable than tools that only report sessions and click-through rate.
 
-[Kaldon](https://kaldon.io) tracks AI-channel attribution and feed-level conversion measurement across Amazon, Shopify, TikTok Shop, and Walmart. The platform validates product-card completeness, identifies missing required attributes, and monitors cross-channel pricing and availability mismatches. [Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_shopping_agent_product_card_optimization_amazon_shopify_tiktok_walmart_2026) to audit your product cards and fix feed errors before they block AI-shopping revenue.
+[Kaldon](https://kaldon.io) tracks AI-channel attribution and feed-level conversion measurement across Amazon, Shopify, TikTok Shop, and Walmart. The platform validates product-card completeness, identifies missing required attributes, and monitors cross-channel pricing and availability mismatches. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_shopping_agent_product_card_optimization_amazon_shopify_tiktok_walmart_2026) for monthly allowances and optional costs before you decide.
 
 ## Common Product-Card Optimization Mistakes
 

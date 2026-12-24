@@ -196,7 +196,7 @@ If the diagnostic shows a **demand problem**, do not waste time optimizing. Eith
 
 You can run the diagnostic on an existing listing in under 20 minutes. If you are planning a new launch, run it as a pre-launch checklist. Either way, the framework saves you weeks of guessing and hundreds of dollars in wasted ad spend.
 
-Ready to stop optimizing listings that should never have launched? [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_listing_performance_diagnostic_framework_demand_vs_optimization) and discover unmet demand in your category in under 10 minutes.
+Ready to stop optimizing listings that should never have launched? [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_listing_performance_diagnostic_framework_demand_vs_optimization) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

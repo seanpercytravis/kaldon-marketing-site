@@ -10,7 +10,7 @@ test('pricing presents one verified offer and no old plan chooser', async () => 
   assert.match(html, /Scale LOCK IN/);
   assert.match(html, /<h3[^>]*>Full analyses<\/h3>/);
   assert.match(html, /<h3[^>]*>Discovery scan attempts<\/h3>/);
-  assert.match(html, /0 included content credits/);
+  assert.match(html, /<p[^>]*>0<\/p>\s*<h3[^>]*>Content credits<\/h3>/);
   assert.match(html, /data-offer-fallback/);
   assert.match(html, /data-lock-in-entry/);
   assert.match(html, /data-event="pricing_final_cta"/);
@@ -47,7 +47,7 @@ test('comparison pages and legacy plan guides point to the current offer', async
     if (route.startsWith('vs/')) assert.ok(html.includes('data-offer-verified'), route);
   }
   const article = await page('blog/amazon-brand-strategy-product-ladder-framework-2026');
-  assert.ok(article.includes('aria-label="Pricing update"'));
+  assert.ok(article.includes('aria-label="Article date and current terms"'));
 });
 
 test('retired blog trials lead to pricing with original campaign intact', async () => {

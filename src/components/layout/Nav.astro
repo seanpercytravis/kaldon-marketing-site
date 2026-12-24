@@ -29,7 +29,6 @@ const navLoginUrl = appUrl('/login', 'nav');
           <button
             type="button"
             class="nav-link flex items-center gap-1 nav-dropdown-trigger"
-            aria-haspopup="true"
             aria-expanded="false"
             aria-controls="nav-menu-compare"
             data-dropdown-trigger
@@ -45,15 +44,15 @@ const navLoginUrl = appUrl('/login', 'nav');
           >
             <a href="/compare/research-tools" class="nav-drop-item">
               <span class="nav-drop-title">vs Research Tools</span>
-              <span class="nav-drop-sub">Why "find what's selling" tools stop short</span>
+              <span class="nav-drop-sub">Compare how each tool checks demand</span>
             </a>
             <a href="/compare/ecommerce-platforms" class="nav-drop-item">
               <span class="nav-drop-title">vs eCommerce Platforms</span>
-              <span class="nav-drop-sub">Shopify sells products. Kaldon builds them first</span>
+              <span class="nav-drop-sub">Decide what to build before opening a store</span>
             </a>
             <a href="/compare/doing-it-yourself" class="nav-drop-item">
               <span class="nav-drop-title">DIY vs Kaldon</span>
-              <span class="nav-drop-sub">8–20 weeks of work, collapsed into days</span>
+              <span class="nav-drop-sub">Compare the work, costs and trade-offs</span>
             </a>
           </div>
         </div>
@@ -61,7 +60,6 @@ const navLoginUrl = appUrl('/login', 'nav');
           <button
             type="button"
             class="nav-link flex items-center gap-1 nav-dropdown-trigger"
-            aria-haspopup="true"
             aria-expanded="false"
             aria-controls="nav-menu-use-cases"
             data-dropdown-trigger
@@ -77,15 +75,15 @@ const navLoginUrl = appUrl('/login', 'nav');
           >
             <a href="/use-cases/new-sellers" class="nav-drop-item">
               <span class="nav-drop-title">New Sellers</span>
-              <span class="nav-drop-sub">From market gap to your first product</span>
+              <span class="nav-drop-sub">Check your idea before ordering stock</span>
             </a>
             <a href="/use-cases/existing-brands" class="nav-drop-item">
               <span class="nav-drop-title">Existing Brands</span>
-              <span class="nav-drop-sub">VET · DISCOVER · EXPAND · three modes</span>
+              <span class="nav-drop-sub">Choose what to add to your product line</span>
             </a>
             <a href="/use-cases/agencies" class="nav-drop-item">
               <span class="nav-drop-title">Agencies</span>
-              <span class="nav-drop-sub">Ship client products in hours, not weeks</span>
+              <span class="nav-drop-sub">Show clients the evidence for each decision</span>
             </a>
           </div>
         </div>
@@ -201,7 +199,18 @@ const navLoginUrl = appUrl('/login', 'nav');
     });
 
     nav.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape' && !menu.classList.contains('hidden')) {
+      if (menu.classList.contains('hidden')) return;
+      if (event.key === 'Tab') {
+        const last = Array.from(menu.querySelectorAll('a')).at(-1);
+        if (event.shiftKey && document.activeElement === menuToggle) {
+          event.preventDefault();
+          last?.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          menuToggle?.focus();
+        }
+      }
+      if (event.key === 'Escape') {
         menuToggle.click();
         menuToggle.focus();
       }
@@ -213,6 +222,7 @@ const navLoginUrl = appUrl('/login', 'nav');
         menu.classList.add('hidden');
         nav.setAttribute('data-mobile-open', 'false');
         menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Open menu');
         menuIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />';
         document.body.style.overflow = '';
       });
@@ -247,10 +257,25 @@ const navLoginUrl = appUrl('/login', 'nav');
       const panel = dd.querySelector('[data-dropdown-panel]');
       if (!trigger || !panel) return;
 
+      // Keep keyboard, mouse and announced state in sync, including on Escape.
+      let leaveTimer;
+      dd.addEventListener('pointerenter', (event) => {
+        if (event.pointerType !== 'mouse') return;
+        clearTimeout(leaveTimer);
+        if (!Array.from(dropdowns).some(other => other !== dd && other.contains(document.activeElement))) openDropdown(dd, false);
+      });
+      dd.addEventListener('pointerleave', () => {
+        leaveTimer = setTimeout(() => {
+          if (!dd.contains(document.activeElement)) closeDropdown(dd, false);
+        }, 160);
+      });
+      dd.addEventListener('focusout', event => {
+        if (!dd.contains(event.relatedTarget)) closeDropdown(dd, false);
+      });
       trigger.addEventListener('click', (e) => {
         e.preventDefault();
         const isOpen = dd.getAttribute('data-open') === 'true';
-        if (isOpen) closeDropdown(dd, false);
+        if (isOpen && !(e.detail && trigger.matches(':hover') && matchMedia('(hover: hover)').matches)) closeDropdown(dd, false);
         else openDropdown(dd, false);
       });
 

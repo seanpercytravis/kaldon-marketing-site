@@ -89,7 +89,7 @@ Here is the complete biweekly workflow for Amazon Sponsored Products (and Walmar
 
 This cycle turns wasted ad spend into product intelligence. Every dollar you save by blocking irrelevant queries funds the research that uncovers your next profitable SKU. Most sellers treat negative keywords as a cost-control tactic. Operators who understand unmet demand treat negative keywords as a discovery engine.
 
-If you want to automate steps 6–9 (thematic analysis, unmet demand scoring, cross-platform validation), [start a free trial of Kaldon Growth](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_sponsored_products_negative_keywords_july_2026_unmet_demand). The Discover phase ingests your negative keyword lists, maps them to search volume and conversion data, and surfaces ranked opportunities with estimated TAM and margin. You still own the final launch decision, but you skip the manual spreadsheet work and get to product validation 10x faster.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_sponsored_products_negative_keywords_july_2026_unmet_demand) for monthly allowances and optional costs before you decide.
 
 ## How Negative Keywords Interact with Amazon's 75-Character Title Limit (July 27, 2026)
 
@@ -125,7 +125,7 @@ Amazon Sponsored Products negative keywords are a cost-control lever and a produ
 
 Kaldon automates the workflow: ingest your negative keyword lists, map them to search volume and conversion data, score opportunities by TAM and margin, and surface the top 3–5 product ideas worth developing. You skip the manual thematic analysis and spreadsheet tagging. You get ranked, validated opportunities in minutes instead of days. The [Discover phase](/blog/find-winning-ecommerce-product-unmet-demand-playbook) turns ad inefficiency into product intelligence, and the [Build phase](https://kaldon.io/features) helps you validate margin, source suppliers, and ship the SKU in 60–90 days.
 
-If you are already running Amazon Sponsored Products and pulling search term reports, you are sitting on unmet demand data. You just need a system to extract it. [Start a free trial of Kaldon Growth](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_sponsored_products_negative_keywords_july_2026_unmet_demand) and connect your Amazon Ads account. Kaldon will analyze your last 90 days of search terms, flag wasted spend, recommend negative keywords, and show you which blocked queries represent the strongest product opportunities. You stay in control of every launch decision. Kaldon just gives you the data to make better ones, faster.
+If you are already running Amazon Sponsored Products and pulling search term reports, you are sitting on unmet demand data. You just need a system to extract it. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_sponsored_products_negative_keywords_july_2026_unmet_demand) for monthly allowances and optional costs before you decide.
 
 For a deeper dive into calculating real ad costs and margin before you launch, see [Product Research ROI: Real Ad Costs & Margin Calculation 2026](/blog/product-research-roi-real-ad-costs-margin-calculation-2026). For cross-platform unmet demand workflows spanning Amazon, Walmart, and TikTok, see [Spot Unmet Demand on Amazon, Walmart & TikTok](/blog/spot-unmet-demand-amazon-walmart-tiktok).
 

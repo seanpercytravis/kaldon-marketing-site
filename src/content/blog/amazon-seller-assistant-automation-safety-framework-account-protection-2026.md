@@ -170,7 +170,7 @@ Amazon Seller Assistant, Claude, Amazon Quick, Shopify Sidekick, and category-sp
 
 A unified platform like [Kaldon](https://kaldon.io) runs the full product-launch pipeline (research, content, visuals, social, store, growth) under one permission model, one audit trail, and one rollback system. That eliminates the *"Which assistant changed this listing, and where is the log?"* problem. It also eliminates the *"I connected three AI tools, and now I don't know which one has access to what data"* problem.
 
-The cost comparison is material: a premium DIY stack (Jungle Scout Brand Owner, Helium 10 Diamond, ChatGPT Pro, Jasper Business, Canva Teams, Adobe CC, Midjourney, Later Agency, Hootsuite Business, Shopify Advanced, premium apps, plus per-launch services like pro photography, listing agencies, and brand studios) runs $18,000 to $50,000+ per year. [Kaldon Growth](https://kaldon.io/pricing) is $149/mo and covers the whole pipeline. More importantly, it does so under a single safety framework instead of requiring you to audit six SaaS platforms and three freelance services.
+The cost comparison is material: a premium DIY stack (Jungle Scout Brand Owner, Helium 10 Diamond, ChatGPT Pro, Jasper Business, Canva Teams, Adobe CC, Midjourney, Later Agency, Hootsuite Business, Shopify Advanced, premium apps, plus per-launch services like pro photography, listing agencies, and brand studios) runs $18,000 to $50,000+ per year. More importantly, it does so under a single safety framework instead of requiring you to audit six SaaS platforms and three freelance services. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 The core operational advantage is not cost. It is **avoiding the multi-system permission and audit problem** that makes automation errors harder to prevent, detect, and reverse.
 
@@ -212,7 +212,7 @@ The Grow phase includes advertising, pricing, and inventory automation, but with
 
 Most importantly, Kaldon maintains a single permission model, a single audit trail, and a single rollback system across the full pipeline. That makes it operationally simpler to deploy AI safely than stitching together six SaaS platforms and three freelance services.
 
-[Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_seller_assistant_automation_safety_framework_account_protection_2026) to see the full 5-phase framework.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_seller_assistant_automation_safety_framework_account_protection_2026) for monthly allowances and optional costs before you decide.
 
 ## FAQ
 

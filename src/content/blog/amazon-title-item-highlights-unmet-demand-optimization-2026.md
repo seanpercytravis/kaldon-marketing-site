@@ -211,7 +211,7 @@ To preserve control:
 
 For high-volume catalogs, this becomes a content-governance problem. Sellers need alerting ("X titles need review in the next 3 days") and role-based approvals (e.g., category manager reviews AI recommendations for their vertical before approval).
 
-[Kaldon Growth](https://kaldon.io/pricing) integrates with Seller Central to surface pending AI recommendations alongside original demand-signal keywords, so approvers can see which rewrites preserve positioning and which do not. This reduces the risk of accidentally approving a title that kills conversion.
+This reduces the risk of accidentally approving a title that kills conversion. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## What Happens to Rankings When Keywords Move from Title to Item Highlights
 

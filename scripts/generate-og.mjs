@@ -4,7 +4,7 @@
 // Fonts are the actual self-hosted woff2 files from public/fonts/ so OG
 // images match on-site typography.
 
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { readdirSync, readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import satori from 'satori';
@@ -15,24 +15,43 @@ const root = join(__dirname, '..');
 
 // Pages. slug is the output filename; the URL path is derived from slug.
 const pages = [
-  { slug: 'home', kicker: 'AI-Powered Product Creation Platform', title: 'Products the market is demanding that nobody\'s making yet.' },
-  { slug: 'pricing', kicker: 'Pricing', title: 'Premium intelligence. Accessible pricing.' },
-  { slug: 'features', kicker: 'Features', title: 'Everything you need to create new products from market demand.' },
-  { slug: 'how-it-works', kicker: 'How It Works', title: 'From market gap to shipped product. Five phases.' },
-  { slug: 'about', kicker: 'About', title: 'Built by sellers who were tired of cloning what\'s already selling.' },
-  { slug: 'demo', kicker: 'Demo', title: 'Watch Kaldon create a new product. end to end.' },
-  { slug: 'blog', kicker: 'Blog', title: 'eCommerce intelligence, unpacked.' },
-  { slug: 'who-its-for', kicker: "Who It's For", title: 'Three profiles. One creation pipeline.' },
+  { slug: 'home', kicker: 'Product discovery', title: 'What will buyers choose your product for?' },
+  { slug: 'pricing', kicker: 'Pricing', title: 'See the monthly price, what you get and what costs extra.' },
+  { slug: 'features', kicker: 'Features', title: 'From buyer feedback to a supplier brief and a listing.' },
+  { slug: 'how-it-works', kicker: 'How It Works', title: 'Five steps from a product idea to a live offer.' },
+  { slug: 'about', kicker: 'About', title: 'Why Kaldon starts with buyer complaints.' },
+  { slug: 'demo', kicker: 'Demo', title: 'See how a buyer complaint can shape a product.' },
+  { slug: 'blog', kicker: 'Blog', title: 'Practical guides to finding and launching products.' },
+  { slug: 'who-its-for', kicker: "Who It's For", title: 'How new sellers, brands and agencies use Kaldon.' },
   { slug: 'use-cases-new-sellers', kicker: 'For New Sellers', title: 'From market gap to your first product.' },
   { slug: 'use-cases-existing-brands', kicker: 'For Existing Brands', title: 'Vet your current products. Ship the next ones.' },
-  { slug: 'use-cases-agencies', kicker: 'For Agencies', title: 'Ship new products for clients. In hours, not weeks.' },
+  { slug: 'use-cases-agencies', kicker: 'For Agencies', title: 'Show your client which idea to test and why.' },
   { slug: 'compare-research-tools', kicker: 'Category Comparison', title: 'Kaldon vs traditional research tools' },
   { slug: 'compare-ecommerce-platforms', kicker: 'Category Comparison', title: 'Kaldon vs eCommerce platforms' },
   { slug: 'compare-doing-it-yourself', kicker: 'Category Comparison', title: 'Kaldon vs doing it yourself' },
   { slug: 'vs-helium-10', kicker: 'Compare', title: 'Helium 10 vs Kaldon' },
   { slug: 'vs-jungle-scout', kicker: 'Compare', title: 'Jungle Scout vs Kaldon' },
   { slug: 'vs-shopify', kicker: 'Compare', title: 'Shopify vs Kaldon' },
+  { slug: 'contact', kicker: 'Contact', title: 'Get help with your report, plan or account.' },
+  { slug: 'terms', kicker: 'Policies', title: 'Kaldon terms of service' },
+  { slug: 'privacy', kicker: 'Policies', title: 'Kaldon privacy policy' },
+  { slug: '404', kicker: 'Kaldon', title: 'Find your way back to Kaldon.' },
 ];
+
+// Article previews use the same source as the page. No separate price or offer copy.
+const articles = join(root, 'src/content/blog');
+for (const file of readdirSync(articles).filter(name => name.endsWith('.md'))) {
+  const front = readFileSync(join(articles, file), 'utf8').split('\n---')[0];
+  const title = JSON.parse(front.match(/^title: (.+)$/m)[1]);
+  pages.push({ slug: 'blog-' + file.slice(0, -3), kicker: 'Seller guide', title });
+}
+for (const [slug, title] of Object.entries({
+  'true-cost-ecommerce-product-launch-2026': 'How to build a budget for a product launch',
+  'how-to-find-winning-product-sell-online-2026': 'What to check before choosing a product',
+  'amazon-to-dtc-build-brand-beyond-marketplace': 'How to take an Amazon brand to your own store',
+  'helium-10-vs-jungle-scout-vs-kaldon': 'Helium 10, Jungle Scout or Kaldon?',
+  'what-ai-product-research-actually-looks-like': 'Inside a product research report',
+})) pages.push({ slug: 'blog-' + slug, kicker: 'Seller guide', title });
 
 // Load fonts as ArrayBuffers for Satori.
 const satoshiMediumPath = join(root, 'public/fonts/satoshi/Satoshi-Medium.woff2');
@@ -105,7 +124,7 @@ function template({ kicker, title }) {
                     width: '56px',
                     height: '56px',
                     borderRadius: '12px',
-                    background: '#00D4FF',
+                    background: '#B5B5C8',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -150,7 +169,7 @@ function template({ kicker, title }) {
                           letterSpacing: '0.06em',
                           textTransform: 'uppercase',
                         },
-                        children: 'AI-Powered Product Creation',
+                        children: 'Product research and launch',
                       },
                     },
                   ],
@@ -177,7 +196,7 @@ function template({ kicker, title }) {
                   style: {
                     fontFamily: 'JetBrains Mono',
                     fontSize: '18px',
-                    color: '#FFB800',
+                    color: '#B5B5C8',
                     letterSpacing: '0.08em',
                     textTransform: 'uppercase',
                   },
@@ -189,7 +208,7 @@ function template({ kicker, title }) {
                 props: {
                   style: {
                     fontFamily: 'Satoshi',
-                    fontSize: title.length > 60 ? '56px' : '72px',
+                    fontSize: title.length > 128 ? '40px' : title.length > 86 ? '48px' : title.length > 60 ? '56px' : '68px',
                     fontWeight: 500,
                     color: '#F5F5F7',
                     letterSpacing: '-0.025em',
@@ -247,11 +266,11 @@ function template({ kicker, title }) {
                           width: '8px',
                           height: '8px',
                           borderRadius: '50%',
-                          background: '#00D4FF',
+                          background: '#B5B5C8',
                         },
                       },
                     },
-                    'Signals streaming',
+                    'Product research',
                   ],
                 },
               },

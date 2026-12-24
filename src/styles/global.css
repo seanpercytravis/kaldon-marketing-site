@@ -52,12 +52,12 @@
   --signal-glow: rgba(0, 212, 255, 0.15);
   --gold: #FFB800;
   --gold-hover: #FFC633;
-  --ghost: #8B8BA3;
+  --ghost: #B5B5C8;
   --chalk: #F5F5F7;
   --text-secondary: #C8CAD3;
   /* text-quaternary is for DECORATIVE / structural use only (numerals with
      aria-hidden, table dashes, non-critical separators). Contrast ≈ 2.5:1 on
-     Void. do not use for readable body text. Use --ghost (#8B8BA3, ~5.8:1)
+     Void. do not use for readable body text. Use --ghost (#B5B5C8, ~5.8:1)
      for any actual content. */
   --text-quaternary: rgba(139, 139, 163, 0.55);
   --hairline: rgba(255, 255, 255, 0.06);
@@ -438,14 +438,11 @@
     transform: translateY(-4px);
     transition: opacity 150ms var(--ease-out-quad), visibility 150ms linear, transform 150ms var(--ease-out-quad);
   }
-  .nav-dropdown:hover > .nav-dropdown-panel,
-  .nav-dropdown:focus-within > .nav-dropdown-panel,
   .nav-dropdown[data-open="true"] > .nav-dropdown-panel {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
   }
-  .nav-dropdown:hover > .nav-dropdown-trigger .nav-dropdown-chevron,
   .nav-dropdown[data-open="true"] > .nav-dropdown-trigger .nav-dropdown-chevron {
     transform: rotate(180deg);
   }
@@ -520,4 +517,25 @@
     scroll-behavior: auto !important;
   }
   .pulse-dot { animation: none; }
+}
+
+/* Keep anchored content clear of the fixed header, including keyboard jumps. */
+html { scroll-padding-top: 6rem; }
+main { min-width: 0; overflow-wrap: anywhere; }
+main :is(h1,h2,h3) { text-wrap: balance; }
+main :is(p,li) { text-wrap: pretty; }
+main :is(a,button,summary), footer a { touch-action: manipulation; }
+main :is(.btn-primary,.btn-secondary) { min-height: 44px; max-width: 100%; height: auto; white-space: normal; padding-block: 12px; text-align: center; line-height: 1.35; }
+main .btn-large { min-height: 52px; }
+footer li a, footer li button { display: inline-flex; align-items: center; min-height: 44px; }
+footer ul > li + li { margin-top: 0 !important; }
+footer li a:hover, footer li a:focus-visible { text-decoration: underline; text-underline-offset: .22em; }
+:where(.legal-doc,.legal-card) :is(p,li) { font-size: 1rem; line-height: 1.7; }
+.legal-index a { display: flex; align-items: center; min-height: 44px; padding: 8px 0; color: var(--chalk); text-decoration: underline; text-underline-offset: 4px; }
+.legal-index a:hover { text-decoration-thickness: 2px; }
+@media (max-width: 639px) {
+  .section-spacing { padding-block: 48px; }
+  .section-spacing-lg { padding-block: 64px; }
+  .legal-card { padding: 18px !important; }
+  main :is(h1,h2,h3) { hyphens: auto; }
 }

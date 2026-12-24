@@ -1,544 +1,131 @@
 ---
 import BaseLayout from './BaseLayout.astro';
-import PageHero from '../components/ui/PageHero.astro';
-import Button from '../components/ui/Button.astro';
 import { appUrl } from '../lib/urls';
 
+interface Point { title: string; body: string; source?: string; sourceLabel?: string }
+interface Criterion { question: string; alternative: string; kaldon: string; test: string; source?: string; sourceLabel?: string }
 interface Props {
   title: string;
   description: string;
   competitor: string;
-  verdict: string;
   tagline: string;
-  kaldonTagline: string;
-  features: Array<{ name: string; competitor: string; kaldon: string }>;
-  kaldonAdvantages: Array<{ title: string; description: string }>;
-  competitorAdvantages: Array<{ title: string; description: string }>;
-  chooseCompetitor: Array<string>;
-  chooseKaldon: Array<string>;
-  migrationTitle: string;
-  migrationBody: string;
-  migrationSteps: string[];
+  verdict: string;
+  criteria: Criterion[];
+  alternativeStrengths: Point[];
+  kaldonFit: Point[];
+  nextSteps: string[];
   faqs: Array<{ q: string; a: string }>;
-  structuredData?: object[];
 }
-
-const {
-  title,
-  description,
-  competitor,
-  verdict,
-  tagline,
-  kaldonTagline,
-  features,
-  kaldonAdvantages,
-  competitorAdvantages,
-  chooseCompetitor,
-  chooseKaldon,
-  migrationTitle,
-  migrationBody,
-  migrationSteps,
-  faqs,
-  structuredData = [],
-} = Astro.props;
-
-// Auto-extend with a SoftwareApplication schema specific to this comparison.
-// Search engines use this to surface Kaldon as an alternative in competitor
-// queries (e.g. "jungle scout alternative").
-// Campaign slug derived from /vs/{competitor} path, e.g. "vs_helium_10"
-const vsSlug = Astro.url.pathname.replace(/\/$/, '').split('/').pop() ?? 'vs';
-const compareCampaign = Astro.url.pathname.includes('/compare/')
-  ? `compare_${vsSlug.replace(/-/g, '_')}`
-  : `vs_${vsSlug.replace(/-/g, '_')}`;
-
-const softwareAppSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'SoftwareApplication',
-  name: 'Kaldon',
-  applicationCategory: 'BusinessApplication',
-  applicationSubCategory: 'eCommerce Intelligence',
-  operatingSystem: 'Web',
-  url: 'https://kaldon.io',
-  description: `Kaldon is an AI-powered eCommerce intelligence platform that replaces ${competitor} and the full creation stack. ${kaldonTagline}`,
-  offers: {
-    '@type': 'Offer',
-    price: '119',
-    priceCurrency: 'USD',
-    priceValidUntil: '2027-12-31',
-    availability: 'https://schema.org/InStock',
-  },
-  publisher: {
-    '@type': 'Organization',
-    '@id': 'https://kaldon.io/#org',
-    name: 'Kaldon',
-    url: 'https://kaldon.io',
-    logo: 'https://kaldon.io/images/logos/kaldon-logo-dark.svg',
-  },
-};
-const allStructuredData = [softwareAppSchema, ...structuredData];
-
-function renderStatus(val: string): string {
-  if (val === 'yes') {
-    return '<svg class="w-4 h-4 mx-auto" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10.5 L8 14.5 L16 6" stroke="#F5F5F7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>';
-  }
-  if (val === 'no') {
-    return '<span class="text-text-quaternary text-sm" aria-hidden="true">. </span><span class="sr-only">Not included</span>';
-  }
-  if (val === 'partial') {
-    return '<span class="font-mono text-xs" style="color: var(--gold);">Partial</span>';
-  }
-  return `<span class="text-sm" style="color: var(--ghost);">${val}</span>`;
-}
+const { title, description, competitor, tagline, verdict, criteria, alternativeStrengths, kaldonFit, nextSteps, faqs } = Astro.props;
+const slug = Astro.url.pathname.replace(/\/$/, '').split('/').pop() ?? 'comparison';
+const campaign = `${Astro.url.pathname.startsWith('/vs/') ? 'vs' : 'compare'}_${slug.replace(/-/g, '_')}`;
+const reportUrl = appUrl('/discover/example-report', `${campaign}_example`);
+const offerUrl = appUrl('/pricing', campaign, { extra: { coupon: 'LOCK IN' } });
+const structuredData = [{
+  '@context': 'https://schema.org', '@type': 'Article', headline: title, description,
+  author: { '@type': 'Organization', '@id': 'https://kaldon.io/#org' },
+  mainEntityOfPage: `https://kaldon.io${Astro.url.pathname.replace(/\/$/, '')}`,
+}, {
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+}];
 ---
-
-<BaseLayout title={title} description={description} structuredData={allStructuredData}>
-  <PageHero kicker="Compare" headline={`${competitor} vs Kaldon`} subhead={tagline} />
-
-  <!-- Quick Verdict -->
-  <section class="pb-12 md:pb-16" style="background: var(--void);">
-    <div class="container-custom max-w-3xl">
-      <div class="rounded-card p-8" style="background: var(--deep-space); border: 1px solid var(--hairline); border-left: 2px solid var(--signal);">
-        <span class="kicker" style="color: var(--signal); margin-bottom: 10px;">Quick Verdict</span>
-        <p class="text-body-lg" style="color: var(--chalk); line-height: 1.55; letter-spacing: -0.005em;">{verdict}</p>
+<BaseLayout title={title} description={description} structuredData={structuredData}>
+  <section class="section-spacing" style="background: var(--void);">
+    <div class="container-custom max-w-5xl">
+      <p class="kicker">Decision guide</p>
+      <h1 class="font-display text-chalk mt-3" style="font-size: clamp(40px, 5.5vw, 60px); line-height: 1.08; letter-spacing: -0.022em;">{competitor} vs Kaldon</h1>
+      <p class="text-body-lg text-ghost mt-5 max-w-3xl">{tagline}</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a class="btn-primary min-h-11" href={reportUrl} data-event={`${campaign}_example_click`}>Inspect an example report <span aria-hidden="true">→</span></a>
+        <a class="secondary-link" href="#decision-criteria">Compare the fit</a>
+      </div>
+      <p class="mt-3 text-sm text-ghost">The example is free to read without an account. It shows a candidate analysis, not proof of sales.</p>
+    </div>
+  </section>
+  <section class="pb-12" style="background: var(--void);">
+    <div class="container-custom max-w-5xl">
+      <div class="border border-hairline rounded-card p-6 sm:p-8" style="background: var(--deep-space);">
+        <h2 class="font-display text-xl text-chalk">The short answer</h2>
+        <p class="text-ghost mt-3 leading-relaxed max-w-3xl">{verdict}</p>
       </div>
     </div>
   </section>
-
-  <!-- Feature comparison -->
-  <section class="section-spacing" style="background: var(--void);">
-    <div class="container-custom max-w-4xl">
-      <header class="text-center mb-10">
-        <span class="kicker">Feature Comparison</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          Side by side
-        </h2>
-      </header>
-      <div class="comparison-wrap">
-        <table class="comparison-table">
-          <thead>
-            <tr>
-              <th class="sticky-col">Feature</th>
-              <th>{competitor}</th>
-              <th class="highlight">Kaldon</th>
-            </tr>
-          </thead>
-          <tbody>
-            {features.map((f) => (
-              <tr>
-                <td class="sticky-col">{f.name}</td>
-                <td set:html={renderStatus(f.competitor)} />
-                <td class="highlight" set:html={renderStatus(f.kaldon)} />
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <!-- Pricing side-by-side -->
-  <section class="section-spacing" style="background: var(--void);">
-    <div class="container-custom max-w-4xl">
-      <header class="text-center mb-10">
-        <span class="kicker">Pricing</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          What to include in your budget
-        </h2>
-      </header>
-      <div class="grid md:grid-cols-2 gap-4">
-        <div class="rounded-card p-8 text-center" style="background: var(--deep-space); border: 1px solid var(--hairline);">
-          <h3 class="font-display" style="font-weight: 500; font-size: 15px; color: var(--ghost); letter-spacing: -0.005em;">{competitor}</h3>
-          <p class="mt-3 text-body-sm" style="color: var(--ghost);">Check your current plan, user limits and paid add-ons. Count only the tools you will actually replace.</p>
-        </div>
-        <div class="compare-pricing-kaldon rounded-card p-8 text-center relative">
-          <h3 class="font-display" style="font-weight: 500; font-size: 15px; color: var(--gold); letter-spacing: -0.005em;">Kaldon</h3>
-          <div data-offer-verified hidden>
-            <p class="font-display mt-3 text-3xl text-chalk">Scale LOCK IN · $97/month</p>
-            <p class="mt-2 text-body-sm text-ghost">New paid subscriptions get 2 full analyses and 2 scan attempts per paid month. Extra reports are $39.99 each. No credits included. Packs start at $19.</p>
-          </div>
-          <a href="/pricing" class="inline-flex items-center min-h-11 underline text-chalk">Check pricing and renewal terms</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- What Kaldon Does That They Don't -->
-  <section class="section-spacing" style="background: var(--void);">
-    <div class="container-custom max-w-4xl">
-      <header class="text-center mb-10">
-        <span class="kicker">Only in Kaldon</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          What Kaldon does that {competitor} doesn't
-        </h2>
-      </header>
-      <div class="grid md:grid-cols-2 gap-4">
-        {kaldonAdvantages.map((adv) => (
-          <div class="advantage-card">
-            <svg class="adv-check" width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-              <path d="M4 10.5 L8 14.5 L16 6" stroke="#FFB800" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-            <div>
-              <h3 class="adv-title">{adv.title}</h3>
-              <p class="adv-desc">{adv.description}</p>
+  <section id="decision-criteria" class="section-spacing" style="background: var(--void);">
+    <div class="container-custom max-w-5xl">
+      <p class="kicker">How to decide</p>
+      <h2 class="font-display text-chalk mt-2 text-3xl sm:text-4xl">Compare the work you need to do</h2>
+      <p class="text-ghost mt-3 max-w-3xl">Product access and limits can change. Use these questions with your current plan and the linked product sources.</p>
+      <div class="mt-8 space-y-4">
+        {criteria.map((row) => (
+          <article class="border border-hairline rounded-card p-5 sm:p-7" style="background: var(--deep-space);">
+            <h3 class="font-display text-xl text-chalk">{row.question}</h3>
+            <div class="grid sm:grid-cols-2 gap-5 mt-5">
+              <div><p class="font-mono text-xs uppercase tracking-wider text-ghost">{competitor}</p><p class="text-ghost mt-2 leading-relaxed">{row.alternative}</p></div>
+              <div><p class="font-mono text-xs uppercase tracking-wider text-chalk">Kaldon</p><p class="text-ghost mt-2 leading-relaxed">{row.kaldon}</p></div>
             </div>
-          </div>
+            <p class="text-sm text-chalk mt-5 border-t border-hairline pt-4"><strong>Check:</strong> {row.test}</p>
+            {row.source && <a class="source-link" href={row.source} target="_blank" rel="noopener noreferrer">{row.sourceLabel ?? `${competitor} product source`} <span aria-hidden="true">↗</span></a>}
+          </article>
         ))}
       </div>
     </div>
   </section>
-
-  <!-- What They Do That Kaldon Doesn't -->
   <section class="section-spacing" style="background: var(--void);">
-    <div class="container-custom max-w-4xl">
-      <header class="text-center mb-10">
-        <span class="kicker">Honest trade-offs</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          What {competitor} does that Kaldon doesn't
-        </h2>
-      </header>
-      <div class="grid md:grid-cols-2 gap-4">
-        {competitorAdvantages.map((adv) => (
-          <div class="advantage-card">
-            <svg class="adv-check" width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true" style="color: var(--ghost);">
-              <circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.5" />
-              <path d="M7 10 L13 10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-            </svg>
-            <div>
-              <h3 class="adv-title">{adv.title}</h3>
-              <p class="adv-desc">{adv.description}</p>
-            </div>
-          </div>
-        ))}
+    <div class="container-custom max-w-5xl grid md:grid-cols-2 gap-8">
+      <div>
+        <p class="kicker">Where the alternative fits</p>
+        <h2 class="font-display text-chalk mt-2 text-2xl sm:text-3xl">Keep {competitor} when…</h2>
+        <div class="mt-6 space-y-5">{alternativeStrengths.map((point) => <div class="border-t border-hairline pt-4"><h3 class="font-display text-lg text-chalk">{point.title}</h3><p class="text-ghost mt-2 leading-relaxed">{point.body}</p>{point.source && <a class="source-link" href={point.source} target="_blank" rel="noopener noreferrer">{point.sourceLabel ?? 'See product source'} <span aria-hidden="true">↗</span></a>}</div>)}</div>
+      </div>
+      <div>
+        <p class="kicker">Where Kaldon fits</p>
+        <h2 class="font-display text-chalk mt-2 text-2xl sm:text-3xl">Consider Kaldon when…</h2>
+        <div class="mt-6 space-y-5">{kaldonFit.map((point) => <div class="border-t border-hairline pt-4"><h3 class="font-display text-lg text-chalk">{point.title}</h3><p class="text-ghost mt-2 leading-relaxed">{point.body}</p></div>)}</div>
       </div>
     </div>
   </section>
-
-  <!-- Who should choose what -->
-  <section class="section-spacing" style="background: var(--void);">
-    <div class="container-custom max-w-4xl">
-      <header class="text-center mb-10">
-        <span class="kicker">Decision Guide</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          Who should choose what
-        </h2>
-      </header>
-      <div class="grid md:grid-cols-2 gap-4">
-        <div class="choose-card">
-          <p class="choose-label">Choose {competitor} if you…</p>
-          <ul class="choose-list">
-            {chooseCompetitor.map((item) => (
-              <li>{item}</li>
-            ))}
-          </ul>
-        </div>
-        <div class="choose-card choose-kaldon">
-          <p class="choose-label" style="color: var(--gold);">Choose Kaldon if you…</p>
-          <ul class="choose-list">
-            {chooseKaldon.map((item) => (
-              <li>{item}</li>
-            ))}
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Migration path -->
   <section class="section-spacing" style="background: var(--void);">
     <div class="container-custom max-w-3xl">
-      <header class="text-center mb-10">
-        <span class="kicker">Migration Path</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          {migrationTitle}
-        </h2>
-        <p class="mt-4 text-body-lg" style="color: var(--ghost);">{migrationBody}</p>
-      </header>
-      <ol class="migration-steps">
-        {migrationSteps.map((step, i) => (
-          <li>
-            <span class="migration-num">{String(i + 1).padStart(2, '0')}</span>
-            <span class="migration-text">{step}</span>
-          </li>
-        ))}
-      </ol>
+      <p class="kicker">A practical test</p>
+      <h2 class="font-display text-chalk mt-2 text-3xl sm:text-4xl">Try one product before switching tools</h2>
+      <ol class="mt-6 space-y-3">{nextSteps.map((step, i) => <li class="flex gap-4 border border-hairline rounded-card p-5" style="background: var(--deep-space);"><span class="font-mono text-chalk" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><span class="text-ghost leading-relaxed">{step}</span></li>)}</ol>
     </div>
   </section>
-
-  <!-- FAQ -->
   <section class="section-spacing" style="background: var(--void);">
     <div class="container-custom max-w-3xl">
-      <header class="text-center mb-10">
-        <span class="kicker">FAQ</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          Frequently asked questions
-        </h2>
-      </header>
-      <div class="space-y-3">
-        {faqs.map((faq) => (
-          <details class="faq-item" name="compare-faq">
-            <summary class="faq-summary">
-              <span class="faq-q">{faq.q}</span>
-              <svg class="faq-chevron w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-              </svg>
-            </summary>
-            <div class="faq-answer"><p>{faq.a}</p></div>
-          </details>
-        ))}
+      <p class="kicker">Cost and use</p>
+      <h2 class="font-display text-chalk mt-2 text-3xl sm:text-4xl">What would you pay each month?</h2>
+      <p class="text-ghost mt-4 leading-relaxed">Compare your current plan and add-ons against the reports and tools you actually need. Kaldon offers one subscription to new buyers. Check current eligibility, renewal terms, included use and optional costs on the pricing page.</p>
+      <div data-offer-verified hidden class="mt-5 border border-hairline rounded-card p-5" style="background: var(--deep-space);">
+        <p class="text-chalk font-medium">Scale LOCK IN · $97 USD per month</p>
+        <p class="text-ghost mt-2">For eligible new paid subscriptions: 2 full analyses and 2 separate discovery scan attempts each paid month. No content credits are included. Extra analyses are $39.99 each; optional credits start at $19 for 100. The rate lasts while the monthly Scale subscription stays active. Canceling or switching ends it.</p>
+      </div>
+      <a class="secondary-link mt-4" href="/pricing">Read current pricing and renewal terms</a>
+    </div>
+  </section>
+  <section class="section-spacing" style="background: var(--void);">
+    <div class="container-custom max-w-3xl">
+      <p class="kicker">Questions</p>
+      <h2 class="font-display text-chalk mt-2 text-3xl sm:text-4xl">Before you choose</h2>
+      <div class="mt-6 space-y-3">{faqs.map((faq) => <details class="border border-hairline rounded-card" style="background: var(--deep-space);"><summary class="cursor-pointer min-h-[52px] p-5 text-chalk font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold rounded-card">{faq.q}</summary><p class="text-ghost px-5 pb-5 leading-relaxed">{faq.a}</p></details>)}</div>
+    </div>
+  </section>
+  <section class="section-spacing-lg" style="background: var(--void);">
+    <div class="container-custom max-w-3xl">
+      <h2 class="font-display text-chalk text-3xl sm:text-4xl">See the evidence, then decide.</h2>
+      <p class="text-ghost mt-4">Read the example report, inspect its assumptions and open questions, then check the current Scale offer if the workflow fits.</p>
+      <p data-offer-verified hidden class="text-ghost mt-4 text-sm">Eligible new paid subscriptions: $97 USD monthly, 2 full analyses, 2 separate scan attempts, 0 content credits. Extra analyses and credits cost more. The rate ends if you cancel or switch.</p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a class="btn-primary min-h-11" href="/pricing" data-offer-href={offerUrl} data-event="compare_cta">See Scale offer <span aria-hidden="true">→</span></a>
+        <a class="secondary-link" href={reportUrl} data-event={`${campaign}_example_click`}>Read example report</a>
       </div>
     </div>
   </section>
-
-  <!-- Final CTA -->
-  <section class="section-spacing-lg relative overflow-hidden" style="background: var(--void);">
-    <div
-      class="absolute inset-0 pointer-events-none"
-      style="background-image: radial-gradient(circle, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 24px 24px; -webkit-mask-image: radial-gradient(ellipse at center, black 0%, transparent 75%); mask-image: radial-gradient(ellipse at center, black 0%, transparent 75%);"
-      aria-hidden="true"
-    ></div>
-    <div class="container-custom relative z-10 text-center max-w-prose mx-auto">
-      <h2 class="font-display" style="font-weight: 500; font-size: clamp(32px, 4.5vw, 48px); line-height: 1.08; letter-spacing: -0.022em; color: var(--chalk);">
-        {kaldonTagline}
-      </h2>
-      <p class="mt-5 text-body-lg" style="color: var(--ghost);">
-        Review the monthly limits and optional costs before you choose.
-      </p>
-      <div class="mt-8">
-        <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', compareCampaign, { extra: { coupon: 'LOCK IN' } })} data-event="compare_cta">
-          See Scale offer
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
-          </svg>
-        </Button>
-      </div>
-    </div>
-  </section>
-
-  <script type="application/ld+json" is:inline set:html={JSON.stringify({
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map((f) => ({
-      '@type': 'Question',
-      name: f.q,
-      acceptedAnswer: { '@type': 'Answer', text: f.a },
-    })),
-  })} />
 </BaseLayout>
-
 <style>
-  /* Comparison table. shared pattern */
-  .comparison-wrap {
-    overflow-x: auto;
-    border-radius: 12px;
-    border: 1px solid var(--hairline);
-    background: var(--deep-space);
-  }
-  .comparison-table {
-    width: 100%;
-    min-width: 560px;
-    border-collapse: separate;
-    border-spacing: 0;
-    font-size: 14px;
-  }
-  .comparison-table thead th {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--ghost);
-    font-weight: 500;
-    text-align: center;
-    padding: 18px 12px;
-    background: rgba(255, 255, 255, 0.02);
-    border-bottom: 1px solid var(--hairline);
-  }
-  .comparison-table thead th.sticky-col { text-align: left; padding-left: 20px; }
-  .comparison-table thead th.highlight { color: var(--gold); }
-  .comparison-table td {
-    padding: 14px 12px;
-    text-align: center;
-    color: var(--text-secondary);
-    border-bottom: 1px solid var(--hairline);
-  }
-  .comparison-table td.sticky-col {
-    text-align: left;
-    color: var(--chalk);
-    padding-left: 20px;
-  }
-  .comparison-table td.highlight {
-    background: rgba(255, 184, 0, 0.03);
-  }
-  .comparison-table tr:last-child td { border-bottom: none; }
-
-  /* Pricing side-by-side */
-  .compare-pricing-kaldon {
-    background: var(--deep-space);
-    border: 1px solid transparent;
-    position: relative;
-  }
-  .compare-pricing-kaldon::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    padding: 1px;
-    border-radius: inherit;
-    background: linear-gradient(to bottom right, rgba(255, 184, 0, 0.4), rgba(0, 212, 255, 0.2) 60%, rgba(255, 255, 255, 0.06));
-    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-    -webkit-mask-composite: xor;
-            mask-composite: exclude;
-    pointer-events: none;
-  }
-
-  /* Advantage cards */
-  .advantage-card {
-    display: flex;
-    align-items: flex-start;
-    gap: 14px;
-    padding: 20px 22px;
-    background: var(--deep-space);
-    border: 1px solid var(--hairline);
-    border-radius: 12px;
-    transition: border-color 160ms var(--ease-out-quad);
-  }
-  .advantage-card:hover { border-color: var(--hairline-active); }
-  .adv-check { flex-shrink: 0; margin-top: 2px; }
-  .adv-title {
-    font-family: var(--font-display);
-    font-weight: 600;
-    font-size: 15px;
-    color: var(--chalk);
-    letter-spacing: -0.01em;
-  }
-  .adv-desc {
-    margin-top: 4px;
-    font-size: 13.5px;
-    line-height: 1.55;
-    color: var(--ghost);
-    letter-spacing: -0.005em;
-  }
-
-  /* Choose cards */
-  .choose-card {
-    padding: 28px;
-    background: var(--deep-space);
-    border: 1px solid var(--hairline);
-    border-radius: 12px;
-  }
-  .choose-kaldon {
-    border-color: transparent;
-    position: relative;
-  }
-  .choose-kaldon::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    padding: 1px;
-    border-radius: inherit;
-    background: linear-gradient(to bottom right, rgba(255, 184, 0, 0.5), rgba(0, 212, 255, 0.2) 60%, rgba(255, 255, 255, 0.05));
-    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-    -webkit-mask-composite: xor;
-            mask-composite: exclude;
-    pointer-events: none;
-  }
-  .choose-label {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--ghost);
-    font-weight: 500;
-    margin-bottom: 16px;
-  }
-  .choose-list {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-  .choose-list li {
-    font-size: 14px;
-    color: var(--text-secondary);
-    line-height: 1.5;
-    letter-spacing: -0.005em;
-    padding-left: 18px;
-    position: relative;
-  }
-  .choose-list li::before {
-    content: '→';
-    position: absolute;
-    left: 0;
-    color: var(--ghost);
-    font-family: var(--font-mono);
-    font-size: 13px;
-  }
-  .choose-kaldon .choose-list li::before { color: var(--gold); }
-
-  /* Migration steps */
-  .migration-steps {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-  }
-  .migration-steps li {
-    display: flex;
-    align-items: flex-start;
-    gap: 18px;
-    padding: 18px 22px;
-    background: var(--deep-space);
-    border: 1px solid var(--hairline);
-    border-radius: 12px;
-  }
-  .migration-num {
-    font-family: var(--font-mono);
-    font-size: 15px;
-    font-weight: 500;
-    color: var(--gold);
-    letter-spacing: -0.01em;
-    flex-shrink: 0;
-  }
-  .migration-text {
-    font-size: 14px;
-    color: var(--chalk);
-    line-height: 1.5;
-    letter-spacing: -0.005em;
-  }
-
-  /* FAQ (shared with pricing page pattern) */
-  .faq-item {
-    background: var(--deep-space);
-    border: 1px solid var(--hairline);
-    border-radius: 12px;
-    overflow: hidden;
-    transition: border-color 160ms var(--ease-out-quad);
-  }
-  .faq-item:hover { border-color: var(--hairline-active); }
-  .faq-item[open] { border-color: var(--hairline-active); }
-  .faq-summary {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 20px 24px;
-    cursor: pointer;
-    list-style: none;
-  }
-  .faq-summary::-webkit-details-marker { display: none; }
-  .faq-q {
-    font-family: var(--font-display);
-    font-weight: 500;
-    font-size: 16px;
-    color: var(--chalk);
-    letter-spacing: -0.01em;
-  }
-  .faq-chevron {
-    color: var(--ghost);
-    transition: transform 200ms var(--ease-out-quad);
-    flex-shrink: 0;
-    margin-left: 16px;
-  }
-  .faq-item[open] .faq-chevron { transform: rotate(180deg); }
-  .faq-answer {
-    padding: 0 24px 20px;
-    font-size: 15px;
-    line-height: 1.6;
-    color: var(--ghost);
-  }
+  .source-link, .secondary-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--chalk); text-decoration: underline; text-underline-offset: 4px; border-radius: 4px; }
+  .source-link { margin-top: 8px; font-size: 13px; }
+  .secondary-link { padding: 0 16px; }
+  .source-link:focus-visible, .secondary-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 </style>

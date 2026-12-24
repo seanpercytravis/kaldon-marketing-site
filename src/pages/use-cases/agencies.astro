@@ -1,151 +1,71 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../../components/ui/PageHero.astro';
-import Button from '../../components/ui/Button.astro';
 import UseCaseCrossLinks from '../../components/ui/UseCaseCrossLinks.astro';
 import { appUrl } from '../../lib/urls';
-
-const painPoints = [
-  { title: 'Too much manual work per client', desc: 'Every client launch requires the same 40+ hours of work: product research, brand identity, content creation, store setup. You are the bottleneck. You cannot take on more clients without burning out or hiring more people.' },
-  { title: 'Inconsistent quality', desc: "When you're doing everything manually, quality varies. Monday's client gets your best work. Friday's client gets whatever you have left. Your reputation depends on consistency you can't maintain at scale." },
-  { title: "Can't scale the business", desc: 'You want to grow from 2 launches per month to 10, but your current process does not allow it. Hiring is expensive and slow. Training takes months. Your revenue is capped by your personal capacity.' },
+const problems = [
+  [
+    "Research is hard to audit",
+    "A client asks why this product, but the answer lives in separate tabs, notes and exports."
+  ],
+  [
+    "The next step is vague",
+    "A score gets presented as a recommendation before anyone has checked supplier terms or samples."
+  ],
+  [
+    "Usage is easy to overbook",
+    "Two included analyses per paid month will not cover every client project. Plan extra reports before promising a delivery date."
+  ]
 ];
-
-const howItHelps = [
-  { title: 'Professional output for every client', desc: "Kaldon generates agency-quality deliverables for every client: brand identities, content calendars, landing pages, and stores. Your Friday client gets the same quality as your Monday client." },
-  { title: 'Minutes instead of hours', desc: 'Product analysis takes minutes, not days. Brand generation takes minutes, not weeks. Content creation takes minutes, not hours. You reclaim 30+ hours per client launch.' },
-  { title: 'Repeat work from one dashboard', desc: 'Use the Scale workspace to organize product research and launch assets. Check the current monthly analysis allowance before planning client volume.' },
-  { title: 'Repeatable process', desc: 'Every client goes through the same 5-phase pipeline. Discover, Build, Create, Launch, Grow. Consistent process means consistent results and predictable timelines.' },
-  { title: 'Impress at every touchpoint', desc: 'Share AI analysis reports, brand boards, and content previews with clients at each milestone. They see professional deliverables and feel confident in your process.' },
-  { title: 'Clear usage before you commit', desc: 'Scale LOCK IN includes 2 full analyses and 2 discovery scan attempts per paid month. Extra analyses and optional tool credits are separate purchases.' },
+const steps = [
+  [
+    "Select one candidate",
+    "Record the client, buyer, intended channel and product constraints before using an analysis."
+  ],
+  [
+    "Review the report together",
+    "Separate observed signals from estimates. Ask what evidence would change the recommendation."
+  ],
+  [
+    "Assign the next test",
+    "Request a quote, inspect a sample or run a customer test. Give it an owner and an acceptance rule."
+  ],
+  [
+    "Approve each external action",
+    "Keep drafting, client approval, sending and publishing as distinct milestones. Confirm the real result before reporting it."
+  ]
 ];
-
-const structuredData = [
-  {
-    '@context': 'https://schema.org',
-    '@type': 'Service',
-    name: 'Kaldon for eCommerce Agencies',
-    serviceType: 'Agency-Scale eCommerce Intelligence Platform',
-    description:
-      'Kaldon gives eCommerce agencies an AI-powered pipeline that compresses 40 hours of per-client work into hours, supporting 10+ client brands and consistent agency-quality deliverables.',
-    url: 'https://kaldon.io/use-cases/agencies',
-    provider: {
-      '@type': 'Organization',
-      '@id': 'https://kaldon.io/#org',
-      name: 'Kaldon',
-      url: 'https://kaldon.io',
-      logo: 'https://kaldon.io/images/logos/kaldon-logo-dark.svg',
-    },
-    areaServed: 'Worldwide',
-    audience: {
-      '@type': 'Audience',
-      audienceType: 'eCommerce agencies and consultants',
-      name: 'Agencies and teams running multiple client brands',
-    },
-  },
+const evidence = [
+  "The exact buyer problem and product candidate",
+  "Sources and dates for demand and competitor signals",
+  "Unit cost assumptions, missing fees and downside case",
+  "The next proof needed before inventory or launch"
 ];
+const faqs = [
+  [
+    "Can I promise a launch date from the report?",
+    "No. Supplier quotes, samples, compliance checks, client approval and publishing all affect timing."
+  ],
+  [
+    "How many client analyses are included?",
+    "The verified Scale LOCK IN offer includes 2 full analyses and 2 separate scan attempts per paid month. Extra analyses and content credits are optional purchases."
+  ],
+  [
+    "Can I share the example with a client?",
+    "Yes. The public example report is readable without an account. Make clear that it illustrates report format and is not proof of sales."
+  ]
+];
+const exampleUrl = appUrl('/discover/example-report', 'use_cases_agencies_example');
+const offerUrl = appUrl('/pricing', 'use_cases_agencies', { extra: { coupon: 'LOCK IN' } });
+const structuredData = [{ '@context': 'https://schema.org', '@type': 'Service', name: "Kaldon for Agencies: Review Product Ideas With Clients", description: "Use Kaldon to turn a product candidate into a client-ready decision brief. See the evidence, missing proof, usage limits and next task.", provider: { '@type': 'Organization', '@id': 'https://kaldon.io/#org' }, url: 'https://kaldon.io/use-cases/agencies' }, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
-
-<BaseLayout
-  title="Kaldon for Agencies. Scale Your Agency with AI"
-  description="Help sellers launch products without the 40-hour-per-client bottleneck. Kaldon gives agencies an AI-powered pipeline that produces agency-quality deliverables in minutes."
-  structuredData={structuredData}
->
-  <PageHero
-    kicker="For Agencies"
-    headline="Ship new products for clients. In hours, not weeks."
-    subhead="Your clients don't need another market report. They need a shippable new product. Kaldon compresses 40 hours per client into one afternoon: unmet-demand discovery, validated UVP, verified supplier, on-brand launch assets, live store. Move from 2 launches a month to 10 without hiring."
-    stats={[
-      { label: 'Hours per client', numeral: '4–6', sub: 'Down from 40+', accent: 'gold' },
-      { label: 'Launches per month', numeral: '8–10', sub: 'Up from 2', accent: 'signal' },
-      { label: 'Value per client', prefix: '$', numeral: '10k', suffix: '+', sub: 'Deliverable parity with agencies' },
-    ]}
-  >
-    <div class="mt-8 flex justify-center">
-      <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'use_cases_agencies_hero', { extra: { coupon: 'LOCK IN' } })} data-event="agencies_hero_cta">
-        See Scale offer
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
-        </svg>
-      </Button>
-    </div>
-  </PageHero>
-
-  <section class="section-spacing" style="background: var(--void);">
-    <div class="container-custom max-w-5xl">
-      <header class="max-w-prose mx-auto text-center mb-12">
-        <span class="kicker">The agency bottleneck</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          Why you can't take on more clients.
-        </h2>
-      </header>
-      <div class="grid md:grid-cols-3 gap-4">
-        {painPoints.map((p, i) => (
-          <div class="use-card">
-            <span class="use-num">{String(i + 1).padStart(2, '0')}</span>
-            <h3 class="use-title">{p.title}</h3>
-            <p class="use-body">{p.desc}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <section class="section-spacing" style="background: var(--void);">
-    <div class="container-custom max-w-5xl">
-      <header class="max-w-prose mx-auto text-center mb-12">
-        <span class="kicker">What Kaldon unlocks</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          Deliver more. Consistently. Profitably.
-        </h2>
-      </header>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        {howItHelps.map((item) => (
-          <div class="use-card">
-            <h3 class="use-title">{item.title}</h3>
-            <p class="use-body">{item.desc}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
+<BaseLayout title={"Kaldon for Agencies: Review Product Ideas With Clients"} description={"Use Kaldon to turn a product candidate into a client-ready decision brief. See the evidence, missing proof, usage limits and next task."} structuredData={structuredData}>
+  <section class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-5xl"><p class="kicker">For agencies</p><h1 class="font-display text-chalk mt-3" style="font-size: clamp(40px, 5.5vw, 60px); line-height: 1.08; letter-spacing: -0.022em;">Show clients why an idea is worth testing.</h1><p class="text-body-lg text-ghost mt-5 max-w-3xl">Give each client the buyer problem, the competing products, the costs and one clear next step. Get approval before you order a sample or publish a listing.</p><div class="mt-8 flex flex-wrap gap-3"><a class="btn-primary min-h-11" href={exampleUrl} data-event="agencies_example_click">Read an example report <span aria-hidden="true">→</span></a><a class="secondary-link" href="#workflow">See the process</a></div><p class="text-sm text-ghost mt-3">No account needed. The example shows a candidate analysis, not verified sales.</p></div></section>
+  <section class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-5xl"><p class="kicker">The decision</p><h2 class="font-display text-chalk mt-2 text-3xl sm:text-4xl">Where client work stalls</h2><div class="mt-7 grid md:grid-cols-3 gap-4">{problems.map(([title, body]) => <article class="border border-hairline rounded-card p-5 sm:p-6" style="background: var(--deep-space);"><h3 class="font-display text-xl text-chalk">{title}</h3><p class="text-ghost mt-3 leading-relaxed">{body}</p></article>)}</div></div></section>
+  <section id="workflow" class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-4xl"><p class="kicker">The workflow</p><h2 class="font-display text-chalk mt-2 text-3xl sm:text-4xl">A reviewable client workflow</h2><ol class="mt-7 space-y-3">{steps.map(([title, body], i) => <li class="flex gap-4 border border-hairline rounded-card p-5 sm:p-6" style="background: var(--deep-space);"><span class="font-mono text-chalk" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><div><h3 class="font-display text-xl text-chalk">{title}</h3><p class="text-ghost mt-2 leading-relaxed">{body}</p></div></li>)}</ol></div></section>
+  <section class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-4xl grid md:grid-cols-2 gap-8"><div><p class="kicker">Evidence to keep</p><h2 class="font-display text-chalk mt-2 text-3xl">What to show in the client review</h2><ul class="mt-5 space-y-3">{evidence.map((item) => <li class="border-t border-hairline pt-3 text-ghost">{item}</li>)}</ul></div><div><p class="kicker">Fit check</p><h2 class="font-display text-chalk mt-2 text-3xl">When this helps</h2><p class="text-ghost mt-5 leading-relaxed">Best when your team needs a consistent first-pass brief and will verify recommendations with clients. If you need bulk, unattended reports or client-specific workspaces, confirm those requirements in the app before committing.</p><a class="secondary-link mt-4 !px-0" href={exampleUrl} data-event="agencies_example_click">Inspect the example report <span aria-hidden="true">↗</span></a></div></div></section>
+  <section class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-4xl"><p class="kicker">Monthly use</p><h2 class="font-display text-chalk mt-2 text-3xl sm:text-4xl">Know the allowance before you plan</h2><p class="text-ghost mt-4 leading-relaxed">Kaldon offers one subscription to new buyers. Check eligibility, total charge, renewal terms and optional costs on the pricing page.</p><div data-offer-verified hidden class="mt-5 border border-hairline rounded-card p-5" style="background: var(--deep-space);"><p class="text-chalk font-medium">Scale LOCK IN: $97 USD per paid month</p><p class="text-ghost mt-2">For eligible new paid subscriptions: 2 full analyses and 2 separate discovery scan attempts each paid month. No content credits are included. Extra analyses are $39.99 each; optional credits start at $19 for 100. The rate lasts while the monthly Scale subscription stays active. Canceling or switching ends it.</p></div><a class="secondary-link mt-4 !px-0" href="/pricing">Read current pricing and terms</a></div></section>
+  <section class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-3xl"><p class="kicker">Questions</p><h2 class="font-display text-chalk mt-2 text-3xl sm:text-4xl">Before you start</h2><div class="mt-6 space-y-3">{faqs.map(([q, a]) => <details class="border border-hairline rounded-card" style="background: var(--deep-space);"><summary class="cursor-pointer min-h-[52px] p-5 text-chalk font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold rounded-card">{q}</summary><p class="text-ghost px-5 pb-5 leading-relaxed">{a}</p></details>)}</div></div></section>
   <UseCaseCrossLinks current="agencies" />
-
-  <section class="section-spacing-lg relative overflow-hidden" style="background: var(--void);">
-    <div
-      class="absolute inset-0 pointer-events-none"
-      style="background-image: radial-gradient(circle, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 24px 24px; -webkit-mask-image: radial-gradient(ellipse at center, black 0%, transparent 75%); mask-image: radial-gradient(ellipse at center, black 0%, transparent 75%);"
-      aria-hidden="true"
-    ></div>
-    <div class="container-custom relative z-10 text-center max-w-prose mx-auto">
-      <h2 class="font-display" style="font-weight: 500; font-size: clamp(32px, 4.5vw, 48px); line-height: 1.08; letter-spacing: -0.022em; color: var(--chalk);">
-        More clients. Less work. Better margins.
-      </h2>
-      <p class="mt-5 text-body-lg" style="color: var(--ghost);">
-        See the Scale LOCK IN offer and its monthly allowance before you decide.
-      </p>
-      <div class="mt-8">
-        <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'use_cases_agencies_final', { extra: { coupon: 'LOCK IN' } })} data-event="agencies_final_cta">
-          See Scale offer
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
-          </svg>
-        </Button>
-      </div>
-    </div>
-  </section>
+  <section class="section-spacing-lg" style="background: var(--void);"><div class="container-custom max-w-3xl"><h2 class="font-display text-chalk text-3xl sm:text-4xl">Start with a report your client can question.</h2><p class="text-ghost mt-4">Inspect the report first. If the workflow fits, review the current offer and limits before subscribing.</p><p data-offer-verified hidden class="text-ghost mt-4 text-sm">Eligible new paid subscriptions: $97 USD monthly, 2 full analyses, 2 separate scan attempts, 0 content credits. Extra analyses and credits cost more. The rate ends if you cancel or switch.</p><div class="mt-6 flex flex-wrap gap-3"><a class="btn-primary min-h-11" href="/pricing" data-offer-href={offerUrl} data-event="agencies_final_cta">See Scale offer <span aria-hidden="true">→</span></a><a class="secondary-link" href={exampleUrl} data-event="agencies_example_click">Read example report</a></div></div></section>
 </BaseLayout>
-
-<style>
-  .use-card { padding: 26px 24px; background: var(--deep-space); border: 1px solid var(--hairline); border-radius: 12px; transition: border-color 160ms var(--ease-out-quad); }
-  .use-card:hover { border-color: var(--hairline-active); }
-  .use-num { display: block; font-family: var(--font-mono); font-size: 13px; font-weight: 500; color: var(--gold); letter-spacing: -0.01em; margin-bottom: 10px; }
-  .use-title { font-family: var(--font-display); font-weight: 600; font-size: 17px; color: var(--chalk); letter-spacing: -0.01em; margin-bottom: 8px; }
-  .use-body { font-size: 14px; line-height: 1.55; color: var(--ghost); letter-spacing: -0.005em; }
-
-  .econ-card { padding: 20px; background: var(--deep-space); border: 1px solid var(--hairline); border-radius: 12px; text-align: center; }
-  .econ-label { display: block; font-family: var(--font-mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--ghost); font-weight: 500; margin-bottom: 8px; }
-  .econ-value { font-family: var(--font-display); font-weight: 500; font-size: 24px; letter-spacing: -0.025em; color: var(--gold); line-height: 1; }
-  .econ-sub { display: block; margin-top: 8px; font-size: 12px; color: var(--ghost); line-height: 1.4; }
-</style>
+<style>.secondary-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; color: var(--chalk); text-decoration: underline; text-underline-offset: 4px; border-radius: 4px; } .secondary-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }</style>

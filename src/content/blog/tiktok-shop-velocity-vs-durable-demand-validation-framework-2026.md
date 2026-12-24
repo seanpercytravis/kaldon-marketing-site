@@ -86,7 +86,7 @@ This is the sequence operators use to validate a TikTok Shop product before comm
 
 **Day 2, Hour 5-8**: Write the Amazon title, bullets, and A+ content. If the value proposition is clear without video, proceed to sourcing. If the product requires video to explain, either plan for aggressive Amazon video advertising or skip Amazon and treat this as a TikTok-only play.
 
-**Total time**: 16 hours of analyst time. Total cost if you use third-party tools: $200 to $800 per product depending on your stack. Total cost if you use [Kaldon's 5-phase platform](https://kaldon.io): $149/month for unlimited validation runs across Discover, Build, and Create.
+**Total time**: 16 hours of analyst time. Total cost if you use third-party tools: $200 to $800 per product depending on your stack. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## The Economics: What Happens When You Skip Validation
 
@@ -100,9 +100,9 @@ The validation framework does not guarantee success. It eliminates the products 
 
 Most sellers stack 6+ tools to validate TikTok Shop demand: a GMV tracker, a creator intelligence tool, an Amazon search volume tool, a Walmart research tool, a content writing tool, and a commission benchmarking spreadsheet. Total cost: $1,200 to $3,000 per month. Total setup time: 40+ hours.
 
-Kaldon runs the entire 5-signal validation framework in one platform. The Discover phase pulls TikTok Shop GMV, creator concentration, 7-day velocity, cross-platform search growth, and Amazon conversion potential in one view. The Build phase models contribution margin under realistic TikTok Shop commission rates, Amazon FBA fees, and Walmart shipping costs. The Create phase writes the Amazon listing and TikTok Shop product description based on the validated demand signals.
+Export the current fees, orders and refunds from the system of record, then calculate contribution margin for this SKU.
 
-One platform. One price. One workflow. [Start validating demand in Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_velocity_vs_durable_demand_validation_framework_2026) and stop chasing spikes.
+One platform. One price. One workflow. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_velocity_vs_durable_demand_validation_framework_2026) for monthly allowances and optional costs before you decide.
 
 ## When TikTok Shop Velocity Becomes Durable Demand
 
@@ -124,7 +124,7 @@ Kaldon's Discover phase automates the 5-signal validation framework. You enter a
 
 You get a single validation score from 0 to 100. Products above 70 pass. Products below 40 fail. Products between 40 and 70 are maybes. You decide whether to test, source, or skip in 10 minutes instead of 16 hours.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_velocity_vs_durable_demand_validation_framework_2026) and validate your next product in Kaldon's Discover phase today.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_velocity_vs_durable_demand_validation_framework_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

@@ -20,7 +20,7 @@ Sellers launching on Amazon, TikTok Shop, and Walmart face a time budget problem
 
 Neither approach works. Recent data shows AI-referred shoppers convert 49% higher with 14% higher AOV, but only when product data answers the actual question the buyer is asking. When you spread thin across channels without a prioritization system, you end up with generic listings that AI agents ignore and human shoppers scroll past.
 
-The framework below tells you exactly which channel gets your next optimization hour based on category dynamics, margin structure, and content leverage. It is built from 150+ brand launches and reflects how operators actually allocate finite listing work across multiple marketplaces in 2026.
+The framework below tells you exactly which channel gets your next optimization hour based on category dynamics, margin structure, and content leverage.
 
 ## The Three-Factor Prioritization Model
 
@@ -177,7 +177,7 @@ Multi-channel listing optimization requires a systematic workflow. Most brands u
 
 **Cross-channel:** [Kaldon](https://kaldon.io) unifies product research, content creation, and listing optimization across Amazon, TikTok, Walmart, and Shopify in one platform, replacing the 6+ tool stack most sellers use.
 
-For brands launching a new product, Kaldon's Discover phase identifies unmet demand the market is paying for but nobody is shipping yet, then the Build and Create phases generate optimized listings for each channel based on margin, discovery mode, and content leverage. [Start your free trial here](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_tiktok_walmart_listing_optimization_prioritization_framework).
+For brands launching a new product, Kaldon's Discover phase identifies unmet demand the market is paying for but nobody is shipping yet, then the Build and Create phases generate optimized listings for each channel based on margin, discovery mode, and content leverage. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_tiktok_walmart_listing_optimization_prioritization_framework) for monthly allowances and optional costs before you decide.
 
 ## Agent-Readable Product Data: The 2026 Shift
 
@@ -213,7 +213,7 @@ Multi-channel optimization is shifting from a marketing task to an operations wo
 
 The framework above gives you the decision trees, margin math, and resource allocation rules to invest your 10-20 weekly optimization hours where they compound. Start with your top 20% SKUs, apply the three-factor prioritization model, and use the platform-specific checklists to guide your work.
 
-If you want a single platform that handles product research, content creation, and listing optimization across Amazon, TikTok, Walmart, and Shopify, [explore Kaldon's 5-phase platform](https://kaldon.io/features) or [start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_tiktok_walmart_listing_optimization_prioritization_framework).
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_tiktok_walmart_listing_optimization_prioritization_framework) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

@@ -203,11 +203,11 @@ The U.S. CPSC eFiling expansion to international-mail shipments, effective Octob
 
 Compliance ownership is now a data-governance problem, not just a legal-team problem. AI shopping agents will amplify any weakness in ownership, accuracy, or provenance. Akeneo's October 28, 2026 release frames governed, permissioned product data as what AI agents read and act on. Esko's Verify Comply, launched October 18, 2026, combines AI review of artwork, labels, claims, allergens, nutrition panels, barcodes, and logos with centralized regulatory and brand rules that can be reused across SKUs, markets, agencies, and suppliers.
 
-Kaldon applies the same principle to product discovery, catalog build, and launch workflow. The platform's [5-phase process](/blog/find-winning-ecommerce-product-unmet-demand-playbook) (Discover, Build, Create, Launch, Grow) treats compliance as a Build-phase dependency, not a Launch-phase surprise. When you identify a product in Discover, Kaldon flags compliance requirements (children's product, food-contact material, battery-powered, etc.) before you order samples. When you build the SKU in Build, Kaldon prompts for lab reports, certificates, and importer details. When you create listings in Create, Kaldon maps compliance attributes to Amazon, TikTok Shop, and Walmart listing fields. When you launch in Launch, Kaldon exports a complete compliance package ready for upload.
+Kaldon applies the same principle to product discovery, catalog build, and launch workflow. The platform's [5-phase process](/blog/find-winning-ecommerce-product-unmet-demand-playbook) (Discover, Build, Create, Launch, Grow) treats compliance as a Build-phase dependency, not a Launch-phase surprise. When you identify a product in Discover, Kaldon flags compliance requirements (children's product, food-contact material, battery-powered, etc.) before you order samples. When you create listings in Create, Kaldon maps compliance attributes to Amazon, TikTok Shop, and Walmart listing fields. When you launch in Launch, Kaldon exports a complete compliance package ready for upload. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 This eliminates the most common failure mode: discovering a compliance gap after inventory has already shipped.
 
-**Kaldon Growth ($149/month) includes:**
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 - Compliance requirement flags during product research
 - SKU-level compliance record templates
@@ -216,7 +216,7 @@ This eliminates the most common failure mode: discovering a compliance gap after
 - Importer detail auto-population across listings
 - Compliance package export (PDF bundle ready for Seller Central, Seller Center, or customs broker)
 
-Start your free trial at [app.kaldon.io/signup](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_compliance_ownership_factory_broker_seller_amazon_tiktok_walmart_2026).
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Final Takeaway: Compliance Ownership Is Operational, Not Rhetorical
 
@@ -244,3 +244,4 @@ The CPC is invalid. The customs broker transmits data on behalf of the importer 
 
 No, the underlying lab reports and certificates can be reused when the product, standard, and signer are the same. However, each platform requires specific listing attributes, and the importer name must match the account entity on each platform.
 
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_compliance_ownership_factory_broker_seller_amazon_tiktok_walmart_2026) for monthly allowances and optional costs before you decide.

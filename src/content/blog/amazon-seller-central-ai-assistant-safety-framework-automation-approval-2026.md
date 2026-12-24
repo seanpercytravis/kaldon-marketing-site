@@ -102,7 +102,7 @@ Unmet-demand workflows are the ideal first automation because they are pure rese
 
 **Step 5: Move to Build phase only after manual approval.** Once you select an opportunity, you move to Tier 2 operations: drafting listings, ordering samples, creating content. Those require approval gates. Discovery does not.
 
-For the full five-phase process (Discover, Build, Create, Launch, Grow), see [Find a Winning eCommerce Product: The Unmet Demand Playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook). [Kaldon Growth](https://kaldon.io/pricing) automates this research layer at $149/month, replacing the $18,000+ premium stack most sellers use (Jungle Scout, Helium 10, Jasper, Canva Teams, Later, Shopify Advanced, plus freelance services per launch).
+For the full five-phase process (Discover, Build, Create, Launch, Grow), see [Find a Winning eCommerce Product: The Unmet Demand Playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook). See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Common Setup Mistakes and How to Avoid Them
 
@@ -122,7 +122,7 @@ Amazon is expanding agentic workflows to aged inventory, inbound planning, and s
 
 The competitive advantage in 2026 is not whether you use AI. It is whether you use AI safely, with the right operations automated and the right operations protected. Sellers who automate discovery and reporting (Tier 1) and gate execution (Tier 2) will capture ROI without account risk. Sellers who give AI full access on day one will spend the next quarter cleaning up suppression flags, margin errors, and compliance warnings.
 
-Start with unmet-demand discovery. It is pure research. It has zero downside. And it is the only automation that consistently finds product opportunities competitors miss. [Start your first discovery workflow in Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_seller_central_ai_assistant_safety_framework_automation_approval_2026) and see what demand your competitors are leaving on the table.
+Start with unmet-demand discovery. It is pure research. It has zero downside. And it is the only automation that consistently finds product opportunities competitors miss. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_seller_central_ai_assistant_safety_framework_automation_approval_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

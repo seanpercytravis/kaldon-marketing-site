@@ -271,7 +271,7 @@ In China, legitimate factories use company bank accounts. If the bank account is
 
 **Mistake 6: Skipping third-party inspection because the supplier "guarantees" quality.**
 
-Supplier guarantees are not enforceable without evidence. A $300 third-party inspection catches defects before shipment and gives you documented proof for disputes. Skipping it to save $300 on a $10,000 order is false economy.
+Supplier guarantees are not enforceable without evidence. A $300 third-party inspection catches defects before shipment and gives you documented proof for disputes.
 
 **Mistake 7: Using the supplier's "recommended" inspection company.**
 
@@ -283,7 +283,7 @@ Trade Assurance covers on-time shipping and product quality per your contract, b
 
 ## How Kaldon streamlines supplier verification
 
-Kaldon replaces the 6+ tools and 3+ services most sellers stack to launch a product. One of those services is supplier vetting and quality control coordination.
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
 In [Kaldon's Build phase](https://kaldon.io/features), you document product specs, materials, tolerances, and packaging requirements in a structured format. When you request samples or negotiate with suppliers, you export the spec sheet as a PDF and share it. This eliminates the "he said, she said" that causes quality fade. Both parties reference the same document.
 
@@ -291,7 +291,7 @@ Kaldon also tracks supplier notes, communication history, and sample approval re
 
 If you are deciding between three suppliers, Kaldon's Build phase lets you compare spec compliance, lead times, and pricing side by side. You can flag risks (no ISO cert, refused video call, missed sample deadline) and score suppliers before you commit.
 
-[Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_supplier_verification_checklist_china_usa) to centralize supplier verification, spec tracking, and quality documentation in one platform. Kaldon Growth is $149/mo and covers the full product launch pipeline from demand discovery to post-launch optimization. No credit card required to start.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_supplier_verification_checklist_china_usa) for monthly allowances and optional costs before you decide.
 
 ## Next steps: build your verification checklist
 

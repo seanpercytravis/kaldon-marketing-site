@@ -144,11 +144,11 @@ This pattern of rushing into a visible opportunity is common. The [Amazon Discov
 
 ## How does Walmart's free dashboard compare with paid intelligence tools?
 
-The dashboard is useful, free to eligible sellers, and limited to Walmart's own view of its catalog. Paid tools cover broader ground. For reference, Sellify lists paid plans starting at $29.99 per month, and Teikametrics lists Essentials at $149 per month billed annually. Those are category comparison points, not prices for the Walmart dashboard.
+The dashboard is useful, free to eligible sellers, and limited to Walmart's own view of its catalog. Paid tools cover broader ground. For reference, this article's 2026 examples list Sellify paid plans starting at $29.99 per month and Teikametrics Essentials at $149 per month billed annually. Check current vendor terms; neither figure is a price for Walmart's dashboard.
 
-The gap that no single marketplace dashboard fills is cross-platform proof of unmet demand. [Kaldon](https://kaldon.io) is built for that step. It looks for demand shoppers are paying for where no strong offer exists, then carries the product through its five phases: Discover, Build, Create, Launch, and Grow. See the [features page](https://kaldon.io/features) for how the research phase works, and [pricing](https://kaldon.io/pricing) for the plans. Kaldon Growth is $149 per month and covers the full pipeline that sellers often stack from six or more separate subscriptions.
+The gap that no single marketplace dashboard fills is cross-platform proof of unmet demand. [Kaldon](https://kaldon.io) is built for that step. It looks for demand shoppers are paying for where no strong offer exists, then carries the product through its five phases: Discover, Build, Create, Launch, and Grow. See the [features page](https://kaldon.io/features) for how the research phase works, and [pricing](https://kaldon.io/pricing) for the plans. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-You can [start a free trial here](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_walmart_assortment_growth_dashboard_unmet_demand_validation_2026) and run the same 6-step filter on any Walmart recommendation.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_walmart_assortment_growth_dashboard_unmet_demand_validation_2026) for monthly allowances and optional costs before you decide.
 
 ## What should you do after a product passes the filter?
 

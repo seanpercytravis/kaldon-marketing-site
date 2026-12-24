@@ -20,7 +20,7 @@ Most eCommerce product research starts with the wrong question. Sellers ask "Wha
 
 Unmet demand lives in zero-result searches, abandoned site search queries, Reddit threads where people ask "does this exist?", and GA4 logs showing what visitors tried to find on your store but couldn't. A recent UK study found 45% of consumers are frustrated with AI shopping recommendations because they're too generic and show the same items everyone else sees. The opportunity is in the gaps.
 
-This system extracts unmet demand signals from four data sources, validates them before inventory commitment, and maps each signal type to a specific launch decision. No theory. Just SQL, report configs, and workflows used to launch 150+ brands.
+This system extracts unmet demand signals from four data sources, validates them before inventory commitment, and maps each signal type to a specific launch decision. No theory.
 
 ## Why Zero-Result Queries Are Your Best Demand Signal
 
@@ -44,7 +44,7 @@ If you're running Shopify, WooCommerce, or any platform that feeds site search t
 
 You now have a ranked list of things people tried to buy from you that you don't sell.
 
-For Amazon sellers, Kaldon's [Discover phase](/blog/amazon-discover-unmet-demand-feature-step-by-step-workflow-2026) pulls Amazon's zero-result search data and cross-references it against live catalog gaps to surface unmet demand you can actually ship.
+Check the current listing fields and verified product attributes, then review the draft against platform rules before publishing.
 
 ### SQL Snippet for Advanced Users (BigQuery Export)
 
@@ -114,7 +114,7 @@ You now have:
 
 This is a launchable product. You can validate it further with a TikTok video showing the problem ("Why is there no espresso maker designed for backpacking?"), measure engagement, and pre-sell before you order inventory.
 
-Kaldon's [Discover phase](/blog/find-winning-ecommerce-product-unmet-demand-playbook) runs this cross-platform analysis automatically, surfacing demand gaps between TikTok, Pinterest, Google, and Amazon.
+Draft from a verified product brief, then review claims, rights and channel rules before publishing.
 
 ## Validation Before Inventory: Waitlists, Problem Content, and Micro-Commitments
 
@@ -172,7 +172,7 @@ The data confirms this. A 2026 study found that 71% of consumers expect AI to in
 
 Kaldon's [full 5-phase system](https://kaldon.io/features) (Discover, Build, Create, Launch, Grow) is built on this exact framework. It replaces the 6+ research, content, visual, and launch tools most sellers stack (Jungle Scout, Helium 10, ChatGPT, Canva, Shopify apps, agency services) with one platform that finds unmet demand, validates it, and takes you from signal to first sale.
 
-You can start with a [free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_find_products_people_want_dont_exist_yet_unmet_demand_system_2026) and run your first unmet demand analysis in under 10 minutes.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_find_products_people_want_dont_exist_yet_unmet_demand_system_2026) for monthly allowances and optional costs before you decide.
 
 ## The Tactical Checklist
 
@@ -186,7 +186,7 @@ Here's the full workflow in checklist form:
 6. **Set up pre-order page** for signals that pass waitlist + content validation. Target is 20+ orders in week 1.
 7. **Order inventory** only for products that hit Strong on 3+ signal types.
 
-This system finds products people want before they exist. It uses data sources most sellers ignore, validates before inventory commitment, and maps every signal to a launch decision. It's the same system used to launch 150+ brands, now productized in [Kaldon's 5-phase platform](https://kaldon.io/features).
+This system finds products people want before they exist. It uses data sources most sellers ignore, validates before inventory commitment, and maps every signal to a launch decision. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Frequently asked questions
 
@@ -196,7 +196,7 @@ Trending products are what's already selling well, which means you're competing 
 
 ### How do I find zero-result queries if I sell on Amazon?
 
-Amazon doesn't surface zero-result queries in Brand Analytics, but you can infer them by filtering the Search Terms report for queries where the top 3 clicked ASINs are in unrelated categories or have ratings below 3.5 stars. Kaldon's Discover phase pulls Amazon's zero-result search data directly and cross-references it against catalog gaps.
+Use the buyer complaint to draft a title and highlights; confirm keyword evidence and the current category limits.
 
 ### What's a strong signal that unmet demand is real, not just noise?
 

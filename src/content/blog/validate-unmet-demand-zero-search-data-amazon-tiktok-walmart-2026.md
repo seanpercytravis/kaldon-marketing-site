@@ -102,7 +102,7 @@ Malachyte's August 2026 launch framed this as "behavioral intelligence," specifi
 
 For Amazon sellers, this means using Brand Analytics (available to Brand Registry users) to track "item comparison" and "alternative purchase behavior" reports. These reports show what shoppers considered but did not buy, which is often a stronger demand signal than what they searched for.
 
-Kaldon's [Discover phase](/blog/find-winning-ecommerce-product-unmet-demand-playbook) automates this cross-platform behavioral analysis by pulling Reddit complaint frequency, TikTok creator GMV, Amazon review sentiment, and Shopify cart abandonment patterns into a single unmet-demand score. You can start a 14-day free trial at [app.kaldon.io/signup](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_validate_unmet_demand_zero_search_data_amazon_tiktok_walmart_2026).
+Kaldon's [Discover phase](/blog/find-winning-ecommerce-product-unmet-demand-playbook) automates this cross-platform behavioral analysis by pulling Reddit complaint frequency, TikTok creator GMV, Amazon review sentiment, and Shopify cart abandonment patterns into a single unmet-demand score. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Real-World Examples of Zero-Search Validation
 
@@ -209,7 +209,7 @@ Unmet demand validation requires triangulation. You need problem frequency (Redd
 
 - [Kaldon](https://kaldon.io) (unmet-demand discovery, content generation, visual creation, social scheduling, and store optimization in one platform)
 
-Kaldon's Discover phase automates the first three steps of this framework by scoring unmet demand across Reddit complaint frequency, TikTok creator activity, Amazon review sentiment, and Shopify behavioral data. Start a free trial at [app.kaldon.io/signup](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_validate_unmet_demand_zero_search_data_amazon_tiktok_walmart_2026).
+Kaldon's Discover phase automates the first three steps of this framework by scoring unmet demand across Reddit complaint frequency, TikTok creator activity, Amazon review sentiment, and Shopify behavioral data. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## When to Trust Demand Signals Over Search Data
 
@@ -241,5 +241,6 @@ Yes, but it is slower and less reliable. Use organic TikTok content with link-in
 
 ### What tools can automate unmet demand validation across multiple platforms?
 
-Kaldon automates cross-platform unmet-demand discovery by scoring Reddit complaint frequency, TikTok creator GMV, Amazon review sentiment, and Shopify behavioral data in one dashboard. It replaces the 6+ subscriptions most sellers stack (Jungle Scout, Helium 10, ChatGPT, Canva, Hootsuite, Shopify apps) and covers the full pipeline from Discover to Grow for $149/month.
+Kaldon automates cross-platform unmet-demand discovery by scoring Reddit complaint frequency, TikTok creator GMV, Amazon review sentiment, and Shopify behavioral data in one dashboard. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_validate_unmet_demand_zero_search_data_amazon_tiktok_walmart_2026) for monthly allowances and optional costs before you decide.

@@ -58,7 +58,7 @@ Brands that implement structured data see a measurable lift in citation rate. On
 - Ensure your sitemap.xml includes lastmod timestamps so answer engines know when data was refreshed.
 - If you sell on Amazon, watch the July 27, 2026 title limit change: Amazon is reducing product titles to 75 characters and will apply AI-generated recommendations if you do not update. This affects how ChatGPT parses your listings.
 
-For brands on [Kaldon](https://kaldon.io), the **Build** phase auto-generates schema-ready product descriptions and ensures SKU-level data is structured for both marketplace uploads and AI citation. This is the same pipeline [150+ brands used to launch products](https://kaldon.io/features) that are now being recommended by answer engines.
+For brands on [Kaldon](https://kaldon.io), the **Build** phase auto-generates schema-ready product descriptions and ensures SKU-level data is structured for both marketplace uploads and AI citation. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Trusted Third-Party Mentions: Win the Citation War
 
@@ -170,7 +170,7 @@ For brands, this means two new requirements:
 1. **Real-time inventory and pricing APIs**: If an AI agent cannot verify stock and price in real time, it will recommend a competitor who can.
 2. **Machine-readable checkout flows**: If your checkout requires manual data entry or breaks in a headless browser, you are not compatible with agentic commerce.
 
-Brands that win in this environment are the ones that are both **discoverable** (GEO) and **transactable** (API-ready catalogs). [Kaldon Growth at $149/mo](https://kaldon.io/pricing) covers both: the **Build** phase generates schema-ready product data, and the **Launch** phase includes marketplace syndication templates that plug directly into Shopify, Amazon, and Walmart APIs.
+Brands that win in this environment are the ones that are both **discoverable** (GEO) and **transactable** (API-ready catalogs). See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## What to Do This Week
 
@@ -180,7 +180,7 @@ Brands that win in this environment are the ones that are both **discoverable** 
 4. **Publish one comparison page**: "X vs Y: Which Is Right for You?" Treat both options fairly. Include a comparison table. Add FAQPage schema.
 5. **Check if ChatGPT is quoting your current pricing and features**. If it is citing outdated data, publish a fresh page with schema markup and get it cited on two third-party sites.
 
-If you are launching a new product or expanding an existing brand to new channels, [start a free trial of Kaldon Growth](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_brand_visibility_chatgpt_perplexity_gemini_llm_optimization). The **Discover** phase surfaces the Reddit threads, review sites, and comparison pages where your category is being discussed. The **Build** phase generates schema-ready product content. The **Launch** phase includes marketplace syndication. This is the same 5-phase pipeline that 150+ brands used to launch products that are now being recommended by ChatGPT, Perplexity, and Gemini.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_brand_visibility_chatgpt_perplexity_gemini_llm_optimization) for monthly allowances and optional costs before you decide.
 
 GEO is not a future trend. It is a current distribution layer. Brands that own it now will be the default recommendations by Q4 2026. Brands that ignore it will be invisible.
 

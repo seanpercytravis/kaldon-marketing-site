@@ -184,7 +184,7 @@ The Ads MCP Server lets US sellers inspect campaign performance, adjust bids, an
 
 India sellers are excluded from both capabilities until international expansion, which Amazon has not dated.
 
-The workaround is to build a custom MCP server using Amazon's SP-API. This requires engineering resources or a third-party connector. Platforms like Kaldon provide unified intelligence across Amazon.in, Amazon.com, Shopify, and other channels without requiring you to maintain MCP infrastructure.
+The workaround is to build a custom MCP server using Amazon's SP-API. This requires engineering resources or a third-party connector. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 The practical result: US sellers have a 6-to-12-month head start on agentic automation for inventory, ads, and content. If your competitive advantage depends on fast feedback loops and automated decision-making, the US marketplace is currently better instrumented.
 
@@ -254,7 +254,7 @@ If you operate in the US, consider keeping 30 to 60 days of inventory cost in do
 
 Amazon's Selling Partner plugin and Seller Assistant cover single-marketplace workflows. They answer questions about your US or India store separately.
 
-Kaldon provides a unified 5-phase pipeline:
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 1. **Discover:** Find unmet demand in India, US, Walmart, TikTok, and Shopify using search intent and gap analysis. This is [demand the market is paying for but nobody is shipping yet](/blog/find-winning-ecommerce-product-unmet-demand-playbook), not keyword cloning.
 2. **Build:** Model landed cost, PPC, returns, and contribution margin across all channels in one calculator. Compare India vs US in real time.
@@ -264,9 +264,9 @@ Kaldon provides a unified 5-phase pipeline:
 
 The difference: Amazon's tools help you operate one store efficiently. Kaldon helps you decide which store to launch and how to run multiple channels without hiring a team.
 
-See [Kaldon pricing](https://kaldon.io/pricing) for the Growth plan at $149/month, which replaces Jungle Scout Brand Owner ($1,188/year), Helium 10 Diamond ($3,588/year), ChatGPT Pro ($240/year), Canva Teams ($360/year), Shopify Advanced ($3,588/year), and per-launch services ($2,000 to $5,000 each).
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-If you are deciding between India and US, start with the [free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_fba_india_vs_us_new_sellers_landed_cost_ppc_margin_calculator_2026) and model both scenarios before you commit capital.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_fba_india_vs_us_new_sellers_landed_cost_ppc_margin_calculator_2026) for monthly allowances and optional costs before you decide.
 
 ## Final Recommendation: Run the Math Before You Ship
 
@@ -278,13 +278,13 @@ The correct choice depends on:
 - **Working capital.** If you have under $2,000, start in India. If you have $3,000+, the US is an option.
 - **Category.** High return-rate categories (apparel, supplements) favor India. Low return-rate categories (home goods, tools) can work in the US.
 - **Supplier location.** If your supplier is in India, the US requires customs and currency conversion. If your supplier is in the US, the India-vs-US question becomes supplier-vs-marketplace.
-- **AI and automation needs.** If you need native multichannel AI today, the US offers temporary tool advantage. If you need cross-marketplace intelligence, Kaldon provides unified dashboards without waiting for Amazon's international rollout.
+- **AI and automation needs.** If you need native multichannel AI today, the US offers temporary tool advantage. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 Use the minimum viable margin formula above to calculate your 90-day survival threshold. Model both marketplaces. Pick the one that leaves you with positive cash flow after 100 units.
 
 If the math does not work in either marketplace, the problem is not India vs US. The problem is product selection. Go back to [unmet demand discovery](/blog/find-winning-ecommerce-product-unmet-demand-playbook) and find a product with enough margin to survive.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_fba_india_vs_us_new_sellers_landed_cost_ppc_margin_calculator_2026) and model your India vs US scenario in Kaldon's Build phase before you commit inventory capital.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_fba_india_vs_us_new_sellers_landed_cost_ppc_margin_calculator_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

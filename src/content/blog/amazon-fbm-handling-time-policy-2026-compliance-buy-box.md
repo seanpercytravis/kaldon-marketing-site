@@ -282,13 +282,13 @@ Kaldon's 5-phase platform is built for operators launching products in unmet-dem
 
 **Build phase:** Kaldon generates SKU-level economics models that include handling time and inventory planning assumptions. You model days of cover, inbound lead time, and handling time together to calculate optimal working capital allocation before you place your first order.
 
-**Create phase:** Kaldon produces listing content, product photography, and A+ content that converts at higher rates. Higher conversion reduces the pressure to compete on price or delivery speed alone. If your listing converts at 18% because the content is optimized, you can afford to set two-day handling instead of one-day and still maintain Buy Box share.
+Higher conversion reduces the pressure to compete on price or delivery speed alone. If your listing converts at 18% because the content is optimized, you can afford to set two-day handling instead of one-day and still maintain Buy Box share. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-**Launch phase:** Kaldon integrates with your Seller Central account and configures SKU-level handling times based on your fulfillment pipeline. You launch with accurate handling times from day one, which protects LSR and delivery promise competitiveness.
+Check the current platform rule and the supplier's document for this exact SKU before publication or ordering.
 
-**Grow phase:** Kaldon tracks handling time performance and alerts you when Amazon flags a SKU for auto-tightening. You can update handling times proactively before Amazon takes over management.
+**Grow phase:** Review Seller Central handling-time performance and Amazon notices for each SKU. Update the settings only after checking the actual fulfillment lead time.
 
-If you are launching FBM products in 2026 and need a system that handles compliance, inventory planning, and content creation in one platform, [start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_fbm_handling_time_policy_2026_compliance_buy_box) and run your first product through the 5-phase workflow. Kaldon Growth is $149 per month and replaces the $18,000 to $50,000 per year stack most sellers use to launch a product.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_fbm_handling_time_policy_2026_compliance_buy_box) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

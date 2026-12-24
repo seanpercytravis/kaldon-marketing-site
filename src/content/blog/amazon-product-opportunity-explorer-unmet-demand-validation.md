@@ -32,7 +32,7 @@ Here is the typical failure pattern. A seller finds a niche in Discover Unmet De
 
 POE also cannot distinguish between steady demand and event-driven spikes. A niche might show 40,000 searches in the trailing 30 days because of a viral TikTok trend, a Prime Day promotion, or a seasonal surge. By the time you source inventory and launch 90 days later, search volume has returned to baseline and the window has closed. POE shows trailing data, not forward-looking trend momentum.
 
-The second profitability blind spot is competitive moat. POE surfaces categories where demand exceeds supply or where conversion is weak. It does not measure whether the top sellers have defensible advantages. A niche dominated by a brand with 12,000 reviews, Subscribe & Save penetration above 40%, and a $2 per-unit cost advantage from vertical integration is not an opportunity, even if POE flags unmet demand. You cannot out-rank or out-convert an entrenched player without spending multiples of their per-unit profit on acquisition.
+The second profitability blind spot is competitive moat. POE surfaces categories where demand exceeds supply or where conversion is weak. It does not measure whether the top sellers have defensible advantages. You cannot out-rank or out-convert an entrenched player without spending multiples of their per-unit profit on acquisition.
 
 ## The 3-Step Validation Framework: Layering Real Filters on POE Data
 
@@ -50,7 +50,7 @@ Take the median selling price from the top 10 ASINs in the POE niche. Model your
 
 Subtract landed cost, fees, and allocated PPC cost from the selling price. If the residual margin is below 25%, the niche is not viable unless you have a defensible cost advantage (direct factory relationship, exclusive licensing, vertical integration). Most sellers underestimate PPC cost to rank by 50% to 70% because they calculate ACOS at steady state, not the front-loaded spend required to hit page one velocity thresholds.
 
-If the POE niche shows customer price expectations below $25, add Subscribe & Save and repeat-purchase modeling. Categories under $25 increasingly convert through Subscribe & Save, which reduces your per-unit margin by 5% to 15% and increases churn if competitors launch lower-priced alternatives between subscription cycles.
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ### Step 3: Demand Stability and Trend Validation
 
@@ -84,7 +84,7 @@ The difference is specificity. POE shows you a keyword cluster with 35,000 month
 
 That layered intelligence is what turns raw demand signals into executable launch decisions. POE gives you the demand map. AI-powered platforms give you the profitability map.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_product_opportunity_explorer_unmet_demand_validation) to see how Kaldon layers margin modeling and competitive depth analysis on top of Amazon demand signals, or explore the [full 5-phase unmet demand playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook).
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_product_opportunity_explorer_unmet_demand_validation) for monthly allowances and optional costs before you decide.
 
 ## Common Mistakes Sellers Make When Using Product Opportunity Explorer
 
@@ -128,9 +128,9 @@ The issue is not that POE data is bad. The issue is that POE data is incomplete.
 
 Advanced sellers and agencies treat POE as the canonical demand source and layer external tools for competition analysis (Helium 10, Jungle Scout, manual ASIN audits), margin modeling (supplier quotes, FBA fee calculators, PPC cost-to-rank estimates), and trend validation (Google Trends, social listening, off-Amazon search data). That stack is expensive ($500 to $2,000 per month in subscriptions) and time-intensive (8 to 12 hours of analysis per niche).
 
-Kaldon productizes that workflow. The Discover phase ingests demand signals (including POE-adjacent data), competitive depth metrics, margin structure, and cross-channel trend momentum, then outputs a ranked shortlist of niches that pass all three validation filters. The result is fewer false positives, lower sunk cost per launch, and faster time to profitability.
+The Discover phase ingests demand signals (including POE-adjacent data), competitive depth metrics, margin structure, and cross-channel trend momentum, then outputs a ranked shortlist of niches that pass all three validation filters. The result is fewer false positives, lower sunk cost per launch, and faster time to profitability. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-[Explore Kaldon's pricing](https://kaldon.io/pricing) to see how the full 5-phase platform replaces the 6+ subscriptions and 3+ freelance services most sellers stack to validate and launch a product.
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
 ## The Real Question: Does This Niche Have Unmet Demand I Can Serve Profitably?
 
@@ -142,9 +142,9 @@ That is why the validation framework matters. Layering competition depth, margin
 
 Sellers who skip validation stack two risks. First, they commit capital to inventory that does not rank or convert. Second, they miss real opportunities because they over-index on noisy signals and under-invest in rigorous analysis. Both risks are expensive.
 
-The alternative is a systematic validation workflow that treats POE as step one in a multi-layer decision process. That workflow is manual and time-intensive unless you productize it. Kaldon productizes it. The output is not a list of keywords. It is a ranked shortlist of niches where demand, competition, and margin align to create executable opportunity.
+The alternative is a systematic validation workflow that treats POE as step one in a multi-layer decision process. That workflow is manual and time-intensive unless you productize it. The output is not a list of keywords. It is a ranked shortlist of niches where demand, competition, and margin align to create executable opportunity. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_product_opportunity_explorer_unmet_demand_validation) and run your first validation in under 10 minutes, or read the [capital-efficient workflow guide](/blog/amazon-discover-unmet-demand-tool-capital-efficient-workflow) to see how operators layer validation steps without stacking subscriptions.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_product_opportunity_explorer_unmet_demand_validation) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

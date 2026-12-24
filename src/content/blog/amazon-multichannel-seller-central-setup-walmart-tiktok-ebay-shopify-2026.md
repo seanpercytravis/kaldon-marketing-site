@@ -290,7 +290,7 @@ TikTok Shop requires sellers to confirm shipment within 48 hours of order placem
 
 Kaldon's 5-phase platform ([Discover, Build, Create, Launch, Grow](https://kaldon.io/features)) is built for operators who are managing product launches across multiple channels, not just Amazon. The **Launch** phase includes a unified channel-configuration workflow that maps SKUs, sets inventory buffers, generates channel-specific titles, and validates tax settings before you connect a single marketplace. The **Grow** phase tracks inventory velocity, reorder points, and profitability per channel in one dashboard, so you know whether Walmart or Shopify is actually profitable after factoring in MCF fees, tax compliance, and return rates.
 
-For brands launching their first DTC channel or adding Walmart/TikTok to an existing Amazon business, Kaldon replaces the $18,000–$50,000/year stack of Jungle Scout, Helium 10, ChatGPT Pro, Canva Teams, and Shopify Advanced + apps. [Start free here](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_multichannel_seller_central_setup_walmart_tiktok_ebay_shopify_2026).
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_multichannel_seller_central_setup_walmart_tiktok_ebay_shopify_2026) for monthly allowances and optional costs before you decide.
 
 ## What to Do Next
 

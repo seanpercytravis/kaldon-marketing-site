@@ -171,9 +171,9 @@ Kaldon's ROI calculator combines:
 
 The result is a blended contribution-margin model that tells you whether a TikTok trend justifies Amazon inventory before the listing saturates.
 
-[Kaldon's pricing](https://kaldon.io/pricing) starts at $149/month for the Growth plan, which includes the full 5-phase product-launch pipeline: Discover (unmet demand), Build (product specs), Create (content and visuals), Launch (listings and ads), Grow (performance tracking). This replaces the $18,000 to $50,000 per year premium DIY stack most eCommerce sellers use (Jungle Scout, Helium 10, ChatGPT Pro, Canva Teams, Shopify Advanced, plus per-launch services).
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_amazon_transfer_roi_calculator_2026) and model your first TikTok-to-Amazon transfer in under 10 minutes.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_amazon_transfer_roi_calculator_2026) for monthly allowances and optional costs before you decide.
 
 ## Example: TikTok trend to Amazon launch in 14 days
 
@@ -222,7 +222,7 @@ They launch before competitors saturate the listing. They use Kaldon's [unmet de
 
 [Compare TikTok Shop vs Amazon FBA profit models](/blog/tiktok-shop-vs-amazon-fba-profit-calculator-2026) and decide which channel owns which part of your customer journey.
 
-[Start your free Kaldon trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_amazon_transfer_roi_calculator_2026) and model your first TikTok-to-Amazon transfer today.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_amazon_transfer_roi_calculator_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

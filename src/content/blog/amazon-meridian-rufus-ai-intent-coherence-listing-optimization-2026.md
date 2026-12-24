@@ -200,7 +200,7 @@ Kaldon flips the order: Discover unmet demand first (phase 1), map high-intent f
 
 The difference: tools like Helium 10 help you optimize a listing for an existing product in a crowded category. Kaldon helps you discover which product to build and how to structure the entire listing around a verified unmet demand cluster before you source inventory. You launch into a blue ocean intent space instead of a red ocean keyword war.
 
-Start a free trial at [Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_meridian_rufus_ai_intent_coherence_listing_optimization_2026) and run an unmet demand audit for your category. The platform surfaces 10 to 20 underserved intent clusters with verified buyer demand, buyer language, and feature requirements. Pick one, build a product that solves it, and structure your listing for intent coherence from day one.
+The platform surfaces 10 to 20 underserved intent clusters with verified buyer demand, buyer language, and feature requirements. Pick one, build a product that solves it, and structure your listing for intent coherence from day one. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Measuring Intent Coherence: Metrics That Matter
 
@@ -226,7 +226,7 @@ The endgame is not "optimize your listing for AI." The endgame is "structure you
 
 Read the full [unmet demand playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook) and see how [Amazon Rufus AI search and listing optimization](/blog/amazon-rufus-ai-search-listing-optimization-2026) and [title and Item Highlights optimization](/blog/amazon-title-item-highlights-unmet-demand-optimization-2026) fit into the 5-phase launch process. If you are still using traditional [product research tools](/blog/amazon-discover-unmet-demand-vs-product-research-tools), read why unmet demand discovery replaces category cloning.
 
-Start your free trial at [Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_meridian_rufus_ai_intent_coherence_listing_optimization_2026) and discover which intent clusters your competitors are missing.
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Frequently asked questions
 
@@ -246,3 +246,4 @@ Backend attributes (filled with exact taxonomy values), bullets written as direc
 
 Unmet demand discovery identifies problems buyers are paying to solve that nobody is shipping yet. When you structure your entire listing around a single underserved buyer intent (title, bullets, A+, attributes, PPC), Alexa for Shopping ranks you higher for shoppers asking that exact question. You own the intent cluster instead of competing in a crowded keyword category.
 
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_meridian_rufus_ai_intent_coherence_listing_optimization_2026) for monthly allowances and optional costs before you decide.

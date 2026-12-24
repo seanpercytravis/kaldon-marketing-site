@@ -6,10 +6,10 @@ import { getCollection } from 'astro:content';
 // Hand-written posts (editorial seed). Kept explicit so their hero images,
 // categories, and excerpts are authored, not generated.
 const handWrittenPosts = [
-  { slug: 'true-cost-ecommerce-product-launch-2026', title: 'The true cost of launching an eCommerce product in 2026', excerpt: 'Six subscriptions. $205+ per month. 200+ hours of manual work. We break down exactly what it costs to launch a product the old way, and the alternative.', category: 'Product Research', date: 'Mar 18, 2026', sortDate: '2026-03-18', readTime: '8 min', image: '/images/screenshots/01-analysis-hero.webp' },
+  { slug: 'true-cost-ecommerce-product-launch-2026', title: 'The true cost of launching an eCommerce product in 2026', excerpt: 'Build your own launch budget from the tools, services and inventory you actually need. Check dated figures before using them.', category: 'Product Research', date: 'Mar 18, 2026', sortDate: '2026-03-18', readTime: '8 min', image: '/images/screenshots/01-analysis-hero.webp' },
   { slug: 'how-to-find-winning-product-sell-online-2026', title: 'How to find a winning product to sell online (complete 2026 guide)', excerpt: 'A step-by-step guide to finding profitable products in 2026. From niche selection to validation, with actionable frameworks.', category: 'Product Research', date: 'Mar 18, 2026', sortDate: '2026-03-18', readTime: '12 min', image: '/images/screenshots/16-opportunity-feed.webp' },
   { slug: 'amazon-to-dtc-build-brand-beyond-marketplace', title: 'Amazon to DTC: how to build a brand beyond the marketplace', excerpt: "You're making sales on Amazon. Now what? How to reduce marketplace dependency and build a brand customers seek out directly.", category: 'Brand Building', date: 'Mar 18, 2026', sortDate: '2026-03-18', readTime: '10 min', image: '/images/screenshots/07-brand-detail.webp' },
-  { slug: 'helium-10-vs-jungle-scout-vs-kaldon', title: 'Helium 10 vs Jungle Scout vs Kaldon: which should you use?', excerpt: 'A fair, detailed three-way comparison of the most popular product research platforms. Features, pricing, and what happens after research.', category: 'Marketplace Tips', date: 'Mar 18, 2026', sortDate: '2026-03-18', readTime: '10 min', image: '/images/screenshots/01-analysis-hero.webp' },
+  { slug: 'helium-10-vs-jungle-scout-vs-kaldon', title: 'Helium 10 vs Jungle Scout vs Kaldon: which should you use?', excerpt: 'Compare the research task, included use and follow-up workflow. Check each provider for current features and pricing.', category: 'Marketplace Tips', date: 'Mar 18, 2026', sortDate: '2026-03-18', readTime: '10 min', image: '/images/screenshots/01-analysis-hero.webp' },
   { slug: 'what-ai-product-research-actually-looks-like', title: 'What AI product research actually looks like (no hype, real output)', excerpt: 'Forget the marketing buzzwords. A real AI-powered product analysis report with commentary on every section.', category: 'Product Research', date: 'Mar 18, 2026', sortDate: '2026-03-18', readTime: '9 min', image: '/images/screenshots/03-analysis-action-plan.webp' },
 ];
 
@@ -66,9 +66,11 @@ const structuredData = [
 >
   <PageHero
     kicker="Blog"
-    headline="eCommerce intelligence, unpacked."
-    subhead="Product research, brand building, and growing across marketplaces. No hype, real frameworks."
+    headline="Guides for ecommerce sellers"
+    subhead="Learn how to spot a buyer need, check costs, compare suppliers and launch your product."
   />
+
+  <p class="container-custom max-w-prose text-body-sm text-center pb-6" style="color: var(--ghost);">Articles show their publication dates. Check cited sources for current platform rules and fees before you use an older example.</p>
 
   <!-- Category filter -->
   <section class="pb-10" style="background: var(--void);">
@@ -77,6 +79,7 @@ const structuredData = [
         <button
           class={`category-tab ${i === 0 ? 'active' : ''}`}
           data-category={cat}
+          aria-pressed={i === 0 ? 'true' : 'false'}
         >
           {cat}
         </button>
@@ -116,8 +119,12 @@ const structuredData = [
     document.querySelectorAll('.category-tab').forEach(tab => {
       tab.addEventListener('click', function() {
         const cat = this.dataset.category;
-        document.querySelectorAll('.category-tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.category-tab').forEach(t => {
+          t.classList.remove('active');
+          t.setAttribute('aria-pressed', 'false');
+        });
         this.classList.add('active');
+        this.setAttribute('aria-pressed', 'true');
         document.querySelectorAll('.blog-card').forEach(card => {
           if (cat === 'All' || card.dataset.category === cat) {
             card.style.display = '';
@@ -134,7 +141,7 @@ const structuredData = [
   .category-tab {
     display: inline-flex;
     align-items: center;
-    height: 32px;
+    min-height: 44px;
     padding: 0 14px;
     border-radius: 999px;
     background: var(--deep-space);

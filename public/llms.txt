@@ -1,29 +1,25 @@
-# Kaldon — AI-Powered eCommerce Intelligence Platform
+# Kaldon
 
-> Kaldon is an all-in-one AI platform that takes eCommerce sellers from product research to revenue. One platform replaces 6+ tools across product research, brand building, content creation, store deployment, and growth optimization.
+Kaldon helps ecommerce sellers decide what to make, what to change and what to test before ordering stock.
 
-## What Kaldon Does
+## Product decisions
 
-Kaldon provides a 5-phase pipeline for eCommerce sellers:
+Start with a market, an existing product line or an idea you want to check. Look for recurring problems in buyer feedback. Compare the products people can already buy. Describe the improvement, who needs it and how to test it. A promising idea still needs evidence.
 
-1. **Discover** — AI-powered product research using 11 intelligence sources across Amazon, Walmart, and DTC marketplaces
-2. **Build** — AI-generated brand identity including name, voice, visual system, logos, and brand guidelines
-3. **Create** — Content calendar, social media posts, video studio, and landing pages — all on-brand
-4. **Launch** — One-click store deployment with Stripe payments, blog engine, and marketplace listing generators
-5. **Grow** — Ad campaign management, performance analytics, customer retention, and AI optimization
+1. Discover product ideas or evaluate an existing one. Review the report, competing offers and estimated costs.
+2. Build a product brief. Compare suppliers, request a sample and check the proposed change before committing to inventory. Develop the brand around that difference.
+3. Create copy and visual assets that explain the product.
+4. Launch with editable listings and store materials. Verify the product details, channel requirements and checkout before publishing.
+5. Grow by using sales and customer feedback to choose what to improve next.
 
-## Pricing
+## Current terms
 
-- **Free**: 2 analyses, no credit card required
-- **Growth**: $149/mo ($119/mo billed annually): 5 analyses/mo, Brand Vault, Content Calendar
-- **Pro**: $299/mo ($239/mo billed annually): 15 analyses/mo, Video Studio, Landing Pages
-- **Scale**: $499/mo ($399/mo billed annually): 100 analyses/mo, Store Deployment, full pipeline
-- **Enterprise**: $1,499/mo: 300 analyses/mo, dedicated account manager, custom onboarding
-- **Single Analysis**: $39.99 one-time purchase
+Refer to the live pricing page for eligibility, monthly allowances, renewal terms and optional purchases. A discovery scan attempt and a full product analysis use separate allowances. Content tools may require purchased credits. Archived article examples do not establish current terms.
 
-## Links
+## Useful pages
 
-- Website: https://kaldon.io
-- Pricing: https://kaldon.io/pricing
-- How It Works: https://kaldon.io/how-it-works
-- Contact: support@kaldon.io
+- [How it works](https://kaldon.io/how-it-works)
+- [Sample product report](https://app.kaldon.io/discover/example-report)
+- [Product walkthrough](https://kaldon.io/demo)
+- [Current offer and usage limits](https://kaldon.io/pricing)
+- [Contact Kaldon](https://kaldon.io/contact)

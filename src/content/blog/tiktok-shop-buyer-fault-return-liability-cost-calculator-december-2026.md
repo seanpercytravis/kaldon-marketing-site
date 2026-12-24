@@ -217,7 +217,7 @@ Kaldon's Build phase connects unmet demand to product specs, so you source the r
 
 The December 7 policy makes this process more valuable. Every unmet-demand insight that prevents a buyer-fault return is $9 to $13 in forward plus return shipping you keep.
 
-[Start your free Kaldon trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_buyer_fault_return_liability_cost_calculator_december_2026) and discover unmet demand in your target category before you commit Q1 inventory.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_buyer_fault_return_liability_cost_calculator_december_2026) for monthly allowances and optional costs before you decide.
 
 ## What to Do If Your Current Inventory Is in a High-Return Category
 
@@ -245,7 +245,7 @@ Sellers who continue to clone bestselling products in high-return categories wil
 
 The calculator in this article shows you the SKU-level impact. The unmet-demand playbook shows you how to pivot before Q1 inventory locks you in. The December 7 policy is live. The question is whether your margin can survive it.
 
-[Calculate your risk-adjusted contribution margin](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_buyer_fault_return_liability_cost_calculator_december_2026) and discover unmet demand that ships lower return rates from day one.
+[Calculate your risk-adjusted contribution margin](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_buyer_fault_return_liability_cost_calculator_december_2026) and discover unmet demand that ships lower return rates from day one.
 
 ## Frequently asked questions
 

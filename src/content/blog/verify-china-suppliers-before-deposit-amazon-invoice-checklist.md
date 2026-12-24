@@ -116,7 +116,7 @@ The Build phase includes a supplier RFQ (request for quote) workflow that captur
 
 For agencies running client launches or existing brands expanding from Amazon to DTC or Walmart, the Create and Launch phases generate product listings, social content, and store pages with consistent branding and compliance-ready copy. This means your supplier invoices, product certifications, and content all reference the same model numbers, materials, and claims. No mismatches. No compliance flags.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_verify_china_suppliers_before_deposit_amazon_invoice_checklist) to see how the 5-phase workflow reduces verification risk and speeds time to launch.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_verify_china_suppliers_before_deposit_amazon_invoice_checklist) for monthly allowances and optional costs before you decide.
 
 ## When to Walk Away from a Supplier
 
@@ -140,7 +140,7 @@ Before you finalize the supplier relationship, lock in the four invoice and docu
 
 If the supplier cannot meet these standards, find a different supplier. The cost of verification is lower than the cost of lost deposits, customs holds, or Amazon account suspensions.
 
-Kaldon Growth is $149/month and covers the full 5-phase workflow from demand discovery to supplier RFQ to content creation to launch. [See pricing](https://kaldon.io/pricing) or [start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_verify_china_suppliers_before_deposit_amazon_invoice_checklist) to reduce verification risk and speed time to revenue.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_verify_china_suppliers_before_deposit_amazon_invoice_checklist) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

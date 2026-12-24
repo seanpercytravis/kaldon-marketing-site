@@ -140,7 +140,7 @@ This is the arbitrage Amazon's new rule creates. Compliance friction becomes a m
 
 For sellers managing large catalogs, Kaldon's batch audit tools scan all active ASINs, detect images with synthetic performers, verify the presence of the metadata tag, and generate compliance reports for Amazon appeals or internal audits. This is critical in August 2026 as enforcement escalates and sellers report "zero-warning suppression" for missing tags.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_synthetic_performer_metadata_tagging_guide_2026) to see how Kaldon automates synthetic performer metadata tagging and flags AI-resistant product opportunities.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_synthetic_performer_metadata_tagging_guide_2026) for monthly allowances and optional costs before you decide.
 
 ## Broader context: main image compliance beyond synthetic performers
 
@@ -177,7 +177,7 @@ If you sell on multiple platforms or run paid media, you need a unified approach
 
 The bigger opportunity is using this shift to filter product ideas. Categories where competitors rely on AI models are now higher-friction. Categories where authentic photography is affordable are lower-friction. [Kaldon's Discover phase](/blog/find-winning-ecommerce-product-unmet-demand-playbook) uses this as a scoring input when ranking demand gaps. Compliance friction is a form of competitive moat, and right now, authentic imagery is the moat.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_synthetic_performer_metadata_tagging_guide_2026) to see how Kaldon automates synthetic performer compliance and flags unmet demand in AI-resistant product categories.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_synthetic_performer_metadata_tagging_guide_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

@@ -116,7 +116,7 @@ Instead of manually prompting ChatGPT, Perplexity, and Google AI Overviews, Kald
 
 For brands running the full [5-phase playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook) (Discover, Build, Create, Launch, Grow), AI citation intelligence feeds directly into product development and listing optimization. You are not guessing what to build. You are shipping what AI engines are already trying to recommend.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_shopping_citations_unmet_demand_discovery_workflow) and run your first AI citation audit in under 10 minutes.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_shopping_citations_unmet_demand_discovery_workflow) for monthly allowances and optional costs before you decide.
 
 ## Common Mistakes When Using AI Citations for Demand Discovery
 
@@ -176,7 +176,7 @@ The brands winning in this environment treat AI citations as a demand signal, no
 
 The brands losing are still optimizing for last quarter's keyword data while their competitors are shipping products based on this month's AI citation gaps.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_shopping_citations_unmet_demand_discovery_workflow) and run your first AI shopping citation audit with Kaldon. See what ChatGPT, Perplexity, and Google AI Overviews recommend in your niche, where the gaps are, and which demand signals are strong enough to build around.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_shopping_citations_unmet_demand_discovery_workflow) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

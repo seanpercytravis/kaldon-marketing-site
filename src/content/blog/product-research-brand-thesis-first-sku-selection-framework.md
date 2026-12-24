@@ -73,7 +73,7 @@ A one-product brand is a product, not a brand. A brand requires a roadmap: SKU 1
 
 **Why this matters**: Shopify's August 2026 update to Flow 3.0 and native B2B checkout makes it cheaper to run multi-SKU brands. A single-product brand pays $18,000 to $50,000 per year for the premium tool stack (research, content, ads, store apps, fulfillment, analytics). A 3-SKU brand with roadmap logic pays the same $18,000 to $50,000 but spreads customer acquisition cost across 3 products, increasing lifetime value 2x to 4x. The marginal cost of SKU 2 and SKU 3 is mostly inventory and creative. The platform cost is fixed.
 
-Kaldon Growth ($149/month) covers the full 5-phase pipeline (Discover, Build, Create, Launch, Grow) for unlimited products. The economic advantage is compounding: your per-launch cost drops as you add SKUs to the same brand thesis.
+The economic advantage is compounding: your per-launch cost drops as you add SKUs to the same brand thesis. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ### Filter 3: Brand Narrative Strength
 
@@ -178,9 +178,9 @@ Kaldon's 5-phase platform maps directly to this framework:
 4. **Launch phase**: Builds optimized listings (Amazon, Shopify, Walmart) with structured data, meta descriptions, and FAQ schema that AI search engines extract and cite.
 5. **Grow phase**: Tracks review velocity, sentiment shifts, and competitive movement across all 3 SKUs, so you know when to launch SKU 4 or adjust positioning.
 
-The entire process (Discover → Build → Create → Launch → Grow) runs inside one platform at $149/month. The alternative is stacking 6+ tools (Jungle Scout Brand Owner, Helium 10 Diamond, ChatGPT Pro, Canva Teams, Later Agency, Shopify Advanced) at $18,000 to $50,000 per year.
+The alternative is stacking 6+ tools (Jungle Scout Brand Owner, Helium 10 Diamond, ChatGPT Pro, Canva Teams, Later Agency, Shopify Advanced) at $18,000 to $50,000 per year.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_research_brand_thesis_first_sku_selection_framework) and run the framework on your first 50-product cohort.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_research_brand_thesis_first_sku_selection_framework) for monthly allowances and optional costs before you decide.
 
 ## What About Products That Do Not Fit the Framework?
 
@@ -208,7 +208,7 @@ A product that works on TikTok Shop (impulse buy, UGC-driven, $15 price point) d
 
 **Mistake 4: Launching SKU 1 before validating the roadmap**
 
-Some sellers launch SKU 1, wait to see if it works, then try to figure out SKU 2. By the time they validate SKU 1, the supplier relationship is locked, the brand positioning is set, and SKU 2 does not fit. Validate the full roadmap (SKUs 1, 2, 3) before you place the first order. Kaldon's Build phase includes a Roadmap Validator that checks sourcing, margin, and positioning compatibility across all anchor SKUs.
+Some sellers launch SKU 1, wait to see if it works, then try to figure out SKU 2. By the time they validate SKU 1, the supplier relationship is locked, the brand positioning is set, and SKU 2 does not fit. Validate the full roadmap (SKUs 1, 2, 3) before you place the first order. For each proposed SKU, check sourcing, margin and positioning compatibility against the same buyer and brand brief.
 
 **Mistake 5: Confusing brand narrative with tagline**
 
@@ -244,7 +244,7 @@ Here is the execution sequence:
 
 The entire process takes 6 to 9 months from research to 3-SKU brand. The alternative (launching one product, waiting to see if it works, then trying to figure out the brand) takes 18 to 24 months and rarely produces a coherent catalog.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_research_brand_thesis_first_sku_selection_framework) and apply the framework to your first product cohort.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_product_research_brand_thesis_first_sku_selection_framework) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

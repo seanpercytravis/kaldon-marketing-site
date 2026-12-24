@@ -204,7 +204,7 @@ Here is a step-by-step workflow for using AI in TikTok Shop content without risk
 
 This workflow lets you scale AI-assisted content creation while staying in Tier 1 (compliant). The key is to treat AI as an enhancement layer on top of real product footage and real claims, not as a replacement for reality.
 
-Kaldon's Create phase automates steps 1-3 (research-backed scripting, product angle generation, and editing workflows) while keeping compliance guardrails in place. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_ai_content_rules_account_health_compliance_2026) to see how AI can accelerate product launches without risking account health.
+Kaldon's Create phase automates steps 1-3 (research-backed scripting, product angle generation, and editing workflows) while keeping compliance guardrails in place. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_ai_content_rules_account_health_compliance_2026) for monthly allowances and optional costs before you decide.
 
 ## How AI Violations Affect Creator Health Rating, Account Health Score, and Commerce Access
 
@@ -367,7 +367,7 @@ The safest workflow is to treat AI as an enhancement layer on top of real produc
 
 If you want to scale TikTok Shop content without risking compliance, you need a system that keeps product truth, claims, and disclosure in sync across every video. Kaldon's Create phase does this by generating research-backed product angles, auto-labeling AI-assisted assets, and outputting platform-compliant creative packages. You get the speed of AI without the account health risk.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_ai_content_rules_account_health_compliance_2026) and see how 150+ brands have launched compliant, high-converting TikTok Shop content using Kaldon's 5-phase platform.
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 For the full playbook on finding and validating winning products before you create any content, read our [unmet demand playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook).
 

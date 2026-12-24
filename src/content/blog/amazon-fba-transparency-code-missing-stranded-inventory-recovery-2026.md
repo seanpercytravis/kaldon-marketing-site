@@ -128,7 +128,7 @@ Net salvage value per unit = $8.00 - $0.50 - $0.40 - $1.04 - $4.50 = $1.56
 
 Net salvage value for 100 units = $156.00
 
-If your original cost per unit was $5.00, your total loss is $344.00 instead of $500.00. Removal and liquidation save you $156.00 compared to a full write-off.
+If your original cost per unit was $5.00, your total loss is $344.00 instead of $500.00.
 
 If your expected eBay sale price drops to $6.00, your net salvage value becomes negative, and write-off is the better option.
 
@@ -176,9 +176,9 @@ AI-powered eCommerce intelligence platforms can automate this workflow by detect
 
 This is not a feature you will find in Jungle Scout, Helium 10, or other research tools. Those platforms help you clone existing bestsellers. Kaldon discovers unmet demand the market is paying for but nobody is shipping yet, and flags the operational barriers that will strand your inventory before you place the order.
 
-If you are launching a new product, expanding from Amazon to DTC or Walmart, or running client launches for an agency, [Kaldon Growth](https://kaldon.io/pricing) at $149 per month replaces the $18,000 to $50,000 per year premium DIY stack most sellers use. You get research, content, visuals, social, and store tools in one platform, plus the demand intelligence that prevents stranded inventory before it costs you money.
+You get research, content, visuals, social, and store tools in one platform, plus the demand intelligence that prevents stranded inventory before it costs you money. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_fba_transparency_code_missing_stranded_inventory_recovery_2026) and see how Kaldon's 5-phase process identifies Transparency risk during product research, not after your inventory is already at Amazon.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_fba_transparency_code_missing_stranded_inventory_recovery_2026) for monthly allowances and optional costs before you decide.
 
 ## What to Do If Your Inventory Is Already Stranded
 

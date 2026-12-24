@@ -167,7 +167,7 @@ Kaldon's 5-phase system productizes the workflow described in this article. Here
 
 **Grow**: Monitor TikTok engagement, Amazon BSR, and competitor activity in one dashboard. Kaldon flags when a competitor launches a similar product or when TikTok engagement starts declining, so you know when to re-optimize or exit.
 
-The full platform replaces the 6+ tools and 3+ freelance services most sellers stack to execute this workflow manually. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_amazon_demand_transfer_unmet_demand_workflow) and run your first TikTok-to-Amazon opportunity scan in under 10 minutes.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_amazon_demand_transfer_unmet_demand_workflow) for monthly allowances and optional costs before you decide.
 
 ## What to do next
 

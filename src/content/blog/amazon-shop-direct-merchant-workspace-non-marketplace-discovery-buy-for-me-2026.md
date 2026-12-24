@@ -247,7 +247,7 @@ If you meet three or fewer conditions, delay activation until your operations, f
 
 If you meet all five and you are launching a new product, use Kaldon to [identify unmet-demand opportunities](/blog/find-winning-ecommerce-product-unmet-demand-playbook), optimize your catalog for AI discovery, and measure Shop Direct performance against traditional Amazon Marketplace and DTC channels.
 
-[Start your free Kaldon trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_shop_direct_merchant_workspace_non_marketplace_discovery_buy_for_me_2026) and run the 5-phase Discover-Build-Create-Launch-Grow process to find products that justify external-checkout distribution.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_shop_direct_merchant_workspace_non_marketplace_discovery_buy_for_me_2026) for monthly allowances and optional costs before you decide.
 
 ## How Kaldon Supports Amazon Shop Direct Strategy
 
@@ -261,9 +261,9 @@ The Launch phase tracks SKU-level performance across Amazon Shop Direct, Amazon 
 
 The Grow phase automates feed updates, inventory sync, and pricing adjustments. You maintain near-real-time accuracy without manual CSV uploads.
 
-Kaldon replaces the 6+ premium subscriptions and 3+ freelance services most eCommerce sellers stack to launch a product: research tools (Jungle Scout, Helium 10), content tools (ChatGPT, Jasper, Copy.ai), visual tools (Canva, Adobe, Midjourney), social tools (Later, Hootsuite), store tools (Shopify, premium apps), and per-launch services (photography, listing agencies, brand studios). A premium DIY stack runs $18,000 to $50,000+ per year. [Kaldon Growth](https://kaldon.io/pricing) is $149/mo and covers the whole pipeline.
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_shop_direct_merchant_workspace_non_marketplace_discovery_buy_for_me_2026) and launch your first Shop Direct product in 7 days.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_shop_direct_merchant_workspace_non_marketplace_discovery_buy_for_me_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

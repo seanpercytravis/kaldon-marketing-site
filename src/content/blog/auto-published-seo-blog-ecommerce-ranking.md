@@ -26,7 +26,7 @@ The systems that rank in 2026 do five things differently than the "AI blog autop
 
 Manual content workflows are slow. A typical DTC brand publishes one to four blog posts per quarter. That pace cannot build topical authority in competitive niches. Auto-publish systems can generate ten to twenty articles per week. The volume advantage is real, but only if the content is good enough to rank and get cited.
 
-Here is the economic comparison. A premium manual workflow costs $18,000 to $50,000 per year when you stack freelance writers, SEO tools (Clearscope, Surfer, MarketMuse), content management, and editorial oversight. A full-stack eCommerce intelligence platform like [Kaldon](https://kaldon.io) replaces that stack at $149 per month ($1,788 per year) and includes automated blog generation alongside product research, content creation, and social scheduling.
+Here is the economic comparison. A premium manual workflow costs $18,000 to $50,000 per year when you stack freelance writers, SEO tools (Clearscope, Surfer, MarketMuse), content management, and editorial oversight. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 The ROI gap is widening in 2026 because AI Overviews now appear on roughly 15% of queries and reduce traditional organic click-through rates by 18 to 47%. Manual content teams cannot pivot fast enough to optimize for both classic SERPs and AI answer engines. Auto-publish systems can rewrite templates, add structured data, and refresh posts in hours instead of weeks.
 
@@ -112,7 +112,7 @@ This process produces a complete topical hub in one to two weeks. A manual conte
 
 Operators can schedule auto-publication (for example, one article per week) or review each article individually before publishing. Most brands start with individual review and shift to scheduled publication once they trust the output quality.
 
-Kaldon Growth is $149 per month and includes the full five-phase platform: product research, content generation, visual creation, social scheduling, and blog automation. This replaces the $18,000 to $50,000 per year stack most eCommerce sellers pay for separate tools and freelance services. [Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_auto_published_seo_blog_ecommerce_ranking) to see the workflow in action.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_auto_published_seo_blog_ecommerce_ranking) for monthly allowances and optional costs before you decide.
 
 ## What to expect: timeline and results
 
@@ -146,7 +146,7 @@ The next evolution of auto-publish engines is agentic systems that monitor produ
 
 These systems also publish to multiple channels: Shopify blog, WordPress site, Amazon Posts, Walmart content hubs, Medium, LinkedIn. Each version is differentiated (not duplicated) to match platform best practices and avoid duplicate content penalties.
 
-Kaldon's roadmap includes multi-channel publishing and agentic triggers. Operators who want early access can request it during onboarding. For now, the system focuses on single-channel, human-reviewed auto-publish workflows that balance speed and quality.
+Before publishing to another channel, check the current feature list and review every draft for source accuracy, product claims and brand fit.
 
 ## How to get started
 
@@ -160,7 +160,7 @@ If you are evaluating auto-publish tools, start with these questions:
 
 If the tool cannot answer yes to all five, it will not produce content that ranks or gets cited in 2026.
 
-Kaldon answers yes to all five and includes the full five-phase eCommerce intelligence platform at $149 per month. [Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_auto_published_seo_blog_ecommerce_ranking) to generate your first pillar article and see the workflow. No credit card required.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_auto_published_seo_blog_ecommerce_ranking) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 
@@ -182,5 +182,5 @@ Yes, but you must include a human review gate before publication. FTC and FDA gu
 
 ### How does Kaldon's auto-publish engine compare to Jasper or Surfer AI?
 
-Jasper and Surfer AI are content generation tools. You still need separate tools for product research, trend monitoring, internal link mapping, schema generation, and multi-phase workflows. Kaldon is a unified five-phase eCommerce intelligence platform that includes auto-publish as part of the Grow phase. It integrates product data, trend signals, brand voice, GEO optimization, and human review gates in one workflow at $149 per month, replacing the $18,000+ annual stack most sellers pay for separate tools and services.
+Jasper and Surfer AI are content generation tools. You still need separate tools for product research, trend monitoring, internal link mapping, schema generation, and multi-phase workflows. Kaldon is a unified five-phase eCommerce intelligence platform that includes auto-publish as part of the Grow phase. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 

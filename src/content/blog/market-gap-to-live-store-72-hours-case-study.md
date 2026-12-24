@@ -295,7 +295,7 @@ The 72-hour sprint is not a complete brand launch. It is a demand test that prod
 
 Here is the exact stack used for this 72-hour launch, with monthly or one-time costs:
 
-- **Kaldon Growth**: $149/month (demand discovery, brand generation, content creation) – [Start free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_market_gap_to_live_store_72_hours_case_study)
+- See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 - **Shopify Starter**: $5/month (storefront)
 - **Domain (vela-gear.com)**: $14/year
 - **Midjourney**: $30/month (AI image generation)
@@ -304,7 +304,7 @@ Here is the exact stack used for this 72-hour launch, with monthly or one-time c
 
 Total first-month cost: $548. Total first-week ad spend: $350. Total revenue (week 1): $1,501.
 
-For context, a traditional product launch using agencies and premium tools typically costs $18,000 to $50,000 per year in subscriptions alone (Jungle Scout Brand Owner, Helium 10 Diamond, Jasper Business, Canva Teams, Adobe CC, Hootsuite Business, plus per-launch services like photography, listing optimization, and brand strategy). The 72-hour sprint replaces that stack with a $149/month platform and $50/day in ad spend.
+For context, a traditional product launch using agencies and premium tools typically costs $18,000 to $50,000 per year in subscriptions alone (Jungle Scout Brand Owner, Helium 10 Diamond, Jasper Business, Canva Teams, Adobe CC, Hootsuite Business, plus per-launch services like photography, listing optimization, and brand strategy).
 
 ---
 
@@ -429,7 +429,7 @@ The 72-hour sprint is possible with or without Kaldon, but the platform compress
 
 For the Vela case study, the total active work time was approximately 48 hours. Using Kaldon, the same sprint would take 24 to 30 hours due to automated demand discovery, brand generation, and content drafting.
 
-[Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_market_gap_to_live_store_72_hours_case_study) and run your own 72-hour sprint. No credit card required.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_market_gap_to_live_store_72_hours_case_study) for monthly allowances and optional costs before you decide.
 
 ---
 
@@ -437,7 +437,7 @@ For the Vela case study, the total active work time was approximately 48 hours. 
 
 Here is the all-in cost to replicate the Vela case study:
 
-- **Kaldon Growth**: $149/month (or $0 for the first 14 days on free trial)
+- See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 - **Shopify Starter**: $5/month
 - **Domain**: $14 (one-time)
 - **Midjourney**: $30/month
@@ -453,7 +453,7 @@ The 72-hour sprint is not a replacement for a full brand-building process. It is
 
 If you are a new seller looking for your first product, an existing Amazon brand expanding to DTC or Walmart, or an agency running client launches, the 72-hour sprint is the fastest path from idea to validated demand.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_market_gap_to_live_store_72_hours_case_study) and launch your first product in 72 hours.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_market_gap_to_live_store_72_hours_case_study) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 
@@ -463,7 +463,7 @@ Yes, but only as a demand validation test, not a full brand launch. You can go f
 
 ### What does a 72-hour product launch actually cost?
 
-Total first-month cost for the case study in this article was $548 (Kaldon $149, Shopify $5, domain $14, Midjourney $30, week 1 ad spend $350). Week 1 revenue was $1,501, resulting in $953 net profit. For comparison, a traditional launch using premium tools and agencies costs $10,000 to $50,000 before you know if the product will sell.
+Week 1 revenue was $1,501, resulting in $953 net profit. For comparison, a traditional launch using premium tools and agencies costs $10,000 to $50,000 before you know if the product will sell. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ### Do I need inventory to launch a product in 72 hours?
 

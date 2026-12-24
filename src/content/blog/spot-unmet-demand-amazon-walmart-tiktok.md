@@ -113,7 +113,7 @@ A brand launched a silicone bottle with a screw-lock cap in February 2026. It hi
 
 The product wasn't novel. The insight came from stacking three signals that most competitors missed.
 
-[Kaldon's Growth plan](https://kaldon.io/pricing) runs this analysis across Amazon, Walmart, and TikTok Shop automatically. It scrapes reviews, tracks search-demand deltas, and monitors social momentum in one feed. The platform flags gaps in real time, so you don't need to manually export data from six tools.
+Export the current fees, orders and refunds from the system of record, then calculate contribution margin for this SKU.
 
 ## Tools and costs for manual analysis
 
@@ -126,7 +126,7 @@ If you run this process manually, expect these costs:
 
 Total: $517/month plus 6-8 hours of work per product.
 
-Kaldon Growth costs $149/month and covers all three methods, plus content generation, visual creation, and social scheduling. The ROI comes from speed. You can analyze 10 categories in the time it takes to manually scrape one.
+The ROI comes from speed. You can analyze 10 categories in the time it takes to manually scrape one. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Common mistakes when hunting unmet demand
 

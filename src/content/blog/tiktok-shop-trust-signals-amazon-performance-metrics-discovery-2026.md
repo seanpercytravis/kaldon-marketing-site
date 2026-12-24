@@ -214,7 +214,7 @@ TikTok Shop first lets you validate content-to-product fit and build social proo
 
 Simultaneous launch works best for established brands with existing social proof and logistics infrastructure. New sellers are better off sequencing: validate on one platform, then expand with proven product and messaging.
 
-[Sign up for Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_trust_signals_amazon_performance_metrics_discovery_2026) to model platform-specific trust signals before you launch.
+[Sign up for Kaldon](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_trust_signals_amazon_performance_metrics_discovery_2026) to model platform-specific trust signals before you launch.
 
 ## Conclusion: Trust Signals Are Not Universal
 

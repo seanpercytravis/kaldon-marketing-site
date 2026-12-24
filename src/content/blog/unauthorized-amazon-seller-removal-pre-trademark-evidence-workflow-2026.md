@@ -265,7 +265,7 @@ Manual test purchases, screenshot collection, and supplier audits are time-inten
 - **BrandGuarde** (pricing not disclosed; monthly monitoring packages start around $1,000/month): Monitors your ASINs for unauthorized sellers, tracks seller IDs, and files claims on your behalf.
 - **Sigil** (pricing not disclosed; managed enforcement program): Claims 99% removal rate, 7-day average first removal, and 2,000+ offers removed per week. Covers Amazon, Walmart, eBay.
 - **Amazon Brand Registry** (free after trademark registration): Includes automated monitoring, but only available after trademark registration.
-- **Kaldon** ([start here](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_unauthorized_amazon_seller_removal_pre_trademark_evidence_workflow_2026)): Monitors ASIN health, tracks catalog changes, and flags performance anomalies that may indicate unauthorized-seller activity. Kaldon Growth is $149/month and covers research, content, visuals, social, and store workflows in one platform.
+- [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_unauthorized_amazon_seller_removal_pre_trademark_evidence_workflow_2026) for monthly allowances and optional costs before you decide.
 
 **What to look for in a monitoring tool:**
 

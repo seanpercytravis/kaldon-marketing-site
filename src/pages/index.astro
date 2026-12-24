@@ -1,60 +1,18 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import ScaleLockInEntry from '../components/ui/ScaleLockInEntry.astro';
 import Hero from '../components/home/Hero.astro';
-import WhoItsForBeginner from '../components/home/WhoItsForBeginner.astro';
-import ConnectedPlatforms from '../components/home/ConnectedPlatforms.astro';
-import PipelineScroll from '../components/home/PipelineScroll.astro';
-import IntelligenceDepth from '../components/home/IntelligenceDepth.astro';
-import MarketGapWeek from '../components/home/MarketGapWeek.astro';
-import WhoItsFor from '../components/home/WhoItsFor.astro';
+import DecisionJourney from '../components/home/DecisionJourney.astro';
 import PricingTeaser from '../components/home/PricingTeaser.astro';
 import FinalCTA from '../components/home/FinalCTA.astro';
-
 const structuredData = [
-  {
-    '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: 'Kaldon',
-    url: 'https://kaldon.io',
-    logo: 'https://kaldon.io/images/logos/kaldon-logo-dark.svg',
-    description:
-      'AI-powered eCommerce intelligence platform that takes sellers from product research to revenue across Amazon, Walmart, and DTC.',
-    contactPoint: {
-      '@type': 'ContactPoint',
-      email: 'support@kaldon.io',
-      contactType: 'customer support',
-    },
-  },
-  {
-    '@context': 'https://schema.org',
-    '@type': 'WebSite',
-    name: 'Kaldon',
-    url: 'https://kaldon.io',
-  },
-  {
-    '@context': 'https://schema.org',
-    '@type': 'SoftwareApplication',
-    name: 'Kaldon',
-    applicationCategory: 'BusinessApplication',
-    operatingSystem: 'Web',
-  },
+  { '@context': 'https://schema.org', '@type': 'Organization', name: 'Kaldon', url: 'https://kaldon.io', logo: 'https://kaldon.io/images/logos/kaldon-logo-dark.svg', contactPoint: { '@type': 'ContactPoint', email: 'support@kaldon.io', contactType: 'customer support' } },
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Kaldon', url: 'https://kaldon.io' },
+  { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Kaldon', applicationCategory: 'BusinessApplication', operatingSystem: 'Web', description: 'Product research and launch workflow for ecommerce sellers. Review evidence, source and sample a product, create assets, publish with approval, and measure sales.' },
 ];
 ---
-
-<BaseLayout
-  title="Kaldon. AI-Powered eCommerce Intelligence Platform"
-  description="Kaldon finds winning products across Amazon, Walmart, and DTC, then builds your brand, creates your content, launches your store, and grows your business. One platform. One click at a time."
-  structuredData={structuredData}
->
+<BaseLayout title="Kaldon | Find a product buyers have a reason to choose" description="Review product research evidence, supplier terms, sample decisions, and the path to listings and measured sales. Inspect a sample report before subscribing." structuredData={structuredData}>
   <Hero />
-  <ScaleLockInEntry placement="home" />
-  <WhoItsForBeginner />
-  <ConnectedPlatforms />
-  <PipelineScroll />
-  <IntelligenceDepth />
-  <MarketGapWeek />
-  <WhoItsFor />
+  <DecisionJourney />
   <PricingTeaser />
   <FinalCTA />
 </BaseLayout>

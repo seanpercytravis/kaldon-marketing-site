@@ -244,7 +244,7 @@ Traditional research tools (Jungle Scout, Helium 10) help you clone existing bes
 
 Kaldon's Create phase generates listing copy structured for AI extraction. The platform rewrites titles, bullets, and descriptions using question-answer formats, complete attributes, and factual language. Launch-ready listings include backend attributes, schema markup, and AI disclosure language.
 
-[Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_search_listing_optimization_amazon_walmart_tiktok_2026) to surface unmet demand signals in your category and generate AI-optimized listings in under 10 minutes.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_search_listing_optimization_amazon_walmart_tiktok_2026) for monthly allowances and optional costs before you decide.
 
 ## Measuring AI Listing Optimization: Citation Frequency, CTR, and Revenue Attribution
 
@@ -307,7 +307,7 @@ Amazon Rufus extracts question-answer formatted bullets. Walmart AI Mode require
 
 The brands winning in AI search are not using secret tactics. They are filling every attribute field, rewriting copy as direct answers, syncing data across platforms, and tracking citation frequency. The work is unsexy. The results are measurable.
 
-If you want to surface unmet demand signals before optimizing listings, Kaldon's Discover phase analyzes search queries, review complaints, and AI answer gaps to identify opportunities competitors are missing. [Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_search_listing_optimization_amazon_walmart_tiktok_2026) to find gaps in your category and generate AI-optimized listings in under 10 minutes.
+If you want to surface unmet demand signals before optimizing listings, Kaldon's Discover phase analyzes search queries, review complaints, and AI answer gaps to identify opportunities competitors are missing. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_search_listing_optimization_amazon_walmart_tiktok_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

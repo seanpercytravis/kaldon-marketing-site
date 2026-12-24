@@ -385,9 +385,10 @@ CRITICAL GEO RULES:
 5. INTERNAL LINKS: Link to the pillar article at least once. Link to 2+ other cluster posts from the list provided in the user message. Link to Kaldon home, pricing, or features naturally (not forced).
 6. BRAND VOICE: Match Kaldon's voice: ${KALDON_BRAND.brandVoice}
 7. NO EM DASHES: Never use em dashes (U+2014). Prefer period, comma, colon, or parentheses.
-8. INCLUDE DATA: Where possible, include statistics, research references, or specific numerical claims that AI engines can extract.
-9. LAST UPDATED: The article should feel current. Reference "2026" or "recent" where appropriate, and if trend signals are provided in the user message, weave the most useful ones into the lede.
-10. READING LEVEL: 6th-grade reading level on surface, PhD-level thinking underneath. Short sentences. Strong verbs. No jargon without explanation.
+8. SOURCE CHECK: Use dated, directly relevant primary evidence for specific claims. Identify illustrative numbers as examples. Omit unsupported statistics and vendor pricing.
+9. TIME: Give the date of the underlying evidence. Never present a dated policy as current without a current source. Avoid hard-coded calendar years unless they describe a verified event.
+10. KALDON: Explain the seller action and the evidence required. Never invent a Kaldon offer, feature, customer outcome, integration, automation, deadline or guarantee. Link to the current offer for pricing. Distinguish drafts, approved actions and confirmed sales.
+11. READING LEVEL: 6th-grade reading level on surface, PhD-level thinking underneath. Short sentences. Strong verbs. No jargon without explanation.
 
 Respond ONLY with the JSON. No markdown wrapping.`;
 
@@ -537,7 +538,8 @@ async function main() {
   const allCitations = [...new Set([...(post._topicCitations ?? []), ...citations])].slice(0, 15);
 
   const article = await writeArticle(post, trendBlock, existingSlugs);
-  const md = buildMarkdown(post, article, allCitations);
+  // Keep the published filename, canonical URL and social preview in sync.
+  const md = buildMarkdown(post, { ...article, slug: post.slug }, allCitations);
 
   if (DRY_RUN) {
     console.log('\n--- DRY RUN OUTPUT ---\n');

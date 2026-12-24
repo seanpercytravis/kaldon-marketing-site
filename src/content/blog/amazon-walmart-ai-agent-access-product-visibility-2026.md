@@ -161,7 +161,7 @@ The near-term signals suggest:
 
 For sellers, the actionable takeaway is that agent access is now a platform-level differentiator. Amazon and Walmart are building different visibility ecosystems, and your product data and advertising strategies must account for both.
 
-Kaldon's [5-phase product launch system](https://kaldon.io/features) helps you optimize product data for both Amazon's internal AI and Walmart's external-agent ecosystem. The Create phase generates structured, AI-ready product content that works across platforms, and the Launch phase monitors visibility across AI surfaces. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_walmart_ai_agent_access_product_visibility_2026) to see how agent-accessible catalogs change your product visibility.
+Kaldon's [5-phase product launch system](https://kaldon.io/features) helps you optimize product data for both Amazon's internal AI and Walmart's external-agent ecosystem. The Create phase generates structured, AI-ready product content that works across platforms, and the Launch phase monitors visibility across AI surfaces. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_walmart_ai_agent_access_product_visibility_2026) for monthly allowances and optional costs before you decide.
 
 ## FAQ
 

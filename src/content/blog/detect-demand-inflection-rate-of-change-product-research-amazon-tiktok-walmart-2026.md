@@ -70,7 +70,7 @@ Amazon Best Sellers Rank updates hourly. A product's absolute BSR tells you wher
 
 Absolute BSR is useful for estimating current sales volume. BSR velocity is useful for detecting inflection before the market is saturated. A product at #80,000 moving +10,000 ranks per day will be at #10,000 in one week if velocity holds. That product is more interesting than a product sitting at #8,000 with no velocity.
 
-[Kaldon's Discover phase](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_detect_demand_inflection_rate_of_change_product_research_amazon_tiktok_walmart_2026) tracks BSR velocity automatically, flagging products that cross operator-defined velocity thresholds and mapping them against TikTok and Walmart signals to identify cross-platform inflection.
+Draft from a verified product brief, then review claims, rights and channel rules before publishing. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_detect_demand_inflection_rate_of_change_product_research_amazon_tiktok_walmart_2026) for monthly limits and optional costs.
 
 ## Cross-Platform Confirmation: The 3-Signal Rule
 
@@ -116,7 +116,7 @@ Manual rate-of-change tracking requires daily data collection, spreadsheet calcu
 
 **TikTok Shop sold counters:** Visible on most product pages. No official API. Manual tracking requires daily screenshots or browser automation. Third-party tools scrape sold counters and calculate velocity.
 
-**Amazon BSR:** Visible on every product page. Tools like Jungle Scout, Helium 10, and Keepa track BSR history. Kaldon pulls BSR snapshots and calculates velocity automatically.
+Record the buyer complaint, source date and competing offers, then test whether people will pay for the proposed fix.
 
 **Walmart category position and trending badges:** No official BSR. Position tracking requires daily category scraping. Trending badges appear inconsistently and are not exposed via API.
 
@@ -126,7 +126,7 @@ Manual rate-of-change tracking requires daily data collection, spreadsheet calcu
 
 The premium DIY stack (Jungle Scout Brand Owner $589/year, Helium 10 Diamond $3,588/year, Keepa $228/year, plus manual TikTok tracking and Walmart scraping) runs $4,405+ per year and still requires manual cross-platform analysis.
 
-[Kaldon Growth at $149/month](https://kaldon.io/pricing) ($1,788/year) replaces the multi-tool stack and automates cross-platform rate-of-change scoring, pulling TikTok sold counters, Amazon BSR velocity, Walmart trending signals, and Google Trends into a single dashboard with operator-defined alert thresholds.
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Common Mistakes in Rate-of-Change Research
 
@@ -190,11 +190,11 @@ Demand inflection is the moment a product's sales velocity changes faster than t
 
 Rate-of-change research tracks week-over-week GMV growth, BSR velocity, and sold-counter acceleration across TikTok Shop, Amazon, and Walmart. Cross-platform confirmation reduces false positives. The 3-signal rule requires evidence from at least three platforms or data sources before acting.
 
-Manual tracking is feasible for fewer than 10 products. For teams tracking 50+ products, automation is required. [Kaldon Growth at $149/month](https://kaldon.io/pricing) automates the entire rate-of-change workflow, replacing the $4,000+ per year premium DIY stack and delivering cross-platform inflection alerts in a single dashboard.
+Manual tracking is feasible for fewer than 10 products. For teams tracking 50+ products, automation is required. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 The alternative is waiting for search volume to peak, entering during the competition window, and fighting for 20% to 40% of total profit instead of capturing 60% to 80% as an early entrant.
 
-[Start tracking rate of change in Kaldon today.](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_detect_demand_inflection_rate_of_change_product_research_amazon_tiktok_walmart_2026)
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_detect_demand_inflection_rate_of_change_product_research_amazon_tiktok_walmart_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

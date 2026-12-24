@@ -1,243 +1,65 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/ui/PageHero.astro';
+import ProductTest from '../components/home/ProductTest.astro';
 import Button from '../components/ui/Button.astro';
 import { appUrl } from '../lib/urls';
-
-const arcadeDemos = [
-  {
-    id: 'arcade-demo-1',
-    title: 'Discover a winning product',
-    annotation: 'What you see: opportunity score (8.7), source confidence breakdown, action plan, and supplier verification status.',
-    screenshot: '/images/screenshots/01-analysis-hero.webp',
-  },
-  {
-    id: 'arcade-demo-2',
-    title: 'Build your brand in minutes',
-    annotation: 'What you see: brand name, logo concept, color palette, voice guidelines, and the analysis data that shaped them.',
-    screenshot: '/images/screenshots/07-brand-detail.webp',
-  },
-  {
-    id: 'arcade-demo-3',
-    title: 'The full pipeline',
-    annotation: 'What you see: progress across all five phases, current step, completion percentage, and next-action prompts.',
-    screenshot: '/images/screenshots/15-journey-progress.webp',
-  },
-];
-
-const featureScreens = [
-  {
-    id: 'feature-screen-1',
-    title: 'Inside an analysis report',
-    caption: 'Opportunity score, demand signals, competitor density, and the action plan Kaldon ships with every report.',
-    screenshot: '/images/screenshots/01-analysis-hero.webp',
-  },
-  {
-    id: 'feature-screen-2',
-    title: 'Brand vault overview',
-    caption: 'Every brand Kaldon has built for you in one place. Status, last update, and one-click access to assets.',
-    screenshot: '/images/screenshots/06-brand-vault.webp',
-  },
-  {
-    id: 'feature-screen-3',
-    title: 'Brand identity detail',
-    caption: 'Logo, palette, typography, voice rules, and the analysis data that shaped the identity.',
-    screenshot: '/images/screenshots/07-brand-detail.webp',
-  },
-  {
-    id: 'feature-screen-4',
-    title: 'A month of content, planned',
-    caption: 'Calendar view of the content Kaldon produces. Channel, format, hook, and post-ready copy per slot.',
-    screenshot: '/images/screenshots/10-content-calendar.webp',
-  },
-  {
-    id: 'feature-screen-5',
-    title: 'Live store deployment',
-    caption: 'Storefront preview, deployment checklist, domain status, and the products already loaded for launch.',
-    screenshot: '/images/screenshots/14-store-deployment.webp',
-  },
-  {
-    id: 'feature-screen-6',
-    title: 'Full pipeline progress',
-    caption: 'Phase-by-phase progress across Discover, Build, Create, Launch, and Grow with current step highlighted.',
-    screenshot: '/images/screenshots/15-journey-progress.webp',
-  },
+const checks = [
+  { title: 'Find the buyer problem', body: 'What need does the report say buyers have? Open the sources beside it. An example finding is not proof of demand for your product.' },
+  { title: 'Read the reasons for and against', body: 'Compare prices, competing products, and any missing information. Ask what evidence would change the recommendation.' },
+  { title: 'Look for a test you can run', body: 'A useful next step could be a supplier question, a sample specification, or a small buyer test. Do not treat a product image as a tested physical product.' },
+  { title: 'Decide what it is worth', body: 'Before buying inventory, price the sample, shipping, minimum order, selling fees, and possible content or ad costs.' },
 ];
 ---
-
 <BaseLayout
-  title="See Kaldon in Action. Real Screenshots from Every Phase"
-  description="Annotated screenshots from a real Discover analysis, the brand identity Kaldon generated, the content calendar it produced, and the live store it deployed. Live walkthroughs coming soon."
+  title="Kaldon Demo. Inspect a Sample Product Report"
+  description="Try a product idea, see how to test an improved design and open a real Kaldon report. Check the buyer need, the competition and the cost of a sample."
+  structuredData={[{ '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'Kaldon', applicationCategory: 'BusinessApplication', operatingSystem: 'Web', description: 'Product research reports and a connected launch workspace for sellers.' }]}
 >
-  <PageHero
-    kicker="Real Screenshots"
-    headline="See exactly what Kaldon produces."
-    subhead="Annotated screenshots from a real Discover analysis, the brand identity Kaldon generated from it, the content calendar it produced, and the live store it deployed. Five phases, one pipeline. Live walkthroughs coming soon."
-  />
-
-  <!-- Coming soon notice -->
-  <section style="background: var(--void); padding-block: clamp(40px, 6vw, 64px);">
-    <div class="container-custom max-w-3xl">
-      <div class="coming-soon-card">
-        <span class="kicker">Coming soon</span>
-        <p class="coming-soon-copy">
-          Live click-through demo and video walkthrough are in production. Browse the annotated screenshots below, or review the current subscription offer.
-        </p>
-        <div class="mt-5">
-          <Button variant="secondary" href="/pricing" data-offer-href={appUrl('/pricing', 'demo_notify_cta', { extra: { coupon: 'LOCK IN' } })} data-event="demo_notify_cta">
-            See current offer
-          </Button>
+  <PageHero kicker="Product demo" headline="Would you order this sample?" subhead="Try the bottle example. Then use the full report to see what you would check before spending money." />
+  <section class="pb-10" style="background: var(--void);">
+    <div class="container-custom max-w-5xl">
+      <div class="demo-main">
+        <div>
+          <span class="kicker">Start here</span>
+          <h2 class="font-display mt-3" style="font-size: clamp(30px, 4vw, 44px); line-height: 1.15; color: var(--chalk);">From a leak to a better lid</h2>
+          <p class="mt-4 text-body-lg" style="color: var(--ghost);">Choose Problem, Fix or Test to explore a bottle design. Then open a separate, real example report to compare reviews, prices and next steps. You can read it without an account.</p>
+          <div class="mt-7 flex flex-col sm:flex-row gap-3 sm:items-center">
+            <Button variant="primary" size="large" href={appUrl('/discover/example-report', 'demo_sample')} data-event="demo_sample_report_click">Read the sample report <span aria-hidden="true">↗</span></Button>
+            <a href="/how-it-works" class="text-link">See all five steps <span aria-hidden="true">→</span></a>
+          </div>
         </div>
+        <ProductTest />
       </div>
     </div>
   </section>
-
-  <!-- Annotated screenshots -->
   <section class="section-spacing" style="background: var(--void);">
     <div class="container-custom max-w-5xl">
-      <header class="text-center mb-10">
-        <span class="kicker">Annotated screenshots</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          Real outputs from each phase.
-        </h2>
-        <p class="mt-4 text-body-lg" style="color: var(--ghost);">Live click-through demos and video walkthroughs are in production.</p>
+      <header class="max-w-2xl mb-9">
+        <span class="kicker">How to review it</span>
+        <h2 class="font-display mt-3" style="font-size: clamp(28px, 4vw, 40px); color: var(--chalk);">Four questions to ask before ordering stock</h2>
       </header>
-
-      <div class="flex flex-wrap justify-center gap-2 mb-10">
-        {arcadeDemos.map((demo, i) => (
-          <button
-            class={`demo-tab ${i === 0 ? 'active' : ''}`}
-            data-tab={i}
-          >
-            {demo.title}
-          </button>
-        ))}
-      </div>
-
-      {arcadeDemos.map((demo, i) => (
-        <div id={demo.id} class={`demo-panel ${i > 0 ? 'hidden' : ''}`} data-panel={i}>
-          <figure class="demo-frame">
-            <img src={demo.screenshot} alt={demo.title} width="1124" height="712" class="demo-img" loading="lazy" decoding="async" />
-            <figcaption class="demo-overlay">
-              <span class="kicker">Annotation</span>
-              <p class="demo-title">{demo.title}</p>
-              <p class="demo-desc">{demo.annotation}</p>
-            </figcaption>
-          </figure>
-        </div>
-      ))}
+      <ol class="grid md:grid-cols-2 gap-4">
+        {checks.map((check, index) => <li class="check-card"><span class="check-number">{String(index + 1).padStart(2, '0')}</span><h3 class="font-display mt-4" style="color: var(--chalk); font-size: 21px; font-weight: 600;">{check.title}</h3><p class="mt-3" style="color: var(--ghost); line-height: 1.6;">{check.body}</p></li>)}
+      </ol>
+      <p class="mt-7 text-body-sm" style="color: var(--ghost);">Illustrative product test: for a bottle that leaks in a backpack, ask for a visible locking latch. Fill the sample, invert and shake it over a towel, and inspect the seal before publishing a leakproof claim.</p>
     </div>
   </section>
-
-  <!-- Feature deep-dives -->
   <section class="section-spacing" style="background: var(--void);">
-    <div class="container-custom max-w-5xl">
-      <header class="text-center mb-10">
-        <span class="kicker">Feature deep-dives</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          Every feature, in detail.
-        </h2>
-        <p class="mt-4 text-body-lg" style="color: var(--ghost);">Six annotated screens. See exactly what Kaldon ships.</p>
-      </header>
-
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {featureScreens.map((screen) => (
-          <figure id={screen.id} class="feature-card">
-            <div class="feature-thumb">
-              <img src={screen.screenshot} alt={screen.title} width="1124" height="712" loading="lazy" decoding="async" />
-            </div>
-            <figcaption>
-              <h3 class="feature-title">{screen.title}</h3>
-              <p class="feature-caption">{screen.caption}</p>
-            </figcaption>
-          </figure>
-        ))}
-      </div>
+    <div class="container-custom max-w-3xl text-center">
+      <h2 class="font-display" style="font-size: clamp(28px, 4vw, 40px); color: var(--chalk);">Ready to test your own idea?</h2>
+      <p class="mt-4 text-body-lg" style="color: var(--ghost);">See the current Scale offer, included use, renewal terms, and optional costs before starting a paid analysis.</p>
+      <div class="mt-7"><Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'demo_final_cta', { extra: { coupon: 'LOCK IN' } })} data-event="demo_final_cta">See Scale terms <span aria-hidden="true">→</span></Button></div>
     </div>
   </section>
-
-  <section class="section-spacing-lg relative overflow-hidden" style="background: var(--void);">
-    <div
-      class="absolute inset-0 pointer-events-none"
-      style="background-image: radial-gradient(circle, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 24px 24px; -webkit-mask-image: radial-gradient(ellipse at center, black 0%, transparent 75%); mask-image: radial-gradient(ellipse at center, black 0%, transparent 75%);"
-      aria-hidden="true"
-    ></div>
-    <div class="container-custom relative z-10 text-center max-w-prose mx-auto">
-      <h2 class="font-display" style="font-weight: 500; font-size: clamp(32px, 4.5vw, 48px); line-height: 1.08; letter-spacing: -0.022em; color: var(--chalk);">
-        Ready to try it yourself?
-      </h2>
-      <p class="mt-5 text-body-lg" style="color: var(--ghost);">
-        Scale LOCK IN includes 2 full analyses and 2 separate discovery scan attempts each paid month.
-      </p>
-      <div class="mt-8">
-        <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'demo_final_cta', { extra: { coupon: 'LOCK IN' } })} data-event="demo_final_cta">
-          See Scale offer
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
-          </svg>
-        </Button>
-      </div>
-    </div>
-  </section>
-
-  <script is:inline>
-    document.querySelectorAll('.demo-tab').forEach(tab => {
-      tab.addEventListener('click', function() {
-        const idx = this.dataset.tab;
-        document.querySelectorAll('.demo-tab').forEach(t => t.classList.remove('active'));
-        this.classList.add('active');
-        document.querySelectorAll('.demo-panel').forEach(p => p.classList.add('hidden'));
-        document.querySelector(`[data-panel="${idx}"]`)?.classList.remove('hidden');
-      });
-    });
-  </script>
 </BaseLayout>
-
 <style>
-  .demo-tab {
-    display: inline-flex; align-items: center; height: 34px; padding: 0 14px; border-radius: 999px;
-    background: var(--deep-space); border: 1px solid var(--hairline); color: var(--ghost);
-    font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.04em; cursor: pointer;
-    transition: border-color 160ms var(--ease-out-quad), color 160ms var(--ease-out-quad), background 160ms var(--ease-out-quad);
-  }
-  .demo-tab:hover { color: var(--chalk); border-color: var(--hairline-active); }
-  .demo-tab.active { background: var(--gold); color: var(--void); border-color: transparent; font-weight: 500; }
-
-  .demo-frame {
-    position: relative; display: block; width: 100%; aspect-ratio: 16 / 10; margin: 0;
-    background: var(--deep-space); border: 1px solid var(--hairline); border-radius: 12px;
-    overflow: hidden;
-  }
-  .demo-img {
-    position: absolute; inset: 0; width: 100%; height: 100%;
-    object-fit: cover; object-position: top; opacity: 0.45;
-  }
-  .demo-overlay {
-    position: absolute; inset: 0; display: flex; flex-direction: column;
-    align-items: center; justify-content: center; padding: 32px; gap: 12px;
-    background: linear-gradient(to bottom, rgba(10,10,15,0.35), rgba(10,10,15,0.85));
-    margin: 0;
-  }
-  .demo-title { font-family: var(--font-display); font-weight: 600; font-size: 20px; color: var(--chalk); letter-spacing: -0.015em; }
-  .demo-desc { text-align: center; max-width: 480px; font-size: 14px; line-height: 1.5; color: var(--ghost); }
-
-  .coming-soon-card {
-    border: 1px solid var(--hairline); border-radius: 12px;
-    background: var(--deep-space); padding: 28px 32px; text-align: center;
-  }
-  .coming-soon-copy {
-    margin-top: 10px; font-size: 15px; line-height: 1.55; color: var(--ghost); max-width: 520px; margin-left: auto; margin-right: auto;
-  }
-
-  .feature-card {
-    display: block; margin: 0;
-  }
-  .feature-thumb {
-    position: relative; aspect-ratio: 16 / 10;
-    background: var(--deep-space); border: 1px solid var(--hairline); border-radius: 12px;
-    overflow: hidden; margin-bottom: 14px;
-  }
-  .feature-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; opacity: 0.85; }
-  .feature-title { font-family: var(--font-display); font-weight: 600; font-size: 15px; color: var(--chalk); letter-spacing: -0.01em; margin-bottom: 6px; }
-  .feature-caption { font-size: 13px; line-height: 1.55; color: var(--ghost); }
+  .demo-main { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 32px; align-items: center; padding: clamp(12px, 2vw, 28px); border: 1px solid var(--hairline-active); border-radius: 12px; background: var(--deep-space); }
+  .demo-aside { padding: 24px; border: 1px solid var(--hairline); border-radius: 10px; color: var(--ghost); line-height: 1.6; }
+  .demo-label { color: var(--chalk); font-weight: 600; margin-bottom: 8px; }
+  .check-card { padding: 26px; border: 1px solid var(--hairline); border-radius: 12px; background: var(--deep-space); }
+  .check-number { color: var(--text-secondary); font: 500 13px var(--font-mono); }
+  .text-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--chalk); text-decoration: underline; text-underline-offset: 4px; }
+  .text-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+  @media (max-width: 767px) { .demo-main { grid-template-columns: 1fr; } }
 </style>

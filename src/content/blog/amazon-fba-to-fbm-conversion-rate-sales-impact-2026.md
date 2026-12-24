@@ -166,9 +166,9 @@ The hybrid model also applies to [multi-channel buy box strategy](/blog/amazon-b
 - Your 3PL can match FBA delivery speed to major metro areas (2-day ground to 70%+ of US population).
 - Margin per channel justifies the 3PL pick/pack fee vs FBA fulfillment fee.
 
-Kaldon Growth ($149/mo) includes the per-SKU calculator as part of the **Discover** phase, flagging which products can tolerate FBM based on demand quality scores pulled from search and listing data. The **Launch** phase models buy box win rate and conversion elasticity for FBA vs FBM scenarios before you commit inventory.
+The **Launch** phase models buy box win rate and conversion elasticity for FBA vs FBM scenarios before you commit inventory. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_fba_to_fbm_conversion_rate_sales_impact_2026) to run the calculator on your catalog and see which SKUs should move FBM in 2026.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_fba_to_fbm_conversion_rate_sales_impact_2026) for monthly allowances and optional costs before you decide.
 
 ## Conversion Rate by Traffic Source: AI Agent and External Traffic
 

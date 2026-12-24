@@ -28,7 +28,7 @@ Rufus and Alexa for Shopping rank products by **buyer intent**, not exact-match 
 
 A 2026 AMALYZE seller update confirmed Amazon introduced a 75-character title cap in many categories and a new **Item Highlight** field that only displays if your title stays under 75 characters. Titles over 75 characters are AI-rewritten automatically. Sellers who spent years dialing in keyword-heavy titles now face the choice: adapt to shorter, conversational titles or lose control when Amazon's AI rewrites them.
 
-[Kaldon's AI-powered listing optimization](/features) generates natural-language titles, bullets, and A+ content tuned for both traditional SEO and AI answer engines, so you never have to choose between keyword coverage and readability.
+[Kaldon's AI-powered listing optimization](/features) generates natural-language titles, bullets, and A+ content tuned for both traditional SEO and AI answer engines, then requires human review for keyword relevance, readability and current listing rules.
 
 ## How to Diagnose Why Your Product Fails to Appear in Rufus AI Answers
 
@@ -137,7 +137,7 @@ Example Item Highlights (laptop backpack):
 - Ergonomic mesh shoulder straps reduce fatigue on long commutes  
 - Lifetime warranty: free replacement if zippers or stitching fail  
 
-[Kaldon's AI listing optimizer](/blog/amazon-title-limits-item-highlights-optimization-framework-2026) generates Item Highlights automatically by analyzing your SQP data, competitor ASINs, and review sentiment, so you never guess which highlights to prioritize.
+Check the current listing fields and verified product attributes, then review the draft against platform rules before publishing.
 
 ## Q&A Seeding: The Fastest Way to Rank for Long-Tail Rufus Queries
 
@@ -179,7 +179,7 @@ Review quality is no longer a conversion signal. It is a **visibility gate**. He
 
 6. **Track rating trends weekly.** If your rating drops from 4.3 to 4.1 in one week, investigate immediately. Check recent reviews for a pattern (defective batch, shipping damage, listing error). If you find a product defect, pause ads, fix the issue, and consider a voluntary recall if safety is involved.
 
-[Kaldon Grow](/features) monitors your review sentiment in real time and alerts you when negative themes spike, so you catch issues before they tank your rating below the 4.0 AI visibility floor.
+Use the buyer complaint to draft a title and highlights; confirm keyword evidence and the current category limits.
 
 ## Cross-Platform AI Optimization: Rufus Playbook for Walmart, Shopify, and Google
 
@@ -195,7 +195,7 @@ The Rufus optimization playbook applies to every AI shopping engine:
 
 If you optimize once for Rufus/Alexa using the SQP framework, you can export the same listing standards to Walmart, Shopify, Google Merchant Center, and TikTok with minimal rework. AI shopping optimization is not channel-specific. It is **structured data plus natural language plus review quality** applied everywhere.
 
-[Kaldon](/features) is the only platform that writes and publishes optimized listings to Amazon, Walmart, Shopify, and TikTok Shop from a single interface, so you never manually rewrite the same content for each channel.
+[Kaldon](/features) can support listing drafts. Review each channel's current fields and rules, then publish only after checking the final copy.
 
 ## How to Measure Rufus Optimization Success
 
@@ -215,7 +215,7 @@ Track these metrics to know whether your Rufus optimization work is moving perfo
 
 Do not obsess over vanity metrics like total impressions or generic keyword rank. AI-driven search rewards **intent match and conversion**, not volume. A product that ranks #1 for a low-intent keyword but does not appear in AI answers for high-intent questions will lose share to products optimized for buyer questions.
 
-[Kaldon's analytics dashboard](/features) tracks SQP performance, AI share of voice, and long-tail conversion automatically, so you see which listing changes drive revenue instead of guessing from Amazon's incomplete reporting.
+Export the current fees, orders and refunds from the system of record, then calculate contribution margin for this SKU.
 
 ## Common Rufus Optimization Mistakes to Avoid
 
@@ -235,9 +235,9 @@ Do not obsess over vanity metrics like total impressions or generic keyword rank
 
 Rufus is now Alexa for Shopping, but the optimization rules remain the same: structured attributes, natural-language copy, review quality above 4.0, Q&A seeding, and SQP-driven prioritization. If you are still keyword-stuffing titles and ignoring attributes, you are invisible to AI answers and losing share to competitors who adapted.
 
-[Kaldon](/features) is the only platform that discovers unmet demand, generates AI-optimized listings for Amazon, Walmart, Shopify, and TikTok, and tracks SQP performance in one interface. You get natural-language titles under 75 characters, auto-generated Item Highlights, Q&A pairs, A+ content modules, and review sentiment monitoring without hiring a listing agency or stacking six premium tools.
+[Kaldon](/features) can help draft listing content from product research. Check the current category title limit, source evidence and optional content credit cost before publishing. You may still need a specialist analytics tool or manual Seller Central review.
 
-**[Start optimizing for AI shopping engines today](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_rufus_ai_search_listing_optimization_2026)** and see which listing changes move your SQP metrics in 14 days.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_rufus_ai_search_listing_optimization_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

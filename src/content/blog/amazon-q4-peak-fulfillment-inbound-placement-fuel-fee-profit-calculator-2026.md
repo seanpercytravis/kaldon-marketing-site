@@ -101,7 +101,7 @@ On a 200-unit order, that is $652 of phantom profit.
 
 ## When to Hold Inventory Until January 15 (And When to Ship Early)
 
-The peak fulfillment fee ends on January 14, 2027. If you can hold inventory and sell it after January 15, you save $0.32 to $0.40 per unit.
+The peak fulfillment fee ends on January 14, 2027.
 
 But holding inventory costs money. Amazon charges monthly storage fees, and those fees double in October through December (Q4 storage). For standard-size items, Q4 storage is approximately $2.40 per cubic foot per month. For oversized items, it is $1.40 per cubic foot per month.
 
@@ -179,7 +179,7 @@ You can build a Q4 profit calculator in Google Sheets or Excel with these column
 
 For ASIN-level automation, Amazon's Revenue Calculator returns FBA fees, referral fees, and estimated net proceeds. The Fee Preview tool in Seller Central shows current rates including fuel and peak charges.
 
-If you manage 50+ SKUs, pulling fees manually is not practical. [Kaldon](https://kaldon.io) automates ASIN-level cost modeling, profit margins, and risk-adjusted projections across Amazon, Walmart, and DTC. You can compare FBA versus FBM, model Q4 peak scenarios, and pull settlement-level profit by channel in one view. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_q4_peak_fulfillment_inbound_placement_fuel_fee_profit_calculator_2026).
+If you manage 50+ SKUs, pulling fees manually is not practical. [Kaldon](https://kaldon.io) automates ASIN-level cost modeling, profit margins, and risk-adjusted projections across Amazon, Walmart, and DTC. You can compare FBA versus FBM, model Q4 peak scenarios, and pull settlement-level profit by channel in one view. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_q4_peak_fulfillment_inbound_placement_fuel_fee_profit_calculator_2026) for monthly allowances and optional costs before you decide.
 
 For a general all-in FBA cost framework that applies year-round, see [Amazon FBA All-In Cost Calculator 2026: Margin Decision Framework](/blog/amazon-fba-all-in-cost-calculator-2026-margin-decision-framework).
 
@@ -231,7 +231,7 @@ Your Q4 profit calculator is accurate if it includes:
 
 If your calculator omits any of these, your profit estimate is wrong.
 
-If you want a unified platform that models Q4 profit, discovers unmet demand, and manages product launches from research through growth, [start your free trial of Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_q4_peak_fulfillment_inbound_placement_fuel_fee_profit_calculator_2026). You get settlement-level profit calculations, risk-adjusted margin, and per-channel allocation in one workspace—no spreadsheet stacking required.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_q4_peak_fulfillment_inbound_placement_fuel_fee_profit_calculator_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 
@@ -245,7 +245,7 @@ Subtract all costs from sale price: FBA fulfillment fee, 3.5% fuel surcharge, pe
 
 ### Should I hold inventory until January 15 to avoid peak fees?
 
-Hold inventory only if peak-fee savings exceed storage costs. Use this formula: break-even hold period = peak fee / monthly storage cost per unit. For most standard-size items, Q4 storage ($2.40/cu ft/month) exceeds peak-fee savings, so shipping early is more profitable. Holding makes sense for oversized items with high peak fees and low storage costs.
+Hold inventory only if peak-fee savings exceed storage costs. Use this formula: break-even hold period = peak fee / monthly storage cost per unit. Holding makes sense for oversized items with high peak fees and low storage costs.
 
 ### When does FBM make more sense than FBA in Q4?
 

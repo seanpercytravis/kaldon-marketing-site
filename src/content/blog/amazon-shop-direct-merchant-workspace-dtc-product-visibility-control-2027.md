@@ -90,7 +90,7 @@ The structural question is whether Amazon will expand Shop Direct internationall
 
 ## How Kaldon Helps DTC Brands Navigate AI Commerce Distribution
 
-Kaldon is a unified platform that covers the full product launch pipeline: discover unmet demand, build differentiated products, create optimized content, launch across channels, and grow through data. For DTC brands evaluating Shop Direct, Kaldon provides three layers of support: feed-ready product data, AI-agent optimization, and cross-channel launch coordination.
+Kaldon is a unified platform that covers the full product launch pipeline: discover unmet demand, build differentiated products, create optimized content, launch across channels, and grow through data. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 Feed-ready product data means your catalog includes the attributes AI shopping agents extract: structured specifications, benefit-led descriptions, variant mappings, shipping dimensions, and category tags. Kaldon's Create phase generates this data for marketplace listings, DTC storefronts, and feed-based channels like Shop Direct. You do not rebuild the catalog for each distribution layer. You export one data set and syndicate it. This reduces inactive-product risk and improves discovery quality.
 
@@ -98,9 +98,9 @@ AI-agent optimization means your product information is structured for machine r
 
 Cross-channel launch coordination means you do not choose between DTC and marketplace. You launch both. Kaldon supports Shopify, Amazon, Walmart, and feed-based channels in one workflow. If you decide to test Shop Direct alongside a Shopify store and an Amazon marketplace listing, Kaldon tracks SKU mapping, pricing, inventory, and content versions across all three. You do not manually sync feeds. You do not risk price mismatches. You do not duplicate content work.
 
-150+ brands have used Kaldon's 5-phase system to launch products. The system works whether you sell DTC-only, marketplace-only, or omnichannel. Shop Direct is one more distribution layer. The decision framework is the same: validate demand, build the product, optimize data, test the channel, measure incrementality. If Shop Direct delivers incremental traffic at acceptable CAC, scale it. If not, pause it. Kaldon gives you the data to make that decision in 60 days instead of 6 months.
+The system works whether you sell DTC-only, marketplace-only, or omnichannel. Shop Direct is one more distribution layer. The decision framework is the same: validate demand, build the product, optimize data, test the channel, measure incrementality. If Shop Direct delivers incremental traffic at acceptable CAC, scale it. If not, pause it. Set a test window that fits your product and compare incremental orders, margin and acquisition cost. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_shop_direct_merchant_workspace_dtc_product_visibility_control_2027) and connect your Shopify or WooCommerce store. Kaldon will generate feed-ready product data, optimize for AI agents, and prepare your catalog for Shop Direct, Amazon, Walmart, and DTC channels in one workflow.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_shop_direct_merchant_workspace_dtc_product_visibility_control_2027) for monthly allowances and optional costs before you decide.
 
 ## FAQ
 

@@ -222,11 +222,11 @@ Kaldon's 5-phase pipeline (Discover, Build, Create, Launch, Grow) generates agen
 - Image alt text and tags aligned with search intent
 - Launch-ready Shopify product imports with all required fields filled in
 
-Kaldon does not replace your Shopify store. It replaces the 6+ premium tools and 3+ freelance services most sellers stack to launch a product. One subscription covers research, content, visuals, social, and store setup.
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
 Learn more: [Find a Winning eCommerce Product: The Unmet Demand Playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook).
 
-Start your first product: [Sign up for Kaldon Growth at $149/mo](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_shopify_ai_agent_shopping_checklist_chatgpt_muse_compatibility_2026).
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## FAQ
 
@@ -272,3 +272,4 @@ Yes, if your storefront uses Hydrogen (Shopify's React framework). Shopify's Web
 
 The agent will not add the product to cart. Shopify's catalog feed pulls live inventory counts. If your variant shows zero quantity and you have not enabled "Continue selling when out of stock," the agent will skip that variant or recommend an alternative.
 
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_shopify_ai_agent_shopping_checklist_chatgpt_muse_compatibility_2026) for monthly allowances and optional costs before you decide.

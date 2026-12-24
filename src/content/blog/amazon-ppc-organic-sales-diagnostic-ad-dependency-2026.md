@@ -237,7 +237,7 @@ If you want automated tracking, centralized dashboards, and cohort analysis, too
 
 Amazon's own Ads Agent is in closed beta and has no separately published fee (sellers pay media costs only), but it is currently ad-data-focused without broader inventory or listing context.
 
-[Kaldon](https://kaldon.io) tracks the full pipeline from product research to launch, including demand diagnostics, listing optimization, and contribution-margin forecasting. [Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_ppc_organic_sales_diagnostic_ad_dependency_2026) to run the diagnostic framework across your catalog.
+[Kaldon](https://kaldon.io) tracks the full pipeline from product research to launch, including demand diagnostics, listing optimization, and contribution-margin forecasting. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_ppc_organic_sales_diagnostic_ad_dependency_2026) for monthly allowances and optional costs before you decide.
 
 ## What to Do If Your Product Is PPC-Dependent
 
@@ -317,7 +317,7 @@ PPC is a tool, not a strategy. It amplifies conversion, accelerates visibility, 
 
 The diagnostic framework in this article measures whether PPC is building your business or just renting visibility. Run it monthly. Know which products have organic momentum and which products are revenue traps. Invest in the first group. Fix or discontinue the second.
 
-[Kaldon](https://kaldon.io) helps you identify unmet demand, build products that convert, and launch with positive unit economics before you spend a dollar on PPC. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_ppc_organic_sales_diagnostic_ad_dependency_2026) and run the full diagnostic across your catalog.
+[Kaldon](https://kaldon.io) helps you identify unmet demand, build products that convert, and launch with positive unit economics before you spend a dollar on PPC. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_ppc_organic_sales_diagnostic_ad_dependency_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

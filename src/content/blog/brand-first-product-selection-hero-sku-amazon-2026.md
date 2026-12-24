@@ -35,7 +35,7 @@ This works for a single SKU. It does not work for a brand because:
 3. **No channel transferability.** A product optimized for Amazon SEO may not demo well on TikTok, may not justify Shopify's DTC acquisition costs, and may not fit Walmart's assortment logic. You are stuck on one platform.
 4. **No customer relationship.** If your hero SKU is a commodity improvement, customers do not remember your brand. They remember the category. You cannot build an email list or repeat purchase behavior around "the one that had 37 bristles instead of 34."
 
-The outcome is the pattern Kaldon sees across 150+ brand launches: sellers hit $10,000 per month on SKU one, celebrate, then realize they have no idea what SKU two should be. They either launch random line extensions that cannibalize the hero or try to jump categories and confuse their audience. A brand-first framework prevents this by choosing the hero SKU with the end state in mind.
+They either launch random line extensions that cannibalize the hero or try to jump categories and confuse their audience. A brand-first framework prevents this by choosing the hero SKU with the end state in mind. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## The 5 Criteria for a Brand-First Hero SKU
 
@@ -205,7 +205,7 @@ You launch the hero SKU and only then ask "What is next?" The answer is unclear 
 
 ## How Kaldon's 5-Phase Framework Supports Brand-First Selection
 
-Kaldon replaces the 6+ premium subscriptions and 3+ freelance services most sellers stack to launch a product. The [5-phase process](/blog/find-winning-ecommerce-product-unmet-demand-playbook) (Discover, Build, Create, Launch, Grow) was built to operationalize brand-first selection:
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
 - **Discover** finds unmet demand by analyzing 3-star reviews, Q&A density, cross-category search, and price-band gaps, then scores SKU candidates on thesis fit and expansion potential.
 - **Build** reverse-engineers product specs and positioning from validated demand, ensuring the hero SKU solves the unmet job and fits the brand ladder.
@@ -213,7 +213,7 @@ Kaldon replaces the 6+ premium subscriptions and 3+ freelance services most sell
 - **Launch** sequences hero SKU, complementary SKU, and expansion SKU releases with content and attribution logic that tracks which SKUs drive repeat purchases.
 - **Grow** monitors performance across Amazon, Shopify, TikTok Shop, and Walmart, flagging when it is time to launch the next SKU or expand into a new channel.
 
-This is the same process 150+ brands used before Kaldon productized it into software. [Kaldon Growth](https://kaldon.io/pricing) is $149 per month and covers the whole pipeline, replacing tools like Jungle Scout Brand Owner ($2,388 per year), Helium 10 Diamond ($3,588 per year), ChatGPT Pro ($240 per year), Canva Teams ($360 per year), and per-launch services like listing optimization ($500 to $2,000) and product photography ($800 to $3,000).
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Real-World Example: Choosing a Hero SKU for an Outdoor Hydration Brand
 
@@ -292,7 +292,7 @@ If you are ready to apply this framework:
 4. **Validate demand for the top 3** using Amazon reviews, Google Trends, Reddit, TikTok, and YouTube.
 5. **Pick the hero SKU and map the 3-SKU ladder** before you place your first order.
 
-If you want structured support, [Kaldon Discovery](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_brand_first_product_selection_hero_sku_amazon_2026) automates steps 3, 4, and 5. You input your thesis, and the platform scores SKU candidates, validates unmet demand, and maps expansion paths. Growth plans start at $149 per month, which is less than one month of Jungle Scout and Helium 10 combined, and you get the full 5-phase pipeline instead of just research.
+If you want structured support, [Kaldon Discovery](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_brand_first_product_selection_hero_sku_amazon_2026) automates steps 3, 4, and 5. You input your thesis, and the platform scores SKU candidates, validates unmet demand, and maps expansion paths. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 The difference between a seller with one SKU and a brand with ten is not luck. It is choosing the right hero SKU with the end in mind.
 

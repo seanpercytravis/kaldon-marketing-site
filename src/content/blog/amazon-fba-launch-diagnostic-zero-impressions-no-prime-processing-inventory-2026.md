@@ -20,7 +20,7 @@ You sent inventory to FBA. You created a listing. You launched a Sponsored Produ
 
 Most Amazon PPC guides assume your listing is already buyable and advise you to raise bids or add keywords. That advice skips the most common failure mode: your offer is not eligible to serve ads because it is not yet purchasable, Prime-eligible, or competitive for the Featured Offer. Amazon will not spend your ad budget on an offer that cannot convert.
 
-This checklist connects FBA receiving status, Prime badge logic, Buy Box rules, and ad serving eligibility into one decision tree. It is built from [demand-side diagnostic frameworks](/blog/amazon-listing-performance-diagnostic-framework-demand-vs-optimization) used by operators who have launched 150+ brands and from November 2026 seller reports showing inventory processing, Prime visibility gaps, and policy suppression as the top zero-impression causes.
+This checklist connects FBA receiving status, Prime badge logic, Buy Box rules, and ad serving eligibility into one decision tree.
 
 ## Step 1: Verify FBA Receiving Status
 
@@ -228,11 +228,11 @@ Work through this list in order. Do not skip steps. The most common mistake is r
 
 This checklist works for sellers launching one or two products per quarter. It breaks when you are running 10+ campaigns, testing multiple ASINs, or managing client launches at scale.
 
-[Kaldon](https://kaldon.io) is a unified 5-phase platform that discovers unmet demand, builds listings, creates ads, launches campaigns, and monitors performance in one system. The Discover phase identifies demand the market is paying for but nobody is shipping yet, so you launch products that convert before you spend on ads. The Launch phase monitors receiving status, Prime assignment, Featured Offer percentage, and campaign delivery in a single dashboard.
+Check the current listing fields and verified product attributes, then review the draft against platform rules before publishing.
 
-Kaldon replaces the 6+ tools and 3+ services most operators stack to run this diagnostic manually: Jungle Scout for research, ChatGPT Pro for listing copy, Canva for images, Seller Central for receiving status, Campaign Manager for ads, and a spreadsheet for tracking. Kaldon Growth is $149 per month. A comparable premium DIY stack runs $18,000 to $50,000+ per year.
+A connected workflow may help with research and planning. Compare the tasks you actually use, the specialist tools you still need, and [Kaldon's current limits](/pricing) before canceling subscriptions.
 
-[Start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_fba_launch_diagnostic_zero_impressions_no_prime_processing_inventory_2026) to see the 5-phase workflow and launch-readiness checklist.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_fba_launch_diagnostic_zero_impressions_no_prime_processing_inventory_2026) for monthly allowances and optional costs before you decide.
 
 ## What Changed in November 2026
 

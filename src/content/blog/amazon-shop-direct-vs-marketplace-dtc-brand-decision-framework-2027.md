@@ -158,7 +158,7 @@ The Create phase generates product descriptions, A+ content, lifestyle images, s
 
 The Launch phase supports Amazon Seller Central, Shopify, and Walmart, so you can test the same product across all three channels without rebuilding assets. The Grow phase tracks performance, identifies attribution gaps, and surfaces which channel is driving real incremental revenue vs cannibalizing existing sales.
 
-If you are deciding between marketplace and Shop Direct, [start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_shop_direct_vs_marketplace_dtc_brand_decision_framework_2027) and run the product through Discover. You will see unmet demand volume, competitor listings, pricing benchmarks, and category-level repeat rates. That data tells you which channel to launch on first.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_shop_direct_vs_marketplace_dtc_brand_decision_framework_2027) for monthly allowances and optional costs before you decide.
 
 ## What to Do This Month
 

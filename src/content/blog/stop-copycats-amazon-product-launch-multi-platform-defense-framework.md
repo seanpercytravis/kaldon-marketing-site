@@ -36,7 +36,7 @@ Unmet demand means buyers are asking for a product that does not exist yet, or e
 
 When you ship unmet demand, copycats have no template to clone. They cannot scrape a bestseller listing because there is no bestseller yet. They cannot copy images because the visual vocabulary does not exist. They have to reverse-engineer your product from scratch, which takes time and budget.
 
-This is not theory. Kaldon's [unmet-demand playbook](/blog/find-winning-ecommerce-product-unmet-demand-playbook) has been used to launch 150+ brands. The median time-to-first-copycat for unmet-demand products is 120 days. For bestseller clones, it is 14 days. The difference is whether the factory already has the mold.
+This is not theory. The median time-to-first-copycat for unmet-demand products is 120 days. For bestseller clones, it is 14 days. The difference is whether the factory already has the mold. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 The practical question is: does your product idea already have 10+ competing ASINs, or are you the first to ship it? If the former, expect copycats within two weeks. If the latter, you have a quarter to build brand equity before they arrive.
 
@@ -132,7 +132,7 @@ The data is clear. Unmet-demand products have 90 to 180 day windows before the f
 
 This is why Kaldon's 5-phase system starts with [Discover](/blog/find-winning-ecommerce-product-unmet-demand-playbook): finding demand the market is not shipping yet. When you ship what does not exist, copycats have nothing to clone. By the time they reverse-engineer your product, you have reviews, brand search, and customer loyalty. You win by being first, not by being the only one.
 
-To start building copycat-resistant products, [sign up for Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_stop_copycats_amazon_product_launch_multi_platform_defense_framework) and run the unmet-demand discovery workflow. It takes 20 minutes to surface product opportunities with 90+ day head starts built in.
+To start building copycat-resistant products, [sign up for Kaldon](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_stop_copycats_amazon_product_launch_multi_platform_defense_framework) and run the unmet-demand discovery workflow. It takes 20 minutes to surface product opportunities with 90+ day head starts built in.
 
 ## Frequently asked questions
 

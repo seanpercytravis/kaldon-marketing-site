@@ -156,9 +156,9 @@ Amazon's Seller Assistant excels at monitoring and acting on current performance
 
 Kaldon's [Discover phase](/blog/find-winning-ecommerce-product-unmet-demand-playbook) identifies high-value search volume with low or zero competitive supply, then validates whether that demand is worth a product launch. Once you have selected a product, Kaldon's Build, Create, Launch, and Grow phases generate the listing content, visuals, social content, and store assets Amazon's agent will then optimize and reprice.
 
-The workflow: Kaldon finds the opportunity and builds the product launch. Amazon's agent monitors performance and executes tactical adjustments within your guardrails. The two systems are complementary, not competitive. Kaldon answers "What should I sell?" Amazon's agent answers "How should I price and restock what I am already selling?"
+Draft from a verified product brief, then review claims, rights and channel rules before publishing.
 
-For sellers who want to operate both discovery and optimization in a single platform, Kaldon Growth ($149/mo) includes demand discovery, content generation, image creation, listing optimization diagnostics, and multichannel launch workflows. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_seller_assistant_ai_agent_safety_framework_permissions_guardrails_2026) to see how the 5-phase process works on your first product.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_seller_assistant_ai_agent_safety_framework_permissions_guardrails_2026) for monthly allowances and optional costs before you decide.
 
 ## Common Mistakes When Configuring Amazon AI Agent Guardrails
 

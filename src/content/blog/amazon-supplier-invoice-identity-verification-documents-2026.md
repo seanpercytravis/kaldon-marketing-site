@@ -292,7 +292,7 @@ Kaldon's [unmet demand playbook](/blog/find-winning-ecommerce-product-unmet-dema
 
 ## How Kaldon Automates Supplier-Invoice Verification Before You Order
 
-Kaldon's **Discover** and **Build** phases integrate supplier verification into product research, so you never order from a supplier who will fail Amazon's identity checks:
+Check the supplier's legal name, invoice details and Amazon's current documentation rules before placing an order:
 
 - **Supplier registry lookup:** Automatically pulls business registration, legal name, and address from China, US, and UK databases
 - **Website and contact verification:** Confirms working website, email, phone, and business presence before you pay a deposit
@@ -302,7 +302,7 @@ Kaldon's **Discover** and **Build** phases integrate supplier verification into 
 
 By running supplier verification during research rather than after suspension, you avoid the circular rejection loop that sellers report in November 2026.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_supplier_invoice_identity_verification_documents_2026) and verify your next supplier before placing an order.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_supplier_invoice_identity_verification_documents_2026) for monthly allowances and optional costs before you decide.
 
 ## FAQ
 

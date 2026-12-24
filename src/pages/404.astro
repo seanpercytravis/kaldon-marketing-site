@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Button from '../components/ui/Button.astro';
 ---
 
-<BaseLayout title="Page Not Found. Kaldon" description="The page you're looking for doesn't exist." noIndex={true}>
+<BaseLayout title="Page not found | Kaldon" description="The page you're looking for doesn't exist." noIndex={true}>
   <section class="pt-20 pb-20 min-h-[70vh] flex items-center relative overflow-hidden" style="background: var(--void);">
     <div
       class="absolute inset-0 pointer-events-none"
@@ -11,14 +11,14 @@ import Button from '../components/ui/Button.astro';
       aria-hidden="true"
     ></div>
     <div class="container-custom text-center relative z-10 max-w-prose mx-auto">
-      <p class="font-mono" style="font-size: 14px; letter-spacing: 0.08em; color: var(--gold); text-transform: uppercase;">Error 404</p>
-      <h1 class="font-display mt-4" style="font-weight: 500; font-size: clamp(48px, 8vw, 96px); line-height: 1; letter-spacing: -0.03em; color: var(--chalk);">Page not found.</h1>
+      <p class="font-mono" style="font-size: 14px; letter-spacing: 0.08em; color: var(--ghost); text-transform: uppercase;">Error 404</p>
+      <h1 class="font-display mt-4" style="font-weight: 500; font-size: clamp(40px, 6vw, 64px); line-height: 1; letter-spacing: -0.03em; color: var(--chalk);">Page not found.</h1>
       <p class="mt-6 text-body-lg" style="color: var(--ghost); line-height: 1.5;">
-        The page you're looking for may have been moved, deleted, or never existed. Let's get you back on track.
+        The link may be out of date. Start at the homepage or see how Kaldon checks a product idea.
       </p>
       <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
         <Button variant="primary" href="/">Back to home</Button>
-        <Button variant="secondary" href="/pricing">View pricing</Button>
+        <Button variant="secondary" href="/how-it-works">How Kaldon works</Button>
       </div>
     </div>
   </section>

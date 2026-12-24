@@ -218,9 +218,9 @@ You can add these as:
 
 [Kaldon](https://kaldon.io) is built to handle this entire workflow in one platform. The **Discover** phase identifies unmet demand by analyzing which attributes and use cases the market is searching for but existing listings do not expose. The **Build** phase generates SKU-level product records with all required attributes, schema, and compatibility data already filled in. The **Create** phase produces descriptions, images, and marketing content that include structured data hooks for AI agents.
 
-Instead of manually auditing 200 SKUs, then paying a freelancer to write attribute-rich descriptions, then configuring schema plugins, you run one pipeline. Kaldon outputs product records that are AI-agent-ready by default: complete attributes, valid schema, use-case tags, compatibility lists. It replaces the stack of Jungle Scout Brand Owner + Helium 10 Diamond + ChatGPT Pro + Jasper + Canva Teams + Midjourney + premium Shopify apps that together cost $18,000 to $50,000 per year. Kaldon Growth is $149/month and covers the whole pipeline.
+Instead of manually auditing 200 SKUs, then paying a freelancer to write attribute-rich descriptions, then configuring schema plugins, you run one pipeline. Kaldon outputs product records that are AI-agent-ready by default: complete attributes, valid schema, use-case tags, compatibility lists. It replaces the stack of Jungle Scout Brand Owner + Helium 10 Diamond + ChatGPT Pro + Jasper + Canva Teams + Midjourney + premium Shopify apps that together cost $18,000 to $50,000 per year. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_shopping_agents_product_data_optimization_2026) and audit your first product in under 10 minutes.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_shopping_agents_product_data_optimization_2026) for monthly allowances and optional costs before you decide.
 
 ## Monitoring AI Agent Citations and Performance
 
@@ -276,7 +276,7 @@ Agent-driven orders tripled on Shopify in Q2 2026. Traffic from AI chats to eCom
 
 The retailers and brands winning in this environment are the ones treating AI agents as a first-class acquisition channel. They audit their catalogs for machine-readable data, fix schema gaps, populate attributes, and keep inventory current. They also use those audits to discover unmet demand and build products the market is asking for but competitors are not shipping.
 
-[Kaldon](https://kaldon.io/features) automates this entire workflow: discover unmet demand, build AI-ready product records, create content and visuals, launch across channels, and grow. [Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_shopping_agents_product_data_optimization_2026) and see how clean product data wins.
+[Kaldon](https://kaldon.io/features) automates this entire workflow: discover unmet demand, build AI-ready product records, create content and visuals, launch across channels, and grow. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_ai_shopping_agents_product_data_optimization_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

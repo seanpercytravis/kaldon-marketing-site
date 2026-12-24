@@ -203,9 +203,9 @@ The two-pass workflow (mechanical filter first, manual review second) eliminates
 
 The output is a ranked shortlist of products that survive real-world economics and have verifiable demand. You then move to the Build phase to order samples, verify suppliers, and finalize your first purchase order.
 
-Kaldon Growth is $149 per month and replaces the 6+ subscriptions most sellers stack to run this workflow manually: Jungle Scout Brand Owner ($999/year), Helium 10 Diamond ($2,388/year), and assorted spreadsheet tools.
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_wholesale_price_list_amazon_profit_validation_workflow_2026) and upload your first price list in under 5 minutes.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_wholesale_price_list_amazon_profit_validation_workflow_2026) for monthly allowances and optional costs before you decide.
 
 ## Why this workflow matters in 2026
 
@@ -231,7 +231,7 @@ For the full unmet-demand playbook, see [Find a Winning eCommerce Product: The U
 
 ---
 
-**Ready to validate your first wholesale price list?** [Start your free Kaldon trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_wholesale_price_list_amazon_profit_validation_workflow_2026) and upload your supplier spreadsheet in under 5 minutes. No credit card required.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_wholesale_price_list_amazon_profit_validation_workflow_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

@@ -21,7 +21,7 @@ lastUpdated: "2026-12-18"
 The question moved from "which model writes better" to "which assistant can safely reach my data." Three signals from the last few weeks show it.
 
 - Amazon's Selling Partner plugin is in U.S. beta. It connects listings, inventory, and sales data to AI assistants. Amazon warns that when data is missing (cost of goods, supplier lead times), an assistant can give plausible but invented answers.
-- Third-party tools now expose data to both assistants through MCP connections. Ecominsights covers 5M+ products and 520,000+ keywords. InsightLeap offers read-only Vendor Central queries with a 14-day trial for up to 50 listings.
+- Third-party tools now expose data to both assistants through MCP connections. Ecominsights covers 5M+ products and 520,000+ keywords.
 - Trade press reported on Dec. 7 to 9 that Claude's browser tools were blocked from Amazon domains, while API and MCP routes reportedly still worked. A seller post said Anthropic called it an accidental change and restored access. These are press and community reports, not an official policy notice.
 
 The lesson: the model matters less than what it is connected to, and how fragile that connection is. Keep this in mind as we go through the five workflows.
@@ -134,7 +134,7 @@ Start with one $20 plan, not two. A seller thread this month gave the same advic
 
 The cost math matters too. A premium DIY seller stack (research tools, content tools, design tools, social schedulers, store apps, and per-launch services) can run $18,000 to $50,000+ per year. A chatbot is one small line in it. If you are launching a product from scratch, the bigger cost is picking the wrong product, not paying for the wrong assistant.
 
-That is why Kaldon starts with Discover, which finds unmet demand, before Build, Create, Launch, and Grow. The process comes from 150+ brand launches. Kaldon Growth is $149/month. See [pricing](https://kaldon.io/pricing), or [start a free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_chatgpt_vs_claude_amazon_sellers_which_ai_worth_paying_for_by_workflow_2026) and run your first discovery against a category you already know. Learn more at [kaldon.io](https://kaldon.io).
+That is why Kaldon starts with Discover, which finds unmet demand, before Build, Create, Launch, and Grow. [Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_chatgpt_vs_claude_amazon_sellers_which_ai_worth_paying_for_by_workflow_2026) for monthly allowances and optional costs before you decide.
 
 ## The bottom line
 

@@ -154,7 +154,7 @@ Because GMV Max attributes all orders for promoted products (paid, organic, and 
 
 **Method 4: Independent pixel verification.** If you also run a Shopify or WooCommerce store and you pixel both sites, compare TikTok Shop attributed orders to your own pixel data. If TikTok claims 1,000 orders but your pixel only saw 400 TikTok-referred sessions, the gap is organic and affiliate attribution. This method only works if you cross-list inventory.
 
-Kaldon does not currently integrate with TikTok Shop campaign APIs, but the [contribution margin framework](/blog/tiktok-amazon-walmart-contribution-margin-calculator-framework-2026) gives you the spreadsheet backbone to run method 1 and method 3 manually.
+Export the current fees, orders and refunds from the system of record, then calculate contribution margin for this SKU.
 
 ## When to Pause GMV Max Instead of Lowering Your Target
 
@@ -172,7 +172,7 @@ If your campaign is not delivering, the instinct is to lower your ROI target to 
 
 The goal is not to make GMV Max work at any cost. The goal is to scale profit. If the tool cannot deliver at your margin floor, it is the wrong tool for your business right now.
 
-[Start a free trial at Kaldon](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_gmv_max_roi_calculator_target_framework_2026) to model contribution margin, discover unmet demand with defensible margins, and validate product economics before you allocate ad budget.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_gmv_max_roi_calculator_target_framework_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently Asked Questions
 

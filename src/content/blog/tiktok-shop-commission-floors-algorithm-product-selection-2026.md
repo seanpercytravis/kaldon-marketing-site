@@ -130,7 +130,7 @@ The only edge a new seller has is **speed to unmet demand**. Established brands 
 
 Start with these filters:
 
-1. **Unmet demand signal.** The product must solve a problem people are actively asking about but not finding solutions for. Use [Kaldon's Discover phase](https://kaldon.io/features) or manually scrape Amazon questions, TikTok comments, Reddit threads, and Google autocomplete.
+1. Draft from a verified product brief, then review claims, rights and channel rules before publishing.
 
 2. **Margin floor of 60% after COGS.** If your total platform cost is 25–30%, you need at least 60% gross margin to leave room for ads, fulfillment, and profit. That means COGS under 40% of retail price.
 
@@ -158,7 +158,7 @@ Kaldon was built for exactly this shift. The platform's [5-phase workflow](https
 
 The entire system assumes you are competing on **product-market fit and speed**, not on outspending competitors on affiliate commissions. That is the only model that survives the August 2026 rule changes.
 
-You can [start a free trial of Kaldon Growth](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_commission_floors_algorithm_product_selection_2026) and run Discover on your category in under 10 minutes.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_commission_floors_algorithm_product_selection_2026) for monthly allowances and optional costs before you decide.
 
 ## What happens to existing products that were built around high affiliate commissions
 
@@ -225,7 +225,7 @@ If you are launching a new product in Q4 2026 or Q1 2027:
 
 1. **Audit your current product selection process.** If you start with "what is selling well on Amazon?" or "what has high TikTok Shop GMV?", you are using the wrong filter. Start with "what is the market asking for that nobody is shipping?"
 
-2. **Run Discover on your category.** Use [Kaldon's Discover phase](https://kaldon.io/features) or manually scrape Amazon questions, TikTok comments, Reddit, and Google autocomplete for demand signals. Look for repeated asks, frustrations with existing products, and questions with no good answers.
+2. Record the buyer complaint, source date and competing offers, then test whether people will pay for the proposed fix.
 
 3. **Model your economics at 8–10% affiliate commissions and 25–30% total platform cost.** If your product does not work at those numbers, it will not work on TikTok Shop in 2026. Find a different product or a different platform.
 
@@ -235,7 +235,7 @@ If you are launching a new product in Q4 2026 or Q1 2027:
 
 The window to adapt is short. Sellers who pivot to unmet demand in Q4 2026 will own their categories in 2027. Sellers who wait until mid-2027 will find that the best opportunities are already taken.
 
-[Start your free Kaldon Growth trial here](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_commission_floors_algorithm_product_selection_2026) and run your first Discover search in under 10 minutes.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_commission_floors_algorithm_product_selection_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

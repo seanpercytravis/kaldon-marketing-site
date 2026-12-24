@@ -1,180 +1,71 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import PageHero from '../../components/ui/PageHero.astro';
-import Button from '../../components/ui/Button.astro';
 import UseCaseCrossLinks from '../../components/ui/UseCaseCrossLinks.astro';
 import { appUrl } from '../../lib/urls';
-
-const painPoints = [
-  { title: 'Stuck on one marketplace', desc: 'All your revenue comes from Amazon. One algorithm change, one policy update, one suspended listing, and your income disappears overnight. You know diversification is critical, but you don\'t have time to figure out Walmart, DTC, and social commerce on your own.' },
-  { title: 'No DTC presence', desc: "You're building someone else's brand on someone else's platform. Your customers don't know your name. You have no email list, no direct relationship, and no way to market to them outside of Amazon. Your margins are shrinking and you have no leverage." },
-  { title: 'Brand feels amateur', desc: 'Your listings convert, but your brand wouldn\'t survive outside Amazon. Your logo was made in 10 minutes. Your social media is inconsistent or nonexistent. Wholesale buyers and retail partners take one look at your brand and pass.' },
+const problems = [
+  [
+    "Catalog success can mislead",
+    "A current bestseller may reflect your audience, channel or season rather than demand for a new product."
+  ],
+  [
+    "Costs change by channel",
+    "Fees, freight, returns and ad spend can change the economics of an adjacent item."
+  ],
+  [
+    "A draft is not a launch",
+    "New listings, content and stores need approval, publishing and live checks before they count as active channels."
+  ]
 ];
-
-const howItHelps = [
-  { title: 'Vet your current products', desc: "Kaldon's Vet Product mode analyzes the products you're already selling and surfaces pricing gaps, demand shifts, review trends, and creative opportunities. Data-driven optimization, not guesswork." },
-  { title: 'Expand to adjacent unmet demand', desc: 'Kaldon identifies the next products your existing brand is positioned to own: validated UVP, verified supplier, and on-brand launch assets ready in minutes.' },
-  { title: 'Professional brand upgrade', desc: 'Generate a complete brand identity from your existing product data: logo, colors, typography, voice. Your brand goes from amateur to premium in minutes, applied across every new channel.' },
-  { title: 'One-click store deployment', desc: 'Deploy a full DTC store with checkout, automated emails, SMS, chatbot, and blog engine. Your Amazon customers start finding you directly. Your margins improve.' },
-  { title: 'Unified content management', desc: 'Manage content across Amazon, Walmart, your DTC store, and 5 social platforms from one dashboard. Consistent brand voice everywhere.' },
-  { title: 'Auto-published SEO blog', desc: 'Hands-free autopilot: AI writes GEO-optimized SEO articles in your brand voice and auto-publishes on a weekly schedule. Structured data baked in.' },
+const steps = [
+  [
+    "Pick a neighboring problem",
+    "Start with a customer request, review pattern or support question tied to your existing brand."
+  ],
+  [
+    "Compare the candidate",
+    "Read the report for buyer evidence, alternatives, estimated economics and what remains unknown."
+  ],
+  [
+    "Validate the physical product",
+    "Get a supplier quote and sample. Check quality, claims, packaging and channel rules."
+  ],
+  [
+    "Launch one controlled test",
+    "Approve content, publish deliberately and measure real orders, returns and customer feedback."
+  ]
 ];
-
-const results = [
-  'Revenue diversified across 3+ channels instead of dependent on one',
-  'Direct customer relationships with email list and DTC store',
-  'Professional brand identity that commands premium pricing',
-  'Walmart intelligence and DTC storefront alongside your Amazon presence',
-  'Automated content and marketing across every channel',
-  'Higher margins on DTC sales without marketplace fees',
+const evidence = [
+  "Customer messages and review themes from the current catalog",
+  "Actual landed costs and channel fees",
+  "Supplier quotes and sample observations",
+  "Sales, returns and support outcomes after a live test"
 ];
-
-const structuredData = [
-  {
-    '@context': 'https://schema.org',
-    '@type': 'Service',
-    name: 'Kaldon for Existing eCommerce Brands',
-    serviceType: 'Multi-Channel eCommerce Intelligence',
-    description:
-      'Kaldon helps existing Amazon sellers vet their current catalog, discover adjacent unmet demand, and expand into Walmart, DTC, and social commerce with on-brand launch assets.',
-    url: 'https://kaldon.io/use-cases/existing-brands',
-    provider: {
-      '@type': 'Organization',
-      '@id': 'https://kaldon.io/#org',
-      name: 'Kaldon',
-      url: 'https://kaldon.io',
-      logo: 'https://kaldon.io/images/logos/kaldon-logo-dark.svg',
-    },
-    areaServed: 'Worldwide',
-    audience: {
-      '@type': 'Audience',
-      audienceType: 'Established eCommerce brands',
-      name: 'Amazon sellers and existing online brands expanding to multi-channel',
-    },
-  },
+const faqs = [
+  [
+    "Will Kaldon verify demand for my next product?",
+    "No. It can organize signals and a proposed test. Your customers, suppliers and live sales provide stronger proof."
+  ],
+  [
+    "Should I move my store?",
+    "Only after testing checkout, fulfillment, integrations and data migration against your current operations."
+  ],
+  [
+    "Are new channels included automatically?",
+    "A draft asset does not create an active channel. Confirm eligibility, approval, publishing and live operation for each destination."
+  ]
 ];
+const exampleUrl = appUrl('/discover/example-report', 'use_cases_existing_brands_example');
+const offerUrl = appUrl('/pricing', 'use_cases_existing_brands', { extra: { coupon: 'LOCK IN' } });
+const structuredData = [{ '@context': 'https://schema.org', '@type': 'Service', name: "Kaldon for Existing Brands: Vet the Next Product", description: "Use your current catalog and customer insight to evaluate adjacent products. Compare evidence, costs and unanswered questions before expanding.", provider: { '@type': 'Organization', '@id': 'https://kaldon.io/#org' }, url: 'https://kaldon.io/use-cases/existing-brands' }, { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }];
 ---
-
-<BaseLayout
-  title="Kaldon for Existing Brands · Expand Beyond Amazon"
-  description="You already sell. Kaldon takes your existing brand multi-channel: Walmart, DTC, social, with intelligence, auto-generated content, and direct customer relationships."
-  structuredData={structuredData}
->
-  <PageHero
-    kicker="For Existing Brands"
-    headline="Vet your current products. Ship the next ones."
-    subhead="You're already selling. Kaldon runs in three modes for you: VET your existing catalog to find optimization wins; DISCOVER adjacent unmet demand your brand is positioned to own; EXPAND across new marketplaces with on-brand launch assets. One platform covers all three."
-    stats={[
-      { label: 'New marketplaces', numeral: 2, sub: 'Walmart + your DTC store' },
-      { label: 'Brand assets auto-generated', numeral: 'All', sub: 'Listings, content, landing pages', accent: 'gold' },
-      { label: 'Content per month', numeral: 30, suffix: '+', sub: 'Across 5 social platforms', accent: 'signal' },
-    ]}
-  >
-    <div class="mt-8 flex justify-center">
-      <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'use_cases_existing_brands_hero', { extra: { coupon: 'LOCK IN' } })} data-event="existing_brands_hero_cta">
-        See Scale offer
-        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
-        </svg>
-      </Button>
-    </div>
-  </PageHero>
-
-  <section class="section-spacing" style="background: var(--void);">
-    <div class="container-custom max-w-5xl">
-      <header class="max-w-prose mx-auto text-center mb-12">
-        <span class="kicker">Where you're stuck</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          Three walls every Amazon seller hits.
-        </h2>
-      </header>
-      <div class="grid md:grid-cols-3 gap-4">
-        {painPoints.map((p, i) => (
-          <div class="use-card">
-            <span class="use-num">{String(i + 1).padStart(2, '0')}</span>
-            <h3 class="use-title">{p.title}</h3>
-            <p class="use-body">{p.desc}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <section class="section-spacing" style="background: var(--void);">
-    <div class="container-custom max-w-5xl">
-      <header class="max-w-prose mx-auto text-center mb-12">
-        <span class="kicker">What changes with Kaldon</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          Take what you've built multi-channel.
-        </h2>
-      </header>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-        {howItHelps.map((item) => (
-          <div class="use-card">
-            <h3 class="use-title">{item.title}</h3>
-            <p class="use-body">{item.desc}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
-  <section class="section-spacing" style="background: var(--void);">
-    <div class="container-custom max-w-3xl">
-      <header class="text-center mb-10">
-        <span class="kicker">The outcome</span>
-        <h2 class="font-display font-semibold" style="font-weight: 600; font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15; letter-spacing: -0.015em; color: var(--chalk);">
-          What your business looks like six months later.
-        </h2>
-      </header>
-      <ul class="results-list">
-        {results.map((r) => (
-          <li>
-            <svg class="w-4 h-4" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-              <path d="M4 10.5 L8 14.5 L16 6" stroke="#FFB800" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-            <span>{r}</span>
-          </li>
-        ))}
-      </ul>
-    </div>
-  </section>
-
+<BaseLayout title={"Kaldon for Existing Brands: Vet the Next Product"} description={"Use your current catalog and customer insight to evaluate adjacent products. Compare evidence, costs and unanswered questions before expanding."} structuredData={structuredData}>
+  <section class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-5xl"><p class="kicker">For existing brands</p><h1 class="font-display text-chalk mt-3" style="font-size: clamp(40px, 5.5vw, 60px); line-height: 1.08; letter-spacing: -0.022em;">What would your customers buy next?</h1><p class="text-body-lg text-ghost mt-5 max-w-3xl">Use complaints about a product you already sell to compare two options. Could you improve it, or is there a reason to add a new product?</p><div class="mt-8 flex flex-wrap gap-3"><a class="btn-primary min-h-11" href={exampleUrl} data-event="existing_brands_example_click">Read an example report <span aria-hidden="true">→</span></a><a class="secondary-link" href="#workflow">See the process</a></div><p class="text-sm text-ghost mt-3">No account needed. The example shows a candidate analysis, not verified sales.</p></div></section>
+  <section class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-5xl"><p class="kicker">The decision</p><h2 class="font-display text-chalk mt-2 text-3xl sm:text-4xl">Three expansion risks to name early</h2><div class="mt-7 grid md:grid-cols-3 gap-4">{problems.map(([title, body]) => <article class="border border-hairline rounded-card p-5 sm:p-6" style="background: var(--deep-space);"><h3 class="font-display text-xl text-chalk">{title}</h3><p class="text-ghost mt-3 leading-relaxed">{body}</p></article>)}</div></div></section>
+  <section id="workflow" class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-4xl"><p class="kicker">The workflow</p><h2 class="font-display text-chalk mt-2 text-3xl sm:text-4xl">From catalog signal to a real test</h2><ol class="mt-7 space-y-3">{steps.map(([title, body], i) => <li class="flex gap-4 border border-hairline rounded-card p-5 sm:p-6" style="background: var(--deep-space);"><span class="font-mono text-chalk" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><div><h3 class="font-display text-xl text-chalk">{title}</h3><p class="text-ghost mt-2 leading-relaxed">{body}</p></div></li>)}</ol></div></section>
+  <section class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-4xl grid md:grid-cols-2 gap-8"><div><p class="kicker">Evidence to keep</p><h2 class="font-display text-chalk mt-2 text-3xl">Bring your own evidence to the report</h2><ul class="mt-5 space-y-3">{evidence.map((item) => <li class="border-t border-hairline pt-3 text-ghost">{item}</li>)}</ul></div><div><p class="kicker">Fit check</p><h2 class="font-display text-chalk mt-2 text-3xl">When this helps</h2><p class="text-ghost mt-5 leading-relaxed">Best when you have a catalog and customer data to challenge the report. Keep existing commerce systems stable while you test a new product idea.</p><a class="secondary-link mt-4 !px-0" href={exampleUrl} data-event="existing_brands_example_click">Inspect the example report <span aria-hidden="true">↗</span></a></div></div></section>
+  <section class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-4xl"><p class="kicker">Monthly use</p><h2 class="font-display text-chalk mt-2 text-3xl sm:text-4xl">Know the allowance before you plan</h2><p class="text-ghost mt-4 leading-relaxed">Kaldon offers one subscription to new buyers. Check eligibility, total charge, renewal terms and optional costs on the pricing page.</p><div data-offer-verified hidden class="mt-5 border border-hairline rounded-card p-5" style="background: var(--deep-space);"><p class="text-chalk font-medium">Scale LOCK IN: $97 USD per paid month</p><p class="text-ghost mt-2">For eligible new paid subscriptions: 2 full analyses and 2 separate discovery scan attempts each paid month. No content credits are included. Extra analyses are $39.99 each; optional credits start at $19 for 100. The rate lasts while the monthly Scale subscription stays active. Canceling or switching ends it.</p></div><a class="secondary-link mt-4 !px-0" href="/pricing">Read current pricing and terms</a></div></section>
+  <section class="section-spacing" style="background: var(--void);"><div class="container-custom max-w-3xl"><p class="kicker">Questions</p><h2 class="font-display text-chalk mt-2 text-3xl sm:text-4xl">Before you start</h2><div class="mt-6 space-y-3">{faqs.map(([q, a]) => <details class="border border-hairline rounded-card" style="background: var(--deep-space);"><summary class="cursor-pointer min-h-[52px] p-5 text-chalk font-medium focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold rounded-card">{q}</summary><p class="text-ghost px-5 pb-5 leading-relaxed">{a}</p></details>)}</div></div></section>
   <UseCaseCrossLinks current="existing-brands" />
-
-  <section class="section-spacing-lg relative overflow-hidden" style="background: var(--void);">
-    <div
-      class="absolute inset-0 pointer-events-none"
-      style="background-image: radial-gradient(circle, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 24px 24px; -webkit-mask-image: radial-gradient(ellipse at center, black 0%, transparent 75%); mask-image: radial-gradient(ellipse at center, black 0%, transparent 75%);"
-      aria-hidden="true"
-    ></div>
-    <div class="container-custom relative z-10 text-center max-w-prose mx-auto">
-      <h2 class="font-display" style="font-weight: 500; font-size: clamp(32px, 4.5vw, 48px); line-height: 1.08; letter-spacing: -0.022em; color: var(--chalk);">
-        One channel today. Every channel tomorrow.
-      </h2>
-      <p class="mt-5 text-body-lg" style="color: var(--ghost);">
-        Scale LOCK IN includes 2 full analyses and 2 separate discovery scan attempts each paid month.
-      </p>
-      <div class="mt-8">
-        <Button variant="primary" size="large" href="/pricing" data-offer-href={appUrl('/pricing', 'use_cases_existing_brands_final', { extra: { coupon: 'LOCK IN' } })} data-event="existing_brands_final_cta">
-          See Scale offer
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5-5 5M6 12h12"/>
-          </svg>
-        </Button>
-      </div>
-    </div>
-  </section>
+  <section class="section-spacing-lg" style="background: var(--void);"><div class="container-custom max-w-3xl"><h2 class="font-display text-chalk text-3xl sm:text-4xl">Use your customer knowledge to make the next call.</h2><p class="text-ghost mt-4">Inspect the report first. If the workflow fits, review the current offer and limits before subscribing.</p><p data-offer-verified hidden class="text-ghost mt-4 text-sm">Eligible new paid subscriptions: $97 USD monthly, 2 full analyses, 2 separate scan attempts, 0 content credits. Extra analyses and credits cost more. The rate ends if you cancel or switch.</p><div class="mt-6 flex flex-wrap gap-3"><a class="btn-primary min-h-11" href="/pricing" data-offer-href={offerUrl} data-event="existing_brands_final_cta">See Scale offer <span aria-hidden="true">→</span></a><a class="secondary-link" href={exampleUrl} data-event="existing_brands_example_click">Read example report</a></div></div></section>
 </BaseLayout>
-
-<style>
-  .use-card { padding: 26px 24px; background: var(--deep-space); border: 1px solid var(--hairline); border-radius: 12px; transition: border-color 160ms var(--ease-out-quad); }
-  .use-card:hover { border-color: var(--hairline-active); }
-  .use-num { display: block; font-family: var(--font-mono); font-size: 13px; font-weight: 500; color: var(--gold); letter-spacing: -0.01em; margin-bottom: 10px; }
-  .use-title { font-family: var(--font-display); font-weight: 600; font-size: 17px; color: var(--chalk); letter-spacing: -0.01em; margin-bottom: 8px; }
-  .use-body { font-size: 14px; line-height: 1.55; color: var(--ghost); letter-spacing: -0.005em; }
-
-  .results-list { display: flex; flex-direction: column; gap: 14px; padding: 32px; background: var(--deep-space); border: 1px solid var(--hairline); border-radius: 12px; }
-  .results-list li { display: flex; align-items: flex-start; gap: 12px; font-size: 15px; line-height: 1.55; color: var(--text-secondary); letter-spacing: -0.005em; }
-  .results-list svg { flex-shrink: 0; margin-top: 4px; }
-</style>
+<style>.secondary-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; color: var(--chalk); text-decoration: underline; text-underline-offset: 4px; border-radius: 4px; } .secondary-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }</style>

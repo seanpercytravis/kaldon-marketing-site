@@ -108,7 +108,7 @@ Kaldon discovers unmet demand the market is paying for but nobody is shipping ye
 
 For existing catalogs, Kaldon's intelligence layer tracks keyword rank, Featured Offer share, conversion rate, and contribution margin across your entire portfolio, so you can identify which SKUs have pricing authority and which do not. This turns the Haul opt-out decision from guesswork into a segmented, margin-protected strategy.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_haul_auto_enrollment_product_opt_out_brand_control_framework_2026) and validate pricing authority before channel decisions.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_haul_auto_enrollment_product_opt_out_brand_control_framework_2026) for monthly allowances and optional costs before you decide.
 
 ## How to Opt Out of Amazon Haul (Account-Level)
 
@@ -154,7 +154,7 @@ The [product ladder framework](/blog/amazon-brand-strategy-product-ladder-framew
 
 Kaldon discovers unmet demand before you launch, so you know whether a product will have pricing authority or compete on price from day one. That intelligence turns the Haul opt-out decision from a reactive policy choice into a proactive catalog-architecture strategy.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_haul_auto_enrollment_product_opt_out_brand_control_framework_2026) and validate pricing authority before channel decisions.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_haul_auto_enrollment_product_opt_out_brand_control_framework_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

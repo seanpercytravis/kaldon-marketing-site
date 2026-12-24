@@ -157,7 +157,7 @@ Auditing is reactive. Governance is proactive. The goal is to catch violations b
 - Route flagged videos to a compliance queue for human review before they accumulate significant impressions.
 - Generate a weekly compliance report showing: total AI videos discovered, pass rate, violation breakdown, and removal status.
 
-This is the governance model [Kaldon](https://kaldon.io) productizes in the **Create** and **Launch** phases of the 5-phase eCommerce intelligence platform. Instead of manually diffing product pages and running spreadsheet audits, Kaldon's workflow automatically discovers platform-generated AI assets, audits them against TikTok's AIGC policy matrix, and generates a compliance manifest linking each video to product truth, performance data, and violation risk.
+Check the current platform rule and the supplier's document for this exact SKU before publication or ordering.
 
 ## Step 4: Build a TikTok Shop AIGC Compliance Manifest
 
@@ -216,7 +216,7 @@ If your brand positioning emphasizes transparency and product accuracy, AI-gener
 
 Once you have a repeatable governance framework, you can scale AI-generated content production without proportional compliance risk. Many sellers avoid AI video tools because they fear TikTok enforcement. A systematic audit and disclosure process removes that blocker, allowing you to produce 10x the shoppable video content of competitors who are still shooting everything with human talent.
 
-This is the operational model Kaldon enables in the **Create** and **Grow** phases: AI-generated product videos, catalog assets, and social content are produced at scale, but every asset is automatically audited for platform-specific compliance (TikTok AIGC rules, Amazon synthetic-performer tags, FTC disclosure requirements) before publication. The system generates a compliance report for each SKU, linking AI edits to product truth and performance outcomes, so you can move fast without accumulating violations.
+Inspect each image and its source file, then check the marketplace's current disclosure rules before upload.
 
 ## TikTok Shop AIGC Enforcement: What Happens When You Violate
 
@@ -292,7 +292,7 @@ If you are launching a new product, expanding from Amazon to [TikTok Shop](/blog
 
 For sellers who want to automate this entire workflow, [Kaldon](https://kaldon.io) productizes the 5-phase process: **Discover** unmet demand, **Build** the product spec, **Create** compliant AI assets with automatic AIGC audits, **Launch** with platform-specific disclosure and governance, and **Grow** with unified performance tracking across TikTok, Amazon, and Shopify. The Create phase includes policy-aware AI video generation, compliance manifests, and automated flagging of product misrepresentation, exaggerated claims, and missing disclosure labels.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_ai_video_compliance_auto_generated_content_control_2026) and audit your first 20 SKUs in under an hour, with full compliance reports and platform-specific violation flagging built in.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_tiktok_shop_ai_video_compliance_auto_generated_content_control_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

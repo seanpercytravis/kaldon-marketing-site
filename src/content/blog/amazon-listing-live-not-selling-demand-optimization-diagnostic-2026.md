@@ -195,7 +195,7 @@ Kaldon's 5-phase framework (Discover, Build, Create, Launch, Grow) prevents that
 
 The difference between a product that sells and a product that sits in FBA is almost always the demand test. If you validate demand first, the rest is execution. If you skip demand and go straight to optimization, you will spend months fixing a product the market does not want.
 
-[Start your free trial here](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_listing_live_not_selling_demand_optimization_diagnostic_2026) and run the diagnostic framework on your current listing, or use the Discover phase to find your next product with proven demand.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_listing_live_not_selling_demand_optimization_diagnostic_2026) for monthly allowances and optional costs before you decide.
 
 ## Quick-Reference Diagnostic Checklist
 

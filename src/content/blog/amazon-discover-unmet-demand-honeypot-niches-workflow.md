@@ -129,7 +129,7 @@ This workflow layers four operational filters on top of any Discover Unmet Deman
 
 ## How Kaldon's 5-Phase System Automates Honeypot Filtering
 
-The [Discover phase](/blog/find-winning-ecommerce-product-unmet-demand-playbook) inside Kaldon runs this four-filter workflow automatically on every keyword signal, including Amazon's Discover Unmet Demand data. Instead of manually reverse-engineering margin, return risk, operational constraints, and defensibility for each keyword, Kaldon's AI:
+Export the current fees, orders and refunds from the system of record, then calculate contribution margin for this SKU.
 
 1. Ingests Discover Unmet Demand keywords and search volume.
 2. Pulls competitor pricing, FBA fee estimates, and PPC benchmarks from Amazon's API.
@@ -142,7 +142,7 @@ This turns a 4-hour manual analysis per keyword into a 30-second automated filte
 
 The [Build phase](/blog/amazon-discover-unmet-demand-validation-framework) then takes the qualified keywords and generates SKU-level business cases: landed cost, pricing strategy, PPC budget, and inventory plan. The [Create phase](/blog/validate-product-uvp-before-buying-inventory) produces listings, visuals, and social content. The Launch and Grow phases handle store setup and post-launch optimization.
 
-Every step is built to **avoid honeypot niches** by filtering for economic viability before you commit capital. You can start a free trial at [app.kaldon.io/signup](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_discover_unmet_demand_honeypot_niches_workflow) and run the four-filter workflow on your own Discover Unmet Demand keywords in under 10 minutes.
+Every step is built to **avoid honeypot niches** by filtering for economic viability before you commit capital. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Real Honeypot Niche Patterns to Watch For
 
@@ -235,7 +235,7 @@ Rarely. Honeypot niches fail due to **structural economic problems**, not execut
 
 Kaldon's Discover phase automates the four-filter honeypot avoidance workflow on every keyword, including Amazon's Discover Unmet Demand data. You see margin projections, return-risk scores, operational flags, and defensibility ratings before you commit capital. The system flags honeypot niches and excludes them from your pipeline automatically.
 
-Start a free trial at [app.kaldon.io/signup](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_discover_unmet_demand_honeypot_niches_workflow) and run the workflow on your own keywords in under 10 minutes. No credit card required.
+See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Frequently asked questions
 
@@ -259,3 +259,4 @@ Check category baselines: apparel runs 20 to 40 percent, home fragrance runs 15 
 
 Rarely. Honeypot niches fail due to structural economic problems, not execution problems. Better branding does not fix margin compression or high return rates. The only way to succeed is to solve the structural problem with exclusive supply, IP, or a business model that turns returns into data.
 
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_discover_unmet_demand_honeypot_niches_workflow) for monthly allowances and optional costs before you decide.

@@ -167,7 +167,7 @@ Kaldon is a unified 5-phase platform that productizes the 3-SKU Ladder Framework
 4. **Launch:** Kaldon's launch playbooks sequence your SKUs across quarters, with cash flow projections and cross-sell tactics built in.
 5. **Grow:** Kaldon tracks cross-sell velocity, brand store traffic, and SKU-level profitability, so you know when to launch SKU 4 or double down on SKU 2.
 
-Kaldon Growth is $149 per month. That is less than one month of Jungle Scout Cobalt or Helium 10 Diamond, and it covers the entire pipeline from demand discovery to brand growth. You can [start a free trial here](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_brand_strategy_product_ladder_framework_2026) and map your first product ladder in under an hour.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_amazon_brand_strategy_product_ladder_framework_2026) for monthly allowances and optional costs before you decide.
 
 If you are serious about building a brand that compounds, not a product that plateaus, this is the framework. The 3-SKU Ladder turns Amazon data into brand architecture and gives you a repeatable system to own a category, not just rank for a keyword.
 

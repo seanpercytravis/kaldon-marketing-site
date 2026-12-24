@@ -188,7 +188,7 @@ The Build phase connects supplier quotes, inbound freight, and compliance costs 
 
 For sellers launching their first product, Kaldon's margin model answers the single most important question: will this product make money after every real cost is accounted for? For sellers with existing catalogs, it identifies which SKUs are profitable, which are breaking even on paper but losing money in reality, and which should be discontinued.
 
-[Start your free trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_calculate_true_product_profitability_risk_adjusted_margin_amazon_walmart_tiktok_2026) and model your first product's true profitability in under 10 minutes.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_calculate_true_product_profitability_risk_adjusted_margin_amazon_walmart_tiktok_2026) for monthly allowances and optional costs before you decide.
 
 ## Why This Matters More in 2026 Than 2024
 

@@ -100,7 +100,7 @@ Here is the profitability difference on a $3,000 budget:
 - Freight/prep: $300
 - PPC (35% ACoS, 30 days): $350
 - Returns reserve: $300
-- Software: $149 (Kaldon Growth plan)
+- See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 - Result: $500+ profit. You sell 80–120 units. Organic rank builds faster. You have capital for replenishment.
 
 The difference is launch ACoS. Unmet demand cuts ad spend by 50–70% because you are not competing for saturated keywords. That margin becomes replenishment capital.
@@ -186,9 +186,9 @@ Here is the recommended stack for a constrained budget:
 
 You can validate demand, write listings, track price history, and launch a product for $40/month. The question is whether paid research tools provide enough incremental value to justify the cost before you have proven product-market fit.
 
-Kaldon Growth ($149/month) replaces the 6+ premium subscriptions most sellers stack: research (Jungle Scout + Helium 10), content (ChatGPT Pro, Jasper, Copy.ai), visuals (Canva Teams, Adobe CC, Midjourney), social (Later, Hootsuite), and store (Shopify Advanced). It also replaces per-launch services like pro photography, listing agencies, and brand studios. A premium DIY stack runs $18,000–$50,000+ per year. Kaldon Growth is $1,788/year and covers the whole pipeline.
+It also replaces per-launch services like pro photography, listing agencies, and brand studios. A premium DIY stack runs $18,000–$50,000+ per year. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
-The ROI calculation on a $3,000 budget is simple: Does the tool save you more than $149 in time, ad spend, or inventory risk in the first month? If you validate unmet demand and avoid a $1,200 inventory order on a saturated product, the tool paid for itself eight times over.
+If you validate unmet demand and avoid a $1,200 inventory order on a saturated product, the tool paid for itself eight times over.
 
 ## Decision framework: Which model fits your $1,000–$3,000 budget?
 
@@ -250,7 +250,7 @@ Here is the workflow:
 4. **Start with the free floor.** Use Amazon's native tools, ChatGPT, and Keepa before paying for software. Add paid tools only when you have validated demand and need scale.
 5. **Launch one product.** Do not split a $3,000 budget across three products. Launch one, validate demand, reach profitability, then reinvest.
 
-If you are ready to validate unmet demand and compress launch costs, [start your free Kaldon trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_fba_launch_budget_1000_3000_realistic_breakdown_2026). The Discover phase identifies rising search volume with limited competition. The Build phase models profitability with 2027 fees. The Create phase generates listings, images, and ad copy. The Launch phase tracks ACoS and organic rank. The Grow phase manages inventory and replenishment.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_fba_launch_budget_1000_3000_realistic_breakdown_2026) for monthly allowances and optional costs before you decide.
 
 A $1,000–$3,000 budget can work in 2026. But only if you validate demand before you order inventory, and only if you target unmet demand instead of cloning saturated products. The constraint is not the budget. The constraint is the playbook.
 
@@ -270,7 +270,7 @@ $3,000 is a constrained test budget. $8,000–$10,000 is more credible for a tig
 
 ### Should I spend $99/month on Helium 10 or Jungle Scout if my total budget is $3,000?
 
-No. Start with Amazon's native tools, ChatGPT, and Keepa (free). Add paid tools only after you validate demand. Every dollar spent on software is a dollar not spent on inventory or PPC. Kaldon Growth ($149/month) replaces the full stack and includes unmet-demand validation.
+No. Start with Amazon's native tools, ChatGPT, and Keepa (free). Add paid tools only after you validate demand. Every dollar spent on software is a dollar not spent on inventory or PPC. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ### What changes to FBA fees in 2027 affect my launch budget?
 

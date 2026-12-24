@@ -14,7 +14,7 @@ const structuredData = [{
 ---
 
 <BaseLayout
-  title="Kaldon Pricing | Current Subscription Offer"
+  title="Kaldon pricing | Monthly reports, scans and credit costs"
   description="See Kaldon's current subscription offer, included analyses and discovery scan attempts, optional credit costs, and terms before you choose."
   structuredData={structuredData}
 >
@@ -22,22 +22,22 @@ const structuredData = [{
     <div class="absolute inset-0 pointer-events-none" style="background-image: radial-gradient(circle, rgba(255,255,255,0.05) 1px, transparent 1px); background-size: 24px 24px; -webkit-mask-image: linear-gradient(to bottom, black 20%, transparent 100%); mask-image: linear-gradient(to bottom, black 20%, transparent 100%);" aria-hidden="true"></div>
     <div class="container-custom relative z-10 max-w-4xl">
       <span class="kicker">Pricing</span>
-      <h1 class="font-display mt-2" style="font-size: clamp(40px, 5.5vw, 56px); line-height: 1.08; letter-spacing: -0.022em; color: var(--chalk);">One plan from product idea to launch.</h1>
-      <p class="mt-5 text-body-lg max-w-2xl" style="color: var(--ghost);">Find demand, review a full product report, and build what the market needs. See exactly what is included each paid month.</p>
+      <h1 class="font-display mt-2" style="font-size: clamp(40px, 5.5vw, 56px); line-height: 1.08; letter-spacing: -0.022em; color: var(--chalk);">What does Kaldon cost?</h1>
+      <p class="mt-5 text-body-lg max-w-2xl" style="color: var(--ghost);">Find product ideas and check the costs before you order stock.</p>
     </div>
 
     <ScaleLockInEntry placement="pricing" />
 
     <div class="container-custom max-w-4xl mt-6" data-offer-fallback>
       <div class="rounded-card border border-hairline p-6" style="background: var(--deep-space);">
-        <p id="offer-status" class="text-chalk font-medium">Checking current offer availability.</p>
-        <p class="mt-2 text-body-sm" style="color: var(--ghost);">Check the app for current subscription terms before creating an account.</p>
+        <p id="offer-status" role="status" class="text-chalk font-medium">Check the current offer in Kaldon.</p>
+        <p class="mt-2 text-body-sm" style="color: var(--ghost);">Open Kaldon to see the latest terms before you create an account.</p>
         <a href={appUrl('/pricing', 'pricing_availability')} class="btn-primary mt-5">Check current pricing <span aria-hidden="true">→</span></a>
       </div>
     </div>
 
     <div class="container-custom max-w-4xl mt-7">
-      <p class="text-body-sm" style="color: var(--ghost);">Want to see the output first? <a href={appUrl('/discover/example-report', 'pricing_example_report')} data-event="pricing_example_report_click" class="text-chalk underline underline-offset-4">Read a complete example report</a>. No account needed.</p>
+      <p class="text-body-sm" style="color: var(--ghost);">Want to see what you get? <a href={appUrl('/discover/example-report', 'pricing_example_report')} data-event="pricing_example_report_click" class="text-chalk underline underline-offset-4">Read a complete example report</a>. No account needed.</p>
     </div>
   </section>
 
@@ -45,15 +45,15 @@ const structuredData = [{
     <div class="container-custom max-w-4xl">
       <header class="max-w-prose mb-8">
         <span class="kicker">What you get</span>
-        <h2 class="font-display text-chalk mt-2" style="font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15;">Your monthly allowance, in plain terms.</h2>
+        <h2 class="font-display text-chalk mt-2" style="font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15;">What can I do each month?</h2>
       </header>
       <div class="grid md:grid-cols-3 gap-4">
-        <div class="offer-detail"><p class="offer-detail-number">2</p><h3>Full analyses</h3><p>Detailed product reports with photos each paid month.</p></div>
-        <div class="offer-detail"><p class="offer-detail-number">2</p><h3>Discovery scan attempts</h3><p>Separate scan attempts to find product ideas each paid month.</p></div>
-        <div class="offer-detail"><p class="offer-detail-number">0</p><h3>Content credits</h3><p>Optional AI tools use purchased credits. Manual edits and downloads are included.</p></div>
+        <div class="offer-detail"><p class="offer-detail-number">2</p><h3>Full analyses</h3><p>Check the buyer problem, photos, competing products and estimated costs. Decide whether to ask for a sample.</p></div>
+        <div class="offer-detail"><p class="offer-detail-number">2</p><h3>Discovery scan attempts</h3><p>Search a market for product ideas. Each attempt counts separately from your full reports.</p></div>
+        <div class="offer-detail"><p class="offer-detail-number">0</p><h3>Content credits</h3><p>Use credits for paid AI tools. You can edit and download your work without buying credits.</p></div>
       </div>
       <div class="rounded-card border border-hairline p-6 mt-5" style="background: var(--deep-space);">
-        <h3 class="font-display text-xl text-chalk">Only if you need more</h3>
+        <h3 class="font-display text-xl text-chalk">What costs extra?</h3>
         <p class="mt-2 text-body-sm" style="color: var(--ghost);"><span data-offer-overage></span> <span data-offer-credits></span> You see a tool's credit cost before using it.</p>
       </div>
     </div>
@@ -62,7 +62,7 @@ const structuredData = [{
   <section class="section-spacing hairline-t" style="background: var(--void);" data-offer-verified hidden>
     <div class="container-custom max-w-4xl">
       <span class="kicker">Offer terms</span>
-      <h2 class="font-display text-chalk mt-2" style="font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15;">Know the terms before you start.</h2>
+      <h2 class="font-display text-chalk mt-2" style="font-size: clamp(28px, 3.5vw, 40px); line-height: 1.15;">Before you pay</h2>
       <div class="mt-7 space-y-3">
         <details class="offer-faq"><summary>Who can get the $97 monthly rate?</summary><p>New paid subscriptions only. The rate stays at $97 USD per month while your monthly Scale subscription continues. Canceling or switching plans ends the rate.</p></details>
         <details class="offer-faq"><summary>What happens after I use my included analyses or scans?</summary><p>The allowances renew each paid month. Extra full analyses are $39.99 each, or you can wait for the next paid month. Discovery scan attempts use a separate allowance.</p></details>
@@ -70,7 +70,7 @@ const structuredData = [{
       </div>
       <div class="mt-9 flex flex-col sm:flex-row sm:items-center gap-4">
         <a href={appUrl('/pricing', 'pricing_final_cta', { extra: { coupon: 'LOCK IN' } })} class="btn-primary btn-large max-w-full whitespace-normal text-center !h-auto min-h-[52px] py-2" data-event="pricing_final_cta">Get Scale LOCK IN · $97/month <span aria-hidden="true">→</span></a>
-        <a href="/demo" class="link-arrow">See a demo <span class="arrow" aria-hidden="true">→</span></a>
+        <a href="/demo" class="link-arrow">See how it works <span class="arrow" aria-hidden="true">→</span></a>
       </div>
     </div>
   </section>

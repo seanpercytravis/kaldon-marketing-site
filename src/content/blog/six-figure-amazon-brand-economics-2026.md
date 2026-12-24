@@ -278,7 +278,7 @@ If you are launching a new Amazon brand in 2026 targeting $250K revenue in year 
 
 The brands that fail in 2026 are undercapitalized. They launch with $10K, run out of cash after the first restock, miss Prime Day or Q4, and never build momentum. The brands that succeed budget $30K to $50K, have a 12-month runway, and treat months 1 to 6 as the investment phase, not the profit phase.
 
-Kaldon's [pricing page](https://kaldon.io/pricing) shows the full cost of the 5-phase platform (research, content, creative, launch, growth) compared to stacking 6+ separate subscriptions. Growth plan is $149/month vs $1,500+/month for the equivalent DIY stack.
+Kaldon's [pricing page](https://kaldon.io/pricing) shows the full cost of the 5-phase platform (research, content, creative, launch, growth) compared to stacking 6+ separate subscriptions. See [current Kaldon pricing](/pricing) for the subscription, monthly limits, and optional costs.
 
 ## Why 6-figure brands are the new testing ground for 7-figure scale
 
@@ -296,7 +296,7 @@ The structural reality: Amazon's margin expansion (record $23.9B operating incom
 
 If you are launching a brand in 2026, model 12%+ net margin as your baseline, budget $30K to $50K for the first year, and plan multichannel expansion from day one. If you are running an existing 6-figure brand below 10% net, audit your TACoS, review your listing fundamentals, and test one off-Amazon channel in Q3 2026. The brands that adapt survive. The brands that treat Amazon as the entire business do not.
 
-[Start your free Kaldon trial](https://app.kaldon.io/signup?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_six_figure_amazon_brand_economics_2026) and run the full 5-phase launch process (Discover, Build, Create, Launch, Grow) for one flat monthly price. No stacking 6 subscriptions. No piecemeal freelancers. One platform, one workflow, profitable brands.
+[Check current Kaldon pricing](https://app.kaldon.io/pricing?utm_source=marketing_site&utm_medium=cta&utm_campaign=blog_six_figure_amazon_brand_economics_2026) for monthly allowances and optional costs before you decide.
 
 ## Frequently asked questions
 

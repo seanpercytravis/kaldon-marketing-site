@@ -1,10 +1,12 @@
 # Kaldon Marketing Site (kaldon.io)
 
+For small content edits, check only what changed and stop. A title change needs only a title check. Reserve full design and customer journey reviews for new or substantial builds. Keep required security and release checks.
+
 ## Purpose
 
 Acquisition + activation surface for the Kaldon SaaS. Drives qualified traffic via SEO + ads, converts to dashboard signups via CRO + brand + copy. The pipeline (`product-discovery-dashboard`) owns the product; this repo owns getting people to it.
 
-Check the [customer experience review](https://github.com/seanpercytravis/product-discovery-dashboard/blob/main/docs/customer-ux-review.md) for visitor-facing changes. Show one verified subscription for new buyers. Put monthly limits, renewal terms and optional costs near the action. Never compare prices as a discount when allowances differ. Check touch, keyboard and unavailable states.
+For new or substantial visitor-facing changes, check the customer experience. Show one verified subscription for new buyers. Put monthly limits, renewal terms and optional costs near the action. Never compare prices as a discount when allowances differ. Check touch, keyboard and unavailable states for changed flows. For small edits, check only the edited content.
 
 ## Tech Stack
 
@@ -47,21 +49,21 @@ Check the [customer experience review](https://github.com/seanpercytravis/produc
 - Self-hosted fonts only. No Google Fonts in production.
 - Security headers in `public/_headers` must include CSP, HSTS, Cross-Origin-Opener-Policy, X-Frame-Options DENY, X-Content-Type-Options nosniff, Referrer-Policy, Permissions-Policy
 - All Anthropic SDK calls must use prompt caching for system prompts
-- Every page must build cleanly with `pnpm build` before any commit
+- For code, dependency or build configuration changes, `pnpm build` must pass before commit.
 
 ## Deploy Workflow
 
 - Branch: `main` (direct commit + push is fine for this repo; not the pipeline)
 - Commit format: `verb(scope): one-line summary` (conventional commits) OR `Checkpoint: …`
-- Pre-push: `pnpm build` must succeed
+- Pre-push for code, dependency or build configuration changes: `pnpm build` must succeed. For small edits, check only the edited content.
 - Cloudflare Workers deploy via `pnpm run deploy`
 - Auto-blog: `.github/workflows/auto-blog.yml` runs Mon + Thu 16:00 UTC
 
 ## Skill Routing Protocol (Elite Default)
 
-This protocol is the operational standard. Drift is failure.
+For new or substantial work, use the applicable process and surface skills below. For a small edit, make the edit, check only what changed, and stop. A title edit needs only a title check. Do not trigger research, an audit, a full skill chain, or parallel agents solely because a broad signal matches a row below. Keep required security, privacy, and release checks for the surfaces actually changed.
 
-### Process triggers (always evaluate)
+### Process triggers for new or substantial work
 
 | Signal | Required skills (in order) |
 |---|---|
@@ -102,7 +104,7 @@ This protocol is the operational standard. Drift is failure.
 - **Auto-blog post:** `claude-api` (prompt caching) → `seo-specialist` (frontmatter quality) → `superpowers:verification-before-completion` (build passes)
 - **Branch close:** `superpowers:verification-before-completion` (build green) → `simplify` → `code-reviewer` → `superpowers:finishing-a-development-branch`
 
-If a skill is listed for a trigger and you do NOT invoke it, you must explicitly state why before proceeding. "Not relevant because X." Never silently skip.
+For new or substantial work, if a listed skill is not relevant, state why before proceeding. A small edit does not require a skill-by-skill exception list.
 
 ## Do Not
 
@@ -115,7 +117,7 @@ If a skill is listed for a trigger and you do NOT invoke it, you must explicitly
 - Add a Google Font preconnect; use self-hosted only
 - Ship a page without structured data
 - Add an Anthropic SDK call without prompt caching
-- Push without `pnpm build` passing
+- Push code, dependency or build configuration changes without `pnpm build` passing
 - Add a third-party script without checking LCP impact
 
 ## Available Skills (most-used on this surface)
@@ -146,31 +148,3 @@ If a skill is listed for a trigger and you do NOT invoke it, you must explicitly
 - **04-16 design brief:** `docs/audit/2026-04-16-design-brief.md` (V3 brand spec source)
 - **04-16 quality audit:** `docs/audit/2026-04-16-world-class-quality-audit.md` (anti-generic-AI checklist + structural fixes)
 - **Auto-blog system:** `scripts/BLOG.md`
-
-## Session economy + cache policy (STANDING, Sean 2026-08-04, every project)
-
-Set after the 2026-08-03/04 incident: a 27 hour interactive Fable session, a second day long
-session that spawned ~763 opus worker sessions over two client-site worktrees, and the shadow
-observer sessions compounding on top drained both the API balance and the Max plan in under
-two days. These rules bind every interactive Claude Code session in this repo.
-
-1. Context lives in FILES, not in long sessions. At ~70% context, write session state
-   (SESSION_STATE.md or the project memory dir) and hand off to a fresh session with a
-   kickoff message. End the session when the task ends. Never leave an idle interactive
-   session open past its task; an aged session re-reads its whole history on every touch.
-2. One frontier session at a time. Fable is reserved for the single hardest active thread
-   and is opt-in per session (/model claude-fable-5). The machine-wide default model is
-   Sonnet (set 2026-08-04 in ~/.claude/settings.json). Routine ops questions, lookups, and
-   side threads stay on Sonnet. Never open parallel frontier sessions on the same question.
-3. Fan-out never defaults to a frontier model. Any spawned work (subagents, headless
-   claude -p workers, worktree spawns) pins an explicit model, Sonnet tier or below for bulk
-   generation, and caps concurrency. Unbounded frontier fan-out is exactly the incident shape.
-4. Cache TTL policy, not per call: lanes with sporadic cadence (interactive sessions, cron
-   jobs spaced over 5 minutes, conversational webhooks) use the 1 hour cache TTL; only
-   continuous tight loops keep the 5 minute default. Plan sessions get this machine-wide via
-   cacheConfig.ttl 3600 in ~/.claude/settings.json (set 2026-08-04). API callers set
-   cache_control {"type": "ephemeral", "ttl": "1h"} on the stable system prefix. The math on
-   a 370K prefix touched 4x in an hour with idle gaps: 1h TTL costs 851K prefix equivalents
-   (one 2x write + three 0.1x reads) vs 1.85M on the 5 minute default (four 1.25x rewrites).
-5. Long running monitoring belongs to scheduled agents or crons with small prompts, never an
-   open interactive session.
